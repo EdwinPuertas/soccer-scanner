@@ -19,6 +19,7 @@ from market.odds import no_vig, valid_odds
 from model.dixon_coles import DixonColes
 from model.elo import EloBaseline
 from model.engine_a import EngineA
+from model.ensemble import MEMBERS, combine, fit_weights
 
 MODELS = ["frecuencias", "elo", "motor_a", "motor_b"]
 
@@ -81,7 +82,8 @@ def report(recs: list[dict], league: str) -> dict:
             point[m] = round(float(np.mean(acc[m])), 4)
         weekly.append(point)
     agree = np.mean([np.argmax(r["motor_a"]) == np.argmax(r["motor_b"]) for r in recs])
-    return {"league": league, "n": len(recs), "weeks": len(weekly), "metrics": metrics,
+    ens = ensemble_report(recs)
+    return {"league": league, "n": len(recs), "weeks": len(weekly), "metrics": metrics, "ensemble": ens,
             "vs_market": vs_market, "n_market": len(with_mkt), "weekly": weekly,
             "engines_agree_pct": round(float(agree) * 100, 1),
             "records": [{**r, **{m: _round(r[m]) for m in MODELS}} for r in recs[-150:]]}
@@ -92,3 +94,32 @@ def _round(p, nd: int = 4) -> list[float]:
     k = max(range(3), key=lambda i: r[i])
     r[k] = round(r[k] + (1.0 - sum(r)), nd)
     return r
+
+
+def ensemble_report(recs: list[dict]) -> dict:
+    """Pesos del ensamble (con todo el walk-forward, para producción) y su evaluación
+    fuera de muestra: pesos de la 1.ª mitad de jornadas aplicados a la 2.ª mitad."""
+    probs = lambda rows: {m: np.array([r[m] for r in rows]) for m in MEMBERS}
+    y_all = np.array([r["res"] for r in recs])
+    w_all = fit_weights(probs(recs), y_all)
+    weeks = sorted({r["week"] for r in recs})
+    half = weeks[len(weeks) // 2] if len(weeks) >= 4 else None
+    out = {"weights": w_all, "weights_half": None, "n_oos": 0, "oos": None, "oos_market": None}
+    if half is None:
+        return out
+    first = [r for r in recs if r["week"] < half]
+    second = [r for r in recs if r["week"] >= half]
+    w_half = fit_weights(probs(first), np.array([r["res"] for r in first]))
+    p_ens = combine(probs(second), w_half)
+    for r, p in zip(second, p_ens):
+        r["ensamble"] = _round(p)
+    y2 = np.array([r["res"] for r in second])
+    oos = {m: summary(np.array([r[m] for r in second]), y2) for m in MODELS}
+    oos["ensamble"] = summary(p_ens, y2)
+    mk = [r for r in second if r["mercado"]]
+    oos_m = None
+    if len(mk) >= 20:
+        ym = np.array([r["res"] for r in mk])
+        oos_m = {m: summary(np.array([r[m] for r in mk]), ym) for m in ("motor_a", "motor_b", "elo", "ensamble", "mercado")}
+    out.update(weights_half=w_half, n_oos=len(second), from_week=half, oos=oos, oos_market=oos_m)
+    return out

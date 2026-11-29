@@ -45,7 +45,10 @@ def context(m: dict, cfg: dict) -> dict:
     """Elige la selección (1, X o 2) y calcula ventajas frente al mercado."""
     w = float(cfg.get("pick", {}).get("blend_a", 0.5))
     pa, pb = list(map(float, m["p_a"])), list(map(float, m["p_b"]))
-    pm = [w * a + (1 - w) * b for a, b in zip(pa, pb)]
+    if m.get("p_ens") and cfg.get("pick", {}).get("source", "ensamble") == "ensamble":
+        pm = list(map(float, m["p_ens"]))      # ensamble con pesos del walk-forward
+    else:
+        pm = [w * a + (1 - w) * b for a, b in zip(pa, pb)]
     odds = m.get("odds") or {}
     has = valid_odds(odds.get("home"), odds.get("draw"), odds.get("away"))
     ctx = {"m": m, "p_model": pm, "has_odds": has}
@@ -91,7 +94,8 @@ def evaluate(m: dict, cfg: dict | None = None) -> dict:
     if forced:   # una bandera "force" manda sobre cualquier "cap"
         verdict = min(forced + [verdict], key=RANK.get)
     r = lambda x, n=4: None if x is None else round(float(x), n)
-    return {"selection": ctx["label"], "p_model": r(ctx["p_sel"]), "p_a": r(ctx["pa_sel"]),
+    return {"selection": ctx["label"], "favorite": "1X2"[max(range(3), key=lambda i: ctx["p_model"][i])],
+            "p_model": r(ctx["p_sel"]), "p_a": r(ctx["pa_sel"]),
             "p_b": r(ctx["pb_sel"]), "p_novig": r(ctx["p_novig"]), "p_breakeven": r(ctx["p_breakeven"]),
             "odds": r(ctx["odds_sel"], 3), "edge_novig_pp": r(ctx["edge_nv"], 2),
             "edge_breakeven_pp": r(ctx["edge_be"], 2), "margin": r(ctx["margin"]),

@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "pick": {"_doc": "p_modelo = promedio de motor A y motor B; se elige el resultado (1, X o 2) con mayor ventaja frente a la cuota sin margen; sin cuota, el más probable", "blend_a": 0.5},
+  "version": "0.2.0",
+  "pick": {"_doc": "p_modelo = ensamble A + B + Elo con pesos ajustados en el walk-forward (source 'ensamble'); si no hay ensamble, promedio de A y B con blend_a. Se elige el resultado (1, X o 2) con mayor ventaja frente a la cuota sin margen; sin cuota, el más probable", "source": "ensamble", "blend_a": 0.5},
   "checks": {
     "ventaja_sin_margen": {"enabled": true, "weight": 30, "params": {"full_pp": 8.0}},
     "ventaja_equilibrio": {"enabled": true, "weight": 15, "params": {"full_pp": 5.0}},

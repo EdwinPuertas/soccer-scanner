@@ -163,7 +163,7 @@ function renderKpis(){
   const w=(m,key)=>{let n=0,t=0;L.forEach(d=>{const v=d.kpis[key]?.[m],c=key==="live_rps"?d.kpis.live_n:d.kpis.backtest_n;if(v!=null&&c){n+=c;t+=v*c;}});return n?(t/n).toFixed(4):"–";};
   const items=[["Partidos hoy",sum(d=>d.kpis.today)],["Próximos 7 días",sum(d=>d.kpis.upcoming)],
     ["FUERTE / VALOR",`${sum(d=>d.kpis.fuerte)} / ${sum(d=>d.kpis.valor)}`],["NEUTRO / EVITAR",`${sum(d=>d.kpis.neutro)} / ${sum(d=>d.kpis.evitar)}`],
-    ["RPS backtest A · B",`${w("motor_a","backtest_rps")} · ${w("motor_b","backtest_rps")}`],["RPS backtest Elo",w("elo","backtest_rps")],
+    ["RPS backtest A · B",`${w("motor_a","backtest_rps")} · ${w("motor_b","backtest_rps")}`],["RPS backtest Elo",w("elo","backtest_rps")],["RPS ensamble (fuera de muestra)",(()=>{let n=0,t=0;L.forEach(d=>{const v=d.kpis.ensemble_oos?.ensamble;if(v!=null){n+=d.kpis.backtest_n;t+=v*d.kpis.backtest_n;}});return n?(t/n).toFixed(4):"–";})()],
     ["Evaluados en vivo",sum(d=>d.kpis.live_n)],["RPS en vivo A · B",`${w("motor_a","live_rps")} · ${w("motor_b","live_rps")}`]];
   $("#kpis").innerHTML=items.map(([l,v])=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");}
 
@@ -187,6 +187,7 @@ function card(p){
   return `<article class="card"><div class="match-head"><div><div class="teams">${esc(p.home.name)} <span class="muted">vs</span> ${esc(p.away.name)}</div>
   <div class="meta">${S.league==="all"?esc(d.league.name)+" · ":""}${esc(p.local_date)} ${esc(p.local_time)} (Bogotá)${p.venue?" · "+esc(p.venue):""}${p.neutral?" · cancha neutral":""}</div></div>
   <div style="text-align:right"><span class="badge v-${R.verdict}">${R.verdict} · ${R.score}</span><div class="meta">selección <b>${R.selection}</b></div></div></div>
+  ${E.ens?favorite(p):""}${E.ens?bar(E.ens.p,"Ensamble"):""}
   ${bar(E.A.p,E.A.name.replace("Motor A · ","A · "))}${bar(E.B.p,E.B.name.replace("Motor B · ","B · "))}${bar(E.elo.p,"Elo (base)")}${mk}
   <div class="facts"><span class="agree ${p.agree?"yes":"no"}">${p.agree?"✓ Mismo favorito":"⚠ Favorito distinto"} (A: ${OUT[E.A.p.indexOf(Math.max(...E.A.p))]}, B: ${OUT[E.B.p.indexOf(Math.max(...E.B.p))]})</span>
   <span>Marcador más probable <b>${esc(E.B.top_score)}</b> (${pct(E.B.top_score_p)})</span><span>Más de 2.5 <b>${pct(E.B.over25)}</b></span><span>Ambos marcan <b>${pct(E.B.btts)}</b></span>
@@ -203,6 +204,10 @@ function card(p){
   <label>Estilo visitante <select name="ea"><option>equilibrado</option><option>ofensivo</option><option>defensivo</option></select></label></div>
   <div class="out"></div>
   <div class="meta">La sede usa los parámetros ajustados del motor B (ataque, defensa, ventaja local γ = ${fmt(E.B.params.gamma,2)}). El estilo es un <b>supuesto ilustrativo</b> (ofensivo: λ propio ×1.10 y λ rival ×1.06; defensivo: ×0.90 y ×0.92), no estimado con datos. Formación más reciente según ESPN: ${esc(p.formation.home||"–")} / ${esc(p.formation.away||"–")} (dato informativo; no entra al modelo).</div></div></details></article>`;}
+
+function favorite(p){const q=p.engines.ens.p,k=q.indexOf(Math.max(...q));const who=k===0?p.home.name:k===2?p.away.name:"Empate";
+  const w=p.engines.ens.weights||{};
+  return `<div class="facts" style="margin:6px 0 2px"><span>Favorito del ensamble: <b>${esc(who)}</b> (${pct(q[k])})${q[k]<0.5?' — <span class="muted">menos probable que "no gana"</span>':""}</span><span class="muted">pesos A ${fmt(w.motor_a,2)} · B ${fmt(w.motor_b,2)} · Elo ${fmt(w.elo,2)}</span></div>`;}
 
 function tactical(p,T){const h=T[p.home.id]||{},a=T[p.away.id]||{};
   const rows=[["Elo","elo",0],["Ataque DC","att",3],["Defensa DC (− mejor)","def",3],["Goles a favor (10)","gf10",2],["Goles en contra (10)","ga10",2],["Tiros al arco (10)","sot10",2],["Tiros al arco recibidos (10)","sota10",2],["xG (10)","xg10",2],["Puntos por partido (10)","pts10",2]];
@@ -236,6 +241,9 @@ function viewHistory(){
   const live=L.flatMap(d=>(d.live?.records||[]).map(r=>({...r,_lg:d.league.name}))).sort((a,b)=>a.kickoff.localeCompare(b.kickoff));
   out+=`<h2>En vivo: pronósticos guardados antes del partido</h2>`;
   if(live.length){const cum=m=>{let s=0;return live.map((r,i)=>(s+=r["rps_"+m],s/(i+1)));};
+    const en=b.ensemble;if(en&&en.oos){names.ensamble="Ensamble A + B + Elo";
+      out+=tbl(en.oos,`Ensamble fuera de muestra: pesos ajustados con las jornadas anteriores a ${esc(en.from_week)} y evaluados en las ${en.n_oos} siguientes (pesos de producción: A ${fmt(en.weights.motor_a,2)} · B ${fmt(en.weights.motor_b,2)} · Elo ${fmt(en.weights.elo,2)})`);
+      if(en.oos_market)out+=tbl(en.oos_market,"Ensamble frente al mercado sin margen (misma 2.ª mitad, solo partidos con cuota)");}
     out+=lineChart([{n:"Motor A",c:"var(--series-1)",v:cum("motor_a")},{n:"Motor B",c:"var(--series-2)",v:cum("motor_b")},{n:"Elo",c:"var(--series-3)",v:cum("elo")}],live.map(r=>r.kickoff.slice(0,10)),"RPS acumulado en vivo");
     out+=histTable(live.slice().reverse(),true);}
   else out+=`<div class="empty">Todavía no hay partidos terminados con un pronóstico guardado antes del inicio. Se llenará a medida que se jueguen los partidos pronosticados.</div>`;
@@ -256,6 +264,9 @@ function viewBacktest(){
     const tbl=(M,cap)=>`<div class="tablewrap" style="margin-bottom:10px"><table><caption style="text-align:left;padding:6px 8px;font-size:12px;color:var(--text-secondary)">${cap}</caption><thead><tr><th>Modelo</th><th class="num">n</th><th class="num">Log-loss</th><th class="num">Brier</th><th class="num">RPS</th><th class="num">Acierto</th></tr></thead><tbody>${Object.entries(M).map(([k,v])=>`<tr><td>${names[k]||k}</td><td class="num">${v.n}</td><td class="num">${fmt(v.log_loss,4)}</td><td class="num">${fmt(v.brier,4)}</td><td class="num">${fmt(v.rps,4)}</td><td class="num">${pct(v.accuracy)}</td></tr>`).join("")}</tbody></table></div>`;
     out+=tbl(b.metrics,"Todos los partidos del walk-forward");
     out+=b.vs_market?tbl(b.vs_market,`Solo partidos con cuota (${b.n_market}): comparación justa con el mercado`):`<div class="meta" style="margin-bottom:10px">Sin cuotas históricas suficientes (${b.n_market||0} partidos) para comparar con el mercado.</div>`;
+    const en=b.ensemble;if(en&&en.oos){names.ensamble="Ensamble A + B + Elo";
+      out+=tbl(en.oos,`Ensamble fuera de muestra: pesos ajustados con las jornadas anteriores a ${esc(en.from_week)} y evaluados en las ${en.n_oos} siguientes (pesos de producción: A ${fmt(en.weights.motor_a,2)} · B ${fmt(en.weights.motor_b,2)} · Elo ${fmt(en.weights.elo,2)})`);
+      if(en.oos_market)out+=tbl(en.oos_market,"Ensamble frente al mercado sin margen (misma 2.ª mitad, solo partidos con cuota)");}
     out+=lineChart([{n:"Motor A",c:"var(--series-1)",v:b.weekly.map(w=>w.motor_a)},{n:"Motor B",c:"var(--series-2)",v:b.weekly.map(w=>w.motor_b)},{n:"Elo",c:"var(--series-3)",v:b.weekly.map(w=>w.elo)}],b.weekly.map(w=>"jornada "+w.week),"RPS acumulado por jornada");
     const imp=d.engine_a?.importances||[];if(imp.length)out+=`<div class="meta" style="margin:8px 0">Motor A (${esc(d.engine_a.backend)}), features más usadas: ${imp.slice(0,6).map(x=>`${esc(x.feature)} ${(100*x.importance).toFixed(0)} %`).join(" · ")}</div>`;});
   $("#view").innerHTML=out||`<div class="empty">Sin datos.</div>`;}

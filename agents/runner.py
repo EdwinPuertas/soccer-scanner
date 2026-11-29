@@ -289,7 +289,11 @@ def agent_reglas(run: Run):
         when = pd.Timestamp(r.date)
         calendar = {"home": cal.team(r.home_id, r.event_id, when, r.league, False),
                     "away": cal.team(r.away_id, r.event_id, when, r.league, True)}
-        m = {"p_a": pa, "p_b": pb, "odds": run.state["odds"].get(r.event_id), "calendar": calendar,
+        from model.ensemble import combine
+        pens = combine({"motor_a": [pa], "motor_b": [pb], "elo": [pe]}, run.state.get("ens_weights") or
+                       {"motor_a": 1 / 3, "motor_b": 1 / 3, "elo": 1 / 3})[0].tolist()
+        sums["ens"] = _check_sum(pens, "ensamble")
+        m = {"p_a": pa, "p_b": pb, "p_ens": pens, "odds": run.state["odds"].get(r.event_id), "calendar": calendar,
              "n_home": int(r.h_n), "n_away": int(r.a_n)}
         ev = evaluate(m, cfg)
         counts[ev["verdict"]] += 1
@@ -302,6 +306,8 @@ def agent_reglas(run: Run):
             "away": {"id": r.away_id, "name": r.away, "abbr": r.away_abbr},
             "venue": r.venue, "city": r.city, "neutral": int(r.neutral),
             "engines": {
+                "ens": {"name": "Ensamble A + B + Elo", "p": round_probs(pens), "sum": sums["ens"],
+                        "weights": run.state.get("ens_weights")},
                 "A": {"name": "Motor A · gradient boosting", "p": round_probs(pa), "sum": sums["A"]},
                 "B": {"name": "Motor B · Dixon-Coles", "p": round_probs(pb), "sum": sums["B"],
                       "lambda_h": bx["lambda_h"], "lambda_a": bx["lambda_a"], "over25": round(bx["over25"], 4),
@@ -351,8 +357,25 @@ def agent_backtest(run: Run):
                                            f"Elo {m['elo']['rps']} · frec. {m['frecuencias']['rps']}"}
 
 
+def agent_ensamble(run: Run):
+    from model.ensemble import DEFAULT
+    ens = (run.state.get("backtest") or {}).get("ensemble") or {}
+    w = ens.get("weights") or dict(DEFAULT)
+    run.state["ens_weights"] = w
+    txt = " · ".join(f"{k} {v:.2f}" for k, v in w.items())
+    oos = ens.get("oos")
+    if not oos:
+        run.warn("ensamble con pesos iguales (sin backtest suficiente)", "muestra")
+        return {"status": "warn", "records": 0, "detail": f"pesos iguales · {txt}"}
+    best = min(oos, key=lambda m: oos[m]["rps"])
+    run.log("ensamble", f"pesos {txt}; RPS fuera de muestra: ensamble {oos['ensamble']['rps']} "
+                        f"(mejor modelo: {best} {oos[best]['rps']})")
+    return {"records": ens["n_oos"], "detail": f"{txt} · RPS 2.ª mitad {oos['ensamble']['rps']} "
+                                               f"vs B {oos['motor_b']['rps']}"}
+
+
 PRED_FIELDS = ["event_id", "predicted_at", "kickoff", "home", "away", "a_h", "a_d", "a_a", "b_h", "b_d", "b_a",
-               "e_h", "e_d", "e_a", "selection", "verdict", "score", "odds_h", "odds_d", "odds_a"]
+               "e_h", "e_d", "e_a", "n_h", "n_d", "n_a", "selection", "verdict", "score", "odds_h", "odds_d", "odds_a"]
 
 
 def agent_historial(run: Run):
@@ -379,6 +402,7 @@ def agent_historial(run: Run):
             **{f"a_{k}": v for k, v in zip("hda", p["engines"]["A"]["p"])},
             **{f"b_{k}": v for k, v in zip("hda", p["engines"]["B"]["p"])},
             **{f"e_{k}": v for k, v in zip("hda", p["engines"]["elo"]["p"])},
+            **{f"n_{k}": v for k, v in zip("hda", p["engines"]["ens"]["p"])},
             "selection": p["rules"]["selection"], "verdict": p["rules"]["verdict"], "score": p["rules"]["score"],
             "odds_h": o.get("home", ""), "odds_d": o.get("draw", ""), "odds_a": o.get("away", "")}
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -397,14 +421,15 @@ def agent_historial(run: Run):
         pa = [float(r[f"a_{k}"]) for k in "hda"]
         pb = [float(r[f"b_{k}"]) for k in "hda"]
         pe = [float(r[f"e_{k}"]) for k in "hda"]
-        live.append({"event_id": r["event_id"], "kickoff": r["kickoff"], "home": r["home"], "away": r["away"],
+        pn = [float(r[f"n_{k}"]) for k in "hda"] if r.get("n_h") not in (None, "") else pe
+        live.append({"ensamble": pn, "event_id": r["event_id"], "kickoff": r["kickoff"], "home": r["home"], "away": r["away"],
                      "hg": int(m["hg"]), "ag": int(m["ag"]), "res": y, "motor_a": pa, "motor_b": pb, "elo": pe,
                      "selection": r["selection"], "verdict": r["verdict"],
                      "hit_a": int(np.argmax(pa) == y), "hit_b": int(np.argmax(pb) == y)})
     cum = {}
     if live:
         y = np.array([x["res"] for x in live])
-        for m in ("motor_a", "motor_b", "elo"):
+        for m in ("ensamble", "motor_a", "motor_b", "elo"):
             e = rps_each(np.array([x[m] for x in live]), y)
             for x, v, c in zip(live, e, np.cumsum(e) / np.arange(1, len(e) + 1)):
                 x[f"rps_{m}"], x[f"cum_rps_{m}"] = round(float(v), 4), round(float(c), 4)
@@ -439,7 +464,9 @@ def write_output(run: Run) -> str:
             "odds_coverage": round(len(st.get("odds", {})) / len(preds), 3) if preds else None,
             "live_n": live.get("n", 0), "live_rps": live.get("rps", {}),
             "backtest_n": bt.get("n", 0),
-            "backtest_rps": {m: v["rps"] for m, v in (bt.get("metrics") or {}).items()}}
+            "backtest_rps": {m: v["rps"] for m, v in (bt.get("metrics") or {}).items()},
+            "ensemble_weights": st.get("ens_weights"),
+            "ensemble_oos": {m: v["rps"] for m, v in ((bt.get("ensemble") or {}).get("oos") or {}).items()}}
     errors = [a for a in run.agents if a["status"] == "error"]
     out = {
         "league": {k: lg.get(k) for k in ("code", "name", "country", "stage", "odds_sport", "pool")},
@@ -481,9 +508,10 @@ def main(argv=None) -> int:
              ("features", "Features sin fuga (forma, descanso, tabla, tiros)", agent_features, True),
              ("motor_b", "Poisson bivariado Dixon-Coles", agent_motor_b, True),
              ("motor_a", "Gradient boosting multiclase", agent_motor_a, True),
+             ("backtest", "Walk-forward por jornada (log-loss, Brier, RPS)", agent_backtest, False),
+             ("ensamble", "Pesos del ensamble A + B + Elo (log-loss walk-forward)", agent_ensamble, False),
              ("mercado", "Cuotas 1X2 y probabilidad sin margen", agent_mercado, False),
              ("reglas", "Chequeos, banderas y veredicto", agent_reglas, True),
-             ("backtest", "Walk-forward por jornada (log-loss, Brier, RPS)", agent_backtest, False),
              ("historial", "Pronósticos en vivo frente a resultados", agent_historial, False)]
     code = 0
     for name, role, fn, req in steps:

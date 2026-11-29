@@ -49,7 +49,7 @@ class TestRunner(unittest.TestCase):
             d = self.load(c)
             self.assertGreater(len(d["predictions"]), 0)
             for p in d["predictions"]:
-                for e in ("A", "B", "elo"):
+                for e in ("ens", "A", "B", "elo"):
                     self.assertLess(abs(sum(p["engines"][e]["p"]) - 1.0), 1e-9, (c, e, p["engines"][e]["p"]))
                 if p["odds"]:
                     self.assertLess(abs(sum(p["odds"]["novig"]) - 1.0), 1e-9)
@@ -61,6 +61,12 @@ class TestRunner(unittest.TestCase):
             self.assertIn("rps", bt["metrics"][m])
         # con datos simulados de fuerzas reales, Dixon-Coles debe ganarle a las frecuencias
         self.assertLess(bt["metrics"]["motor_b"]["rps"], bt["metrics"]["frecuencias"]["rps"])
+
+    def test_ensemble_out_of_sample(self):
+        bt = self.load("eng.1")["backtest"]
+        oos = bt["ensemble"]["oos"]
+        self.assertIn("ensamble", oos)
+        self.assertAlmostEqual(sum(bt["ensemble"]["weights"].values()), 1.0, places=3)
 
     def test_cup_uses_pool(self):
         d = self.load("uefa.champions")

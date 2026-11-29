@@ -97,3 +97,18 @@ class TestLeakage(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEnsemble(unittest.TestCase):
+    def test_weights_simplex_and_sum(self):
+        from model.ensemble import combine, fit_weights
+        rng = np.random.default_rng(0)
+        y = rng.integers(0, 3, 300)
+        good = np.full((300, 3), 0.15)
+        good[np.arange(300), y] = 0.7
+        noise = rng.dirichlet([1, 1, 1], 300)
+        probs = {"motor_a": noise, "motor_b": good, "elo": np.full((300, 3), 1 / 3)}
+        w = fit_weights(probs, y)
+        self.assertAlmostEqual(sum(w.values()), 1.0, places=3)
+        self.assertGreater(w["motor_b"], w["motor_a"])
+        np.testing.assert_allclose(combine(probs, w).sum(axis=1), 1.0, atol=1e-12)

@@ -56,7 +56,7 @@ def consolidate(run_url: str | None = None) -> dict:
     bt = {m: _wavg([(l["kpis"]["backtest_rps"].get(m), l["kpis"]["backtest_n"]) for l in ok])
           for m in ("frecuencias", "elo", "motor_a", "motor_b")}
     live = {m: _wavg([(l["kpis"]["live_rps"].get(m), l["kpis"]["live_n"]) for l in ok])
-            for m in ("elo", "motor_a", "motor_b")}
+            for m in ("ensamble", "elo", "motor_a", "motor_b")}
     kpis = {"leagues_ok": sum(1 for l in leagues if l["status"] == "ok"),
             "leagues_warn": sum(1 for l in leagues if l["status"] == "warn"),
             "leagues_error": sum(1 for l in leagues if l["status"] in ("error", "missing")),
