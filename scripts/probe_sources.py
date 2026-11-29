@@ -76,25 +76,40 @@ def main() -> int:
     past, future = today - timedelta(days=14), today + timedelta(days=7)
 
     # ---------------- ESPN
-    probe("espn", ESPN.format("eng.1/scoreboard"), note="sin fecha")
+    # rangos de fechas: ¿qué forma acepta ESPN? (en la primera prueba el rango con &limit dio 400)
+    probe("espn", ESPN.format(f"eng.1/scoreboard?dates={d(past)}-{d(today)}"), note="rango sin limit")
+    probe("espn", ESPN.format(f"eng.1/scoreboard?dates={d(today)}"), note="un día sin limit")
+    probe("espn", ESPN.format(f"eng.1/scoreboard?dates={d(today)}&limit=200"), note="un día con limit (forma del conector)")
     sample_ids = {}
     for lg in LEAGUES:
-        code, sb, _ = probe("espn", ESPN.format(f"{lg}/scoreboard?dates={d(past)}-{d(today)}&limit=200"),
-                            note="rango de 14 días")
-        if isinstance(sb, dict):
-            rows[-1]["note"] += " · " + espn_structure(sb)
+        code, sb0, _ = probe("espn", ESPN.format(f"{lg}/scoreboard"), note="sin fecha")
+        if isinstance(sb0, dict):
+            rows[-1]["note"] += " · " + espn_structure(sb0)
+            save(f"{lg}_scoreboard_default.json", sb0)
+        found = upcoming = False
+        for back in range(0, 21):          # un día a la vez, hacia atrás, hasta hallar partidos terminados
+            day = today - timedelta(days=back)
+            code, sb, _ = probe("espn", ESPN.format(f"{lg}/scoreboard?dates={d(day)}&limit=200"), note="un día")
+            if not isinstance(sb, dict):
+                break
             done = [e for e in sb.get("events", []) if ((e.get("status") or {}).get("type") or {}).get("completed")]
             if done:
-                day = datetime.fromisoformat(done[-1]["date"].replace("Z", "+00:00")).date()
-                c2, sb_day, _ = probe("espn", ESPN.format(f"{lg}/scoreboard?dates={d(day)}"), note="un día")
-                if isinstance(sb_day, dict):
-                    save(f"{lg}_scoreboard_{d(day)}.json", sb_day)
+                rows[-1]["note"] += " · " + espn_structure(sb)
+                save(f"{lg}_scoreboard_{d(day)}.json", sb)
                 sample_ids[lg] = done[-1]["id"]
-        code, sbf, _ = probe("espn", ESPN.format(f"{lg}/scoreboard?dates={d(today)}-{d(future)}&limit=200"),
-                             note="próximos 7 días")
-        if isinstance(sbf, dict):
-            rows[-1]["note"] += " · " + espn_structure(sbf)
-            save(f"{lg}_scoreboard_next.json", sbf)
+                found = True
+                break
+        for fwd in range(0, 8):            # primer día con partidos por jugar
+            day = today + timedelta(days=fwd)
+            code, sbf, _ = probe("espn", ESPN.format(f"{lg}/scoreboard?dates={d(day)}&limit=200"), note="próximo")
+            if isinstance(sbf, dict) and any(((e.get("status") or {}).get("type") or {}).get("state") == "pre"
+                                             for e in sbf.get("events", [])):
+                rows[-1]["note"] += " · " + espn_structure(sbf)
+                save(f"{lg}_scoreboard_next.json", sbf)
+                upcoming = True
+                break
+        rows.append({"source": "espn", "code": "resumen", "bytes": 0, "secs": 0, "url": lg,
+                     "note": f"terminados: {'sí' if found else 'no (21 días)'}; próximos: {'sí' if upcoming else 'no (7 días)'}"})
 
     for lg in ("eng.1", "col.1", "uefa.champions"):
         if lg in sample_ids:
