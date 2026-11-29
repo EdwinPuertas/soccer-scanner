@@ -188,7 +188,7 @@ function card(p){
   <div class="meta">${S.league==="all"?esc(d.league.name)+" · ":""}${esc(p.local_date)} ${esc(p.local_time)} (Bogotá)${p.venue?" · "+esc(p.venue):""}${p.neutral?" · cancha neutral":""}</div></div>
   <div style="text-align:right"><span class="badge v-${R.verdict}">${R.verdict} · ${R.score}</span><div class="meta">selección <b>${R.selection}</b></div></div></div>
   ${bar(E.A.p,E.A.name.replace("Motor A · ","A · "))}${bar(E.B.p,E.B.name.replace("Motor B · ","B · "))}${bar(E.elo.p,"Elo (base)")}${mk}
-  <div class="facts"><span class="agree ${p.agree?"yes":"no"}">${p.agree?"✓ Motores coinciden":"⚠ Motores en desacuerdo"} (A: ${OUT[E.A.p.indexOf(Math.max(...E.A.p))]}, B: ${OUT[E.B.p.indexOf(Math.max(...E.B.p))]})</span>
+  <div class="facts"><span class="agree ${p.agree?"yes":"no"}">${p.agree?"✓ Mismo favorito":"⚠ Favorito distinto"} (A: ${OUT[E.A.p.indexOf(Math.max(...E.A.p))]}, B: ${OUT[E.B.p.indexOf(Math.max(...E.B.p))]})</span>
   <span>Marcador más probable <b>${esc(E.B.top_score)}</b> (${pct(E.B.top_score_p)})</span><span>Más de 2.5 <b>${pct(E.B.over25)}</b></span><span>Ambos marcan <b>${pct(E.B.btts)}</b></span>
   ${o?`<span>Cuotas ${fmt(o.home,2)} / ${fmt(o.draw,2)} / ${fmt(o.away,2)} · margen ${pct(o.margin)} · ${esc(o.provider)}</span>`:`<span class="muted">Sin cuota</span>`}</div>
   ${R.flags.length?`<div style="margin-top:6px">${R.flags.map(f=>`<span class="flag">${f}</span>`).join("")}</div>`:""}

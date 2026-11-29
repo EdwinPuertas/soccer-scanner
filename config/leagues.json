@@ -9,7 +9,7 @@
     {"code": "fra.1", "name": "Ligue 1", "country": "Francia", "stage": 1, "odds_sport": "soccer_france_ligue_one"},
     {"code": "col.1", "name": "Liga BetPlay", "country": "Colombia", "stage": 1, "odds_sport": null},
     {"code": "usa.1", "name": "MLS", "country": "EE. UU.", "stage": 1, "odds_sport": "soccer_usa_mls"},
-    {"code": "uefa.champions", "name": "UEFA Champions League", "country": "Europa", "stage": 2, "odds_sport": "soccer_uefa_champs_league", "pool": ["eng.1", "esp.1", "ita.1", "ger.1", "fra.1"]},
-    {"code": "conmebol.libertadores", "name": "Copa Libertadores", "country": "Sudamérica", "stage": 2, "odds_sport": "soccer_conmebol_copa_libertadores", "pool": ["col.1"]}
+    {"code": "uefa.champions", "name": "UEFA Champions League", "country": "Europa", "stage": 2, "lookahead_days": 14, "odds_sport": "soccer_uefa_champs_league", "pool": ["eng.1", "esp.1", "ita.1", "ger.1", "fra.1"]},
+    {"code": "conmebol.libertadores", "name": "Copa Libertadores", "country": "Sudamérica", "stage": 2, "lookahead_days": 14, "odds_sport": "soccer_conmebol_copa_libertadores", "pool": ["col.1"]}
   ]
 }
