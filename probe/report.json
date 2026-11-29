@@ -1,0 +1,709 @@
+{
+ "generated_at": "2026-11-29T22:44:23+00:00",
+ "rows": [
+  {
+   "source": "espn",
+   "code": 400,
+   "bytes": 80,
+   "secs": 0.18,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261115-20261129",
+   "note": "rango sin limit"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 77347,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+   "note": "un día sin limit"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 77347,
+   "secs": 0.09,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día con limit (forma del conector)"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 77411,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
+   "note": "sin fecha · 6 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14308, 'slug': '2026-27-english-premier-league'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 77347,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día · 6 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14308, 'slug': '2026-27-english-premier-league'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 77347,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2623,
+   "secs": 0.05,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 15188,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201&limit=200",
+   "note": "próximo · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 14308, 'slug': '2026-27-english-premier-league'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "eng.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 60566,
+   "secs": 0.05,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard",
+   "note": "sin fecha · 4 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14357, 'slug': '2026-27-laliga'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 60502,
+   "secs": 0.18,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día · 4 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14357, 'slug': '2026-27-laliga'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 60502,
+   "secs": 0.12,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 15886,
+   "secs": 0.1,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261130&limit=200",
+   "note": "próximo · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 14357, 'slug': '2026-27-laliga'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "esp.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 41541,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard",
+   "note": "sin fecha · 4 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14240, 'slug': '2026-27-italian-serie-a'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 41477,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día · 4 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14240, 'slug': '2026-27-italian-serie-a'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 41477,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 26866,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130&limit=200",
+   "note": "próximo · 2 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 14240, 'slug': '2026-27-italian-serie-a'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "ita.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 34217,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard",
+   "note": "sin fecha · 3 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14358, 'slug': '2026-27-german-bundesliga'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 34153,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día · 3 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14358, 'slug': '2026-27-german-bundesliga'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 34153,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2332,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261130&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2332,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261201&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2332,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261202&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2332,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261203&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 14602,
+   "secs": 0.09,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204&limit=200",
+   "note": "próximo · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 14358, 'slug': '2026-27-german-bundesliga'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "ger.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 35852,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
+   "note": "sin fecha · 3 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14252, 'slug': '2026-27-ligue-1'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 35788,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día · 3 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14252, 'slug': '2026-27-ligue-1'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 35788,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2428,
+   "secs": 0.09,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261130&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2428,
+   "secs": 0.09,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261201&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2428,
+   "secs": 0.05,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261202&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2428,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261203&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 14704,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261204&limit=200",
+   "note": "próximo · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 14252, 'slug': '2026-27-ligue-1'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "fra.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 18132,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard",
+   "note": "sin fecha · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 13937, 'slug': 'playoffs---semifinals'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 18068,
+   "secs": 0.17,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 15541,
+   "secs": 0.19,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=20261128&limit=200",
+   "note": "un día · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 13937, 'slug': 'playoffs---semifinals'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 18068,
+   "secs": 0.12,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 13937, 'slug': 'playoffs---semifinals'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "col.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 60468,
+   "secs": 0.1,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard",
+   "note": "sin fecha · 8 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 13842, 'slug': 'eastern-conference-playoffs---round-one'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2460,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261129&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 79235,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261128&limit=200",
+   "note": "un día · 6 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 13840, 'slug': 'eastern-conference-playoffs---round-one'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2460,
+   "secs": 0.05,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2460,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261130&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 2460,
+   "secs": 0.1,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261201&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 60404,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261202&limit=200",
+   "note": "próximo · 8 eventos; competitor keys=['form', 'homeAway', 'id', 'leaders', 'order', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=[]; odds=sí; venue=sí; season={'year': 2026, 'type': 13842, 'slug': 'eastern-conference-playoffs---round-one'}"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "usa.1",
+   "note": "terminados: sí; próximos: sí"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 94338,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard",
+   "note": "sin fecha · 9 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14534, 'slug': 'league-phase'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.05,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261129&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261128&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261127&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261126&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 94274,
+   "secs": 0.14,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261125&limit=200",
+   "note": "un día · 9 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'records', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 14534, 'slug': 'league-phase'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261130&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.1,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261201&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261202&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261203&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261204&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.09,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261205&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1786,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261206&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "uefa.champions",
+   "note": "terminados: sí; próximos: no (7 días)"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 14655,
+   "secs": 0.05,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard",
+   "note": "sin fecha · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 13921, 'slug': 'final'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261129&limit=200",
+   "note": "un día"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 14591,
+   "secs": 0.11,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261128&limit=200",
+   "note": "un día · 1 eventos; competitor keys=['form', 'homeAway', 'id', 'order', 'score', 'statistics', 'team', 'type', 'uid', 'winner']; stats=['appearances', 'foulsCommitted', 'goalAssists', 'possessionPct', 'shotAssists', 'shotsOnTarget', 'totalGoals', 'totalShots', 'wonCorners']; odds=sí; venue=sí; season={'year': 2026, 'type': 13921, 'slug': 'final'}"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261129&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261130&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.16,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261201&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261202&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261203&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.15,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261204&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.09,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261205&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 1992,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.libertadores/scoreboard?dates=20261206&limit=200",
+   "note": "próximo"
+  },
+  {
+   "source": "espn",
+   "code": "resumen",
+   "bytes": 0,
+   "secs": 0,
+   "url": "conmebol.libertadores",
+   "note": "terminados: sí; próximos: no (7 días)"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 450580,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878753",
+   "note": "summary · keys=['article', 'boxscore', 'broadcasts', 'commentary', 'format', 'gameInfo', 'hasOdds', 'header', 'keyEvents', 'lastFiveGames', 'leaders', 'meta', 'news', 'odds', 'pickcenter', 'rosters', 'seasonseries', 'standings', 'videos', 'wallclockAvailable']; boxscore=['accurateCrosses', 'accurateLongBalls', 'accuratePasses', 'blockedShots', 'crossPct', 'effectiveClearance', 'effectiveTackles', 'foulsCommitted', 'interceptions', 'longballPct', 'offsides', 'passPct', 'penaltyKickGoals', 'penaltyKickShots', 'possessionPct', 'redCards', 'saves', 'shotPct', 'shotsOnTarget', 'tacklePct', 'totalClearance', 'totalCrosses', 'totalLongBalls', 'totalPasses', 'totalShots', 'totalTackles', 'wonCorners', 'yellowCards']; formation=['4-2-3-1', '4-2-3-1']"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 358146,
+   "secs": 0.13,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/summary?event=401936045",
+   "note": "summary · keys=['boxscore', 'broadcasts', 'commentary', 'format', 'gameInfo', 'hasOdds', 'header', 'keyEvents', 'lastFiveGames', 'leaders', 'meta', 'news', 'odds', 'pickcenter', 'rosters', 'seasonseries', 'standings', 'videos', 'wallclockAvailable']; boxscore=['accurateCrosses', 'accurateLongBalls', 'accuratePasses', 'blockedShots', 'crossPct', 'effectiveClearance', 'effectiveTackles', 'foulsCommitted', 'interceptions', 'longballPct', 'offsides', 'passPct', 'penaltyKickGoals', 'penaltyKickShots', 'possessionPct', 'redCards', 'saves', 'shotPct', 'shotsOnTarget', 'tacklePct', 'totalClearance', 'totalCrosses', 'totalLongBalls', 'totalPasses', 'totalShots', 'totalTackles', 'wonCorners', 'yellowCards']; formation=['4-4-2', '5-3-2']"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 488407,
+   "secs": 0.08,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915373",
+   "note": "summary · keys=['article', 'boxscore', 'broadcasts', 'commentary', 'format', 'gameInfo', 'hasOdds', 'header', 'keyEvents', 'lastFiveGames', 'leaders', 'meta', 'news', 'odds', 'pickcenter', 'rosters', 'seasonseries', 'standings', 'videos', 'wallclockAvailable']; boxscore=['accurateCrosses', 'accurateLongBalls', 'accuratePasses', 'blockedShots', 'crossPct', 'effectiveClearance', 'effectiveTackles', 'foulsCommitted', 'interceptions', 'longballPct', 'offsides', 'passPct', 'penaltyKickGoals', 'penaltyKickShots', 'possessionPct', 'redCards', 'saves', 'shotPct', 'shotsOnTarget', 'tacklePct', 'totalClearance', 'totalCrosses', 'totalLongBalls', 'totalPasses', 'totalShots', 'totalTackles', 'wonCorners', 'yellowCards']; formation=['3-1-4-2', '4-2-3-1']"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 450580,
+   "secs": 0.14,
+   "url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878753",
+   "note": "host site.web"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 24939,
+   "secs": 0.07,
+   "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams",
+   "note": "equipos"
+  },
+  {
+   "source": "espn",
+   "code": 200,
+   "bytes": 68916,
+   "secs": 0.06,
+   "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
+   "note": "tabla"
+  },
+  {
+   "source": "football-data",
+   "code": 403,
+   "bytes": 152,
+   "secs": 0.48,
+   "url": "https://api.football-data.org/v4/competitions/PL/matches?status=FINISHED",
+   "note": "sin key"
+  },
+  {
+   "source": "football-data",
+   "code": "sin key",
+   "bytes": 0,
+   "secs": 0,
+   "url": "-",
+   "note": "agrega el secreto FOOTBALL_DATA_KEY"
+  },
+  {
+   "source": "api-football",
+   "code": 403,
+   "bytes": 219,
+   "secs": 0.04,
+   "url": "https://v3.football.api-sports.io/status",
+   "note": "sin key"
+  },
+  {
+   "source": "openligadb",
+   "code": 200,
+   "bytes": 378302,
+   "secs": 1.01,
+   "url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+   "note": "temporada 2026 · 306 partidos"
+  },
+  {
+   "source": "the-odds-api",
+   "code": 401,
+   "bytes": 152,
+   "secs": 0.11,
+   "url": "https://api.the-odds-api.com/v4/sports",
+   "note": "sin key"
+  }
+ ]
+}
