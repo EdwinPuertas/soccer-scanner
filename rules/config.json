@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "pick": {"_doc": "p_modelo = promedio de motor A y motor B; se elige el resultado (1, X o 2) con mayor ventaja frente a la cuota sin margen; sin cuota, el más probable", "blend_a": 0.5},
+  "checks": {
+    "ventaja_sin_margen": {"enabled": true, "weight": 30, "params": {"full_pp": 8.0}},
+    "ventaja_equilibrio": {"enabled": true, "weight": 15, "params": {"full_pp": 5.0}},
+    "acuerdo_motores":    {"enabled": true, "weight": 20, "params": {"max_diff": 0.15}},
+    "muestra":            {"enabled": true, "weight": 15, "params": {"good_matches": 20}},
+    "calendario":         {"enabled": true, "weight": 10, "params": {"window_h": 72, "prev_penalty": 0.5, "next_penalty": 0.25, "travel_penalty": 0.25}},
+    "rotacion":           {"enabled": true, "weight": 10, "params": {"days": 3, "score_if_rotation": 0.3}}
+  },
+  "flags": {
+    "MUESTRA_INSUFICIENTE":  {"enabled": true, "action": "force", "verdict": "EVITAR", "params": {"min_matches": 6}},
+    "MOTORES_EN_DESACUERDO": {"enabled": true, "action": "cap",   "verdict": "NEUTRO", "params": {"max_diff": 0.15}},
+    "EDGE_SOSPECHOSO":       {"enabled": true, "action": "cap",   "verdict": "NEUTRO", "params": {"max_pp": 15.0}},
+    "PARTIDO_SIN_CUOTA":     {"enabled": true, "action": "cap",   "verdict": "NEUTRO", "params": {}}
+  },
+  "verdicts": [[75, "FUERTE"], [60, "VALOR"], [45, "NEUTRO"], [0, "EVITAR"]]
+}

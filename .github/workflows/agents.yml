@@ -1,0 +1,165 @@
+name: Agentes
+
+# Matriz en paralelo: un job por liga (ingesta + features + motores + reglas),
+# después las copas (usan el caché de las ligas de su pool) y al final
+# "consolidar" une los JSON, calcula KPIs globales y hace commit.
+# Vercel redespliega el panel con cada commit en main.
+
+on:
+  schedule:
+    # 06:05, 15:05 y 22:05 UTC = 01:05, 10:05 y 17:05 en Bogotá
+    - cron: "5 6 * * *"
+    - cron: "5 15 * * *"
+    - cron: "5 22 * * *"
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Fuente de partidos"
+        type: choice
+        options: [espn, csv_cache, synthetic]
+        default: espn
+      skip_backtest:
+        description: "Omitir el backtest"
+        type: boolean
+        default: false
+      leagues:
+        description: "Ligas separadas por coma (vacío = todas)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agents
+  cancel-in-progress: false
+
+env:
+  MATCH_SOURCE: ${{ inputs.source || 'espn' }}
+  ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+  ODDS_MARKETS: ${{ vars.ODDS_MARKETS || 'h2h' }}
+  PYTHONWARNINGS: ignore
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      stage1: ${{ steps.m.outputs.stage1 }}
+      stage2: ${{ steps.m.outputs.stage2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        name: Matriz desde config/leagues.json
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          only = [x.strip() for x in "${{ inputs.leagues }}".split(",") if x.strip()]
+          ls = json.load(open("config/leagues.json"))["leagues"]
+          ls = [l for l in ls if not only or l["code"] in only]
+          for s in (1, 2):
+              codes = [l["code"] for l in ls if int(l.get("stage", 1)) == s] or ["__none__"]
+              print(f"stage{s}={json.dumps(codes)}")
+          PY
+
+  ligas:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        league: ${{ fromJson(needs.setup.outputs.stage1) }}
+    steps:
+      - uses: actions/checkout@v4
+        if: matrix.league != '__none__'
+      - uses: actions/setup-python@v5
+        if: matrix.league != '__none__'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+        if: matrix.league != '__none__'
+      - name: Agentes de ${{ matrix.league }}
+        if: matrix.league != '__none__'
+        run: |
+          ARGS=""
+          if [ "${{ inputs.skip_backtest }}" = "true" ]; then ARGS="--skip-backtest"; fi
+          python -m agents.runner --league "${{ matrix.league }}" --source "$MATCH_SOURCE" $ARGS \
+            || echo "::warning::${{ matrix.league }} terminó con errores; se publica su estado"
+      - uses: actions/upload-artifact@v4
+        if: matrix.league != '__none__'
+        with:
+          name: league-${{ matrix.league }}
+          path: |
+            site/data/leagues/${{ matrix.league }}.json
+            data/${{ matrix.league }}/
+          if-no-files-found: warn
+          retention-days: 3
+
+  copas:
+    needs: [setup, ligas]
+    if: always() && needs.setup.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        league: ${{ fromJson(needs.setup.outputs.stage2) }}
+    steps:
+      - uses: actions/checkout@v4
+        if: matrix.league != '__none__'
+      - uses: actions/download-artifact@v4
+        if: matrix.league != '__none__'
+        with:
+          pattern: league-*
+          merge-multiple: true
+          path: .
+      - uses: actions/setup-python@v5
+        if: matrix.league != '__none__'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+        if: matrix.league != '__none__'
+      - name: Agentes de ${{ matrix.league }}
+        if: matrix.league != '__none__'
+        run: |
+          ARGS=""
+          if [ "${{ inputs.skip_backtest }}" = "true" ]; then ARGS="--skip-backtest"; fi
+          python -m agents.runner --league "${{ matrix.league }}" --source "$MATCH_SOURCE" $ARGS \
+            || echo "::warning::${{ matrix.league }} terminó con errores; se publica su estado"
+      - uses: actions/upload-artifact@v4
+        if: matrix.league != '__none__'
+        with:
+          name: cup-${{ matrix.league }}
+          path: |
+            site/data/leagues/${{ matrix.league }}.json
+            data/${{ matrix.league }}/
+          if-no-files-found: warn
+          retention-days: 3
+
+  consolidar:
+    needs: [ligas, copas]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: .
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Consolidar
+        run: python -m agents.consolidate --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+      - name: Commit de los datos (Vercel redespliega)
+        if: env.MATCH_SOURCE != 'synthetic'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data data
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "datos: corrida $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
