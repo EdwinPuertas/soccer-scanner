@@ -1,0 +1,15 @@
+{
+  "_doc": "Una liga = una línea en 'leagues'. code = código de liga de ESPN. stage 1 = ligas (corren primero, en paralelo); stage 2 = copas (corren después y usan el caché de las ligas de 'pool'). odds_sport = clave de The Odds API (null si no existe).",
+  "defaults": {"history_days": 730, "lookahead_days": 7, "workers": 12, "backtest_weeks": 30, "min_team_matches": 6},
+  "leagues": [
+    {"code": "eng.1", "name": "Premier League", "country": "Inglaterra", "stage": 1, "odds_sport": "soccer_epl"},
+    {"code": "esp.1", "name": "LaLiga", "country": "España", "stage": 1, "odds_sport": "soccer_spain_la_liga"},
+    {"code": "ita.1", "name": "Serie A", "country": "Italia", "stage": 1, "odds_sport": "soccer_italy_serie_a"},
+    {"code": "ger.1", "name": "Bundesliga", "country": "Alemania", "stage": 1, "odds_sport": "soccer_germany_bundesliga"},
+    {"code": "fra.1", "name": "Ligue 1", "country": "Francia", "stage": 1, "odds_sport": "soccer_france_ligue_one"},
+    {"code": "col.1", "name": "Liga BetPlay", "country": "Colombia", "stage": 1, "odds_sport": null},
+    {"code": "usa.1", "name": "MLS", "country": "EE. UU.", "stage": 1, "odds_sport": "soccer_usa_mls"},
+    {"code": "uefa.champions", "name": "UEFA Champions League", "country": "Europa", "stage": 2, "odds_sport": "soccer_uefa_champs_league", "pool": ["eng.1", "esp.1", "ita.1", "ger.1", "fra.1"]},
+    {"code": "conmebol.libertadores", "name": "Copa Libertadores", "country": "Sudamérica", "stage": 2, "odds_sport": "soccer_conmebol_copa_libertadores", "pool": ["col.1"]}
+  ]
+}

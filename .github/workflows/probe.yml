@@ -1,0 +1,41 @@
+name: Probar fuentes
+
+# Consulta cada fuente desde Actions y hace commit de probe/report.md y de
+# muestras reales de ESPN en tests/fixtures/espn/. Corre a mano o cuando
+# cambia el propio script de prueba.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/probe_sources.py
+      - .github/workflows/probe.yml
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Probar fuentes
+        run: python scripts/probe_sources.py
+      - name: Commit del reporte y las muestras
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe tests/fixtures/espn
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "probe: fuentes $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push
