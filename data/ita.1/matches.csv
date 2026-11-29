@@ -1,0 +1,770 @@
+event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,home,home_abbr,away_id,away,away_abbr,hg,ag,venue,city,country,neutral,h_shots,a_shots,h_sot,a_sot,h_poss,a_poss,h_xg,a_xg,h_formation,a_formation,odds_home,odds_draw,odds_away,odds_provider,summary_ok
+712251,ita.1,2024,2024-11-29T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,119,Hellas Verona,VER,1,0,Unipol Domus,Cagliari,Italy,0,19.0,11.0,5.0,2.0,63.5,36.5,,,3-4-1-2,4-4-2,,,,,1
+712252,ita.1,2024,2024-11-30T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,4007,Monza,MON,1,1,Giuseppe Sinigaglia,Como,Italy,0,17.0,9.0,3.0,3.0,54.3,45.7,,,4-2-3-1,3-4-2-1,,,,,1
+712250,ita.1,2024,2024-11-30T17:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,2574,Empoli,EMP,3,0,Stadio Giuseppe Meazza,Milano,Italy,0,20.0,9.0,4.0,0.0,55.7,44.3,,,4-2-3-1,3-5-2,,,,,1
+712245,ita.1,2024,2024-11-30T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,17530,Venezia,VEN,3,0,Renato Dall'Ara,Bologna,Italy,0,16.0,5.0,9.0,1.0,61.1,38.9,,,4-2-3-1,3-4-2-1,,,,,1
+712246,ita.1,2024,2024-12-01T11:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,3263,Genoa,GEN,0,2,Bluenergy Stadium,Udine,Italy,0,4.0,14.0,2.0,4.0,46.4,53.6,,,4-4-2,4-1-4-1,,,,,1
+712247,ita.1,2024,2024-12-01T14:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,114,Napoli,NAP,0,1,Olimpico Grande Torino,Torino,Italy,0,5.0,16.0,1.0,6.0,48.0,52.0,,,3-5-2,4-3-3,,,,,1
+712249,ita.1,2024,2024-12-01T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,112,Lazio,LAZ,3,1,Ennio Tardini,Parma,Italy,0,12.0,23.0,4.0,8.0,28.1,71.9,,,4-2-3-1,4-3-3,,,,,1
+712243,ita.1,2024,2024-12-01T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,111,Juventus,JUV,1,1,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,10.0,14.0,6.0,3.0,38.1,61.9,,,4-2-3-1,4-2-3-1,,,,,1
+712248,ita.1,2024,2024-12-02T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,105,Atalanta,ATA,0,2,Stadio Olimpico,Roma,Italy,0,5.0,18.0,1.0,7.0,48.4,51.6,,,3-5-1-1,3-4-2-1,,,,,1
+712257,ita.1,2024,2024-12-06T17:30Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,115,Parma,PAR,3,1,Stadio Giuseppe Meazza,Milano,Italy,0,18.0,4.0,5.0,1.0,56.7,43.3,,,3-5-2,4-2-3-1,,,,,1
+712254,ita.1,2024,2024-12-06T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,103,AC Milan,MIL,2,1,New Balance Arena,Bergamo,Italy,0,17.0,6.0,8.0,2.0,51.6,48.4,,,3-4-1-2,4-2-3-1,,,,,1
+712256,ita.1,2024,2024-12-07T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,239,Torino,TOR,0,0,Luigi Ferraris,Genova,Italy,0,5.0,10.0,1.0,3.0,51.6,48.4,,,4-2-3-1,3-5-2,,,,,1
+712259,ita.1,2024,2024-12-07T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,107,Bologna,BOL,2,2,Allianz Stadium,Torino,Italy,0,10.0,10.0,3.0,4.0,54.2,45.8,,,4-2-3-1,4-2-3-1,,,,,1
+712253,ita.1,2024,2024-12-07T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,113,Lecce,LEC,4,1,Stadio Olimpico,Roma,Italy,0,23.0,3.0,9.0,1.0,59.6,40.4,,,3-4-1-2,3-4-1-2,,,,,1
+712255,ita.1,2024,2024-12-08T11:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2925,Cagliari,CAG,1,0,Artemio Franchi,Firenze,Italy,0,8.0,8.0,3.0,1.0,49.1,50.9,,,4-2-3-1,4-2-3-1,,,,,1
+712262,ita.1,2024,2024-12-08T14:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,2574,Empoli,EMP,1,4,Stadio Marcantonio Bentegodi,Verona,Italy,0,12.0,15.0,3.0,5.0,50.5,49.5,,,4-2-3-1,3-4-2-1,,,,,1
+712258,ita.1,2024,2024-12-08T17:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,2572,Como,COMO,2,2,Pier Luigi Penzo,Venezia,Italy,0,8.0,10.0,4.0,4.0,33.8,66.2,,,3-4-2-1,4-2-3-1,,,,,1
+712261,ita.1,2024,2024-12-08T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,112,Lazio,LAZ,0,1,Diego Armando Maradona,Napoli,Italy,0,12.0,7.0,1.0,3.0,56.8,43.2,,,4-3-3,4-2-3-1,,,,,1
+712260,ita.1,2024,2024-12-09T19:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,118,Udinese,UDI,1,2,U-Power Stadium,Monza,Italy,0,27.0,10.0,4.0,3.0,66.7,33.3,,,3-4-2-1,4-4-2,,,,,1
+712272,ita.1,2024,2024-12-13T19:45Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,239,Torino,TOR,0,1,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,10.0,14.0,4.0,4.0,58.7,41.3,,,3-4-2-1,3-5-2,,,,,1
+712270,ita.1,2024,2024-12-14T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,105,Atalanta,ATA,0,1,Unipol Domus,Cagliari,Italy,0,12.0,12.0,8.0,2.0,43.8,56.2,,,3-5-2,3-4-2-1,,,,,1
+712268,ita.1,2024,2024-12-14T17:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,114,Napoli,NAP,1,3,Bluenergy Stadium,Udine,Italy,0,7.0,17.0,3.0,4.0,29.6,70.4,,,3-5-2,4-3-3,,,,,1
+712267,ita.1,2024,2024-12-14T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,17530,Venezia,VEN,2,2,Allianz Stadium,Torino,Italy,0,12.0,8.0,4.0,2.0,68.9,31.1,,,4-2-3-1,3-4-2-1,,,,,1
+712264,ita.1,2024,2024-12-15T11:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,4007,Monza,MON,2,1,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,11.0,9.0,4.0,0.0,44.6,55.4,,,4-3-3,3-4-2-1,,,,,1
+712266,ita.1,2024,2024-12-15T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,119,Hellas Verona,VER,2,3,Ennio Tardini,Parma,Italy,0,19.0,17.0,8.0,6.0,55.2,44.8,,,4-2-3-1,3-4-2-1,,,,,1
+712269,ita.1,2024,2024-12-15T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,109,Fiorentina,FIO,1,0,Renato Dall'Ara,Bologna,Italy,0,16.0,10.0,6.0,4.0,51.1,48.9,,,4-2-3-1,4-2-3-1,,,,,1
+712271,ita.1,2024,2024-12-15T17:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,104,AS Roma,ROMA,2,0,Giuseppe Sinigaglia,Como,Italy,0,18.0,6.0,7.0,1.0,38.3,61.7,,,4-2-3-1,3-4-2-1,,,,,1
+712265,ita.1,2024,2024-12-15T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,3263,Genoa,GEN,0,0,Stadio Giuseppe Meazza,Milano,Italy,0,22.0,5.0,4.0,0.0,56.9,43.1,,,4-2-3-1,4-2-3-1,,,,,1
+712263,ita.1,2024,2024-12-16T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,110,Internazionale,INT,0,6,Stadio Olimpico,Roma,Italy,0,9.0,12.0,2.0,7.0,51.6,48.4,,,4-2-3-1,3-1-4-2,,,,,1
+712276,ita.1,2024,2024-12-20T19:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,103,AC Milan,MIL,0,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,10.0,14.0,2.0,6.0,35.4,64.6,,,3-4-1-2,4-2-3-1,,,,,1
+712281,ita.1,2024,2024-12-21T14:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,107,Bologna,BOL,0,2,Olimpico Grande Torino,Torino,Italy,0,6.0,8.0,0.0,5.0,41.9,58.1,,,3-5-2,4-2-3-1,,,,,1
+712275,ita.1,2024,2024-12-21T17:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,114,Napoli,NAP,1,2,Luigi Ferraris,Genova,Italy,0,11.0,12.0,3.0,2.0,38.8,61.2,,,4-2-3-1,4-3-3,,,,,1
+712278,ita.1,2024,2024-12-21T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,112,Lazio,LAZ,1,2,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,11.0,13.0,2.0,7.0,40.4,59.6,,,4-3-3,4-2-3-1,,,,,1
+712280,ita.1,2024,2024-12-22T11:30Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,115,Parma,PAR,5,0,Stadio Olimpico,Roma,Italy,0,19.0,9.0,9.0,3.0,59.1,40.9,,,3-4-2-1,4-2-3-1,,,,,1
+712282,ita.1,2024,2024-12-22T14:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,2925,Cagliari,CAG,2,1,Pier Luigi Penzo,Venezia,Italy,0,12.0,14.0,6.0,7.0,31.7,68.3,,,3-4-2-1,3-5-1-1,,,,,1
+712273,ita.1,2024,2024-12-22T17:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,2574,Empoli,EMP,3,2,New Balance Arena,Bergamo,Italy,0,16.0,7.0,7.0,3.0,65.1,34.9,,,3-4-2-1,3-4-2-1,,,,,1
+712279,ita.1,2024,2024-12-22T19:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,111,Juventus,JUV,1,2,U-Power Stadium,Monza,Italy,0,17.0,16.0,5.0,9.0,45.1,54.9,,,3-4-2-1,4-2-3-1,,,,,1
+712274,ita.1,2024,2024-12-23T17:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,118,Udinese,UDI,1,2,Artemio Franchi,Firenze,Italy,0,15.0,11.0,3.0,4.0,50.6,49.4,,,4-2-3-1,3-5-2,,,,,1
+712277,ita.1,2024,2024-12-23T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,2572,Como,COMO,2,0,Stadio Giuseppe Meazza,Milano,Italy,0,17.0,8.0,5.0,4.0,62.5,37.5,,,3-1-4-2,5-4-1,,,,,1
+712286,ita.1,2024,2024-12-28T14:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,3263,Genoa,GEN,1,2,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,12.0,14.0,8.0,5.0,59.1,40.9,,,4-4-2,4-2-3-1,,,,,1
+712291,ita.1,2024,2024-12-28T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,4007,Monza,MON,2,1,Ennio Tardini,Parma,Italy,0,9.0,10.0,3.0,4.0,44.1,55.9,,,4-3-3,3-4-1-2,,,,,1
+712288,ita.1,2024,2024-12-28T17:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,110,Internazionale,INT,0,3,Unipol Domus,Cagliari,Italy,0,5.0,20.0,1.0,5.0,34.5,65.5,,,4-2-3-1,3-1-4-2,,,,,1
+712287,ita.1,2024,2024-12-28T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,105,Atalanta,ATA,1,1,Stadio Olimpico,Roma,Italy,0,11.0,14.0,5.0,4.0,40.0,60.0,,,4-2-3-1,3-4-1-2,,,,,1
+712284,ita.1,2024,2024-12-29T11:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,239,Torino,TOR,2,2,Bluenergy Stadium,Udine,Italy,0,10.0,12.0,3.0,6.0,43.5,56.5,,,3-5-2,3-5-2,,,,,1
+712290,ita.1,2024,2024-12-29T14:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,17530,Venezia,VEN,1,0,Diego Armando Maradona,Napoli,Italy,0,25.0,4.0,8.0,2.0,66.6,33.4,,,4-3-3,3-4-1-2,,,,,1
+712285,ita.1,2024,2024-12-29T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,109,Fiorentina,FIO,2,2,Allianz Stadium,Torino,Italy,0,15.0,11.0,5.0,4.0,61.9,38.1,,,4-2-3-1,4-2-3-1,,,,,1
+712289,ita.1,2024,2024-12-29T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,104,AS Roma,ROMA,1,1,Stadio Giuseppe Meazza,Milano,Italy,0,21.0,12.0,7.0,5.0,45.4,54.6,,,4-2-3-1,3-4-2-1,,,,,1
+712292,ita.1,2024,2024-12-30T17:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,113,Lecce,LEC,2,0,Giuseppe Sinigaglia,Como,Italy,0,15.0,11.0,8.0,1.0,56.6,43.4,,,4-2-3-1,4-3-3,,,,,1
+712283,ita.1,2024,2024-12-30T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,119,Hellas Verona,VER,2,3,Renato Dall'Ara,Bologna,Italy,0,23.0,7.0,8.0,3.0,67.3,32.7,,,4-2-3-1,5-3-2,,,,,1
+712297,ita.1,2024,2025-01-04T14:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,2574,Empoli,EMP,1,1,Pier Luigi Penzo,Venezia,Italy,0,8.0,18.0,3.0,6.0,50.1,49.9,,,3-5-2,3-1-4-2,,,,,1
+712299,ita.1,2024,2025-01-04T17:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,114,Napoli,NAP,0,3,Artemio Franchi,Firenze,Italy,0,14.0,10.0,2.0,4.0,48.1,51.9,,,3-4-2-1,4-3-3,,,,,1
+712298,ita.1,2024,2025-01-04T19:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,118,Udinese,UDI,0,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,13.0,15.0,3.0,6.0,37.1,62.9,,,3-4-1-2,3-5-2,,,,,1
+712295,ita.1,2024,2025-01-05T11:30Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,2925,Cagliari,CAG,1,2,U-Power Stadium,Monza,Italy,0,6.0,13.0,2.0,4.0,53.2,46.8,,,3-4-2-1,4-4-2,,,,,1
+712296,ita.1,2024,2025-01-05T14:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,3263,Genoa,GEN,0,0,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,10.0,4.0,3.0,1.0,62.9,37.1,,,4-3-3,4-1-4-1,,,,,1
+712293,ita.1,2024,2025-01-05T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,115,Parma,PAR,0,0,Olimpico Grande Torino,Torino,Italy,0,12.0,10.0,4.0,3.0,61.6,38.4,,,3-4-2-1,4-3-3,,,,,1
+712294,ita.1,2024,2025-01-05T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,112,Lazio,LAZ,2,0,Stadio Olimpico,Roma,Italy,0,7.0,16.0,5.0,6.0,32.9,67.1,,,3-5-2,4-2-3-1,,,,,1
+712308,ita.1,2024,2025-01-10T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,2572,Como,COMO,1,1,Stadio Olimpico,Roma,Italy,0,12.0,17.0,4.0,4.0,36.3,63.7,,,4-2-3-1,4-2-3-1,,,,,1
+712306,ita.1,2024,2025-01-11T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,105,Atalanta,ATA,0,0,Bluenergy Stadium,Udine,Italy,0,12.0,4.0,3.0,2.0,45.6,54.4,,,3-5-2,3-4-1-2,,,,,1
+712310,ita.1,2024,2025-01-11T14:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,113,Lecce,LEC,1,3,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,15.0,14.0,5.0,6.0,49.6,50.4,,,3-4-2-1,4-3-3,,,,,1
+712305,ita.1,2024,2025-01-11T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,111,Juventus,JUV,1,1,Olimpico Grande Torino,Torino,Italy,0,11.0,15.0,2.0,9.0,41.6,58.4,,,4-4-2,4-2-3-1,,,,,1
+712312,ita.1,2024,2025-01-11T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,2925,Cagliari,CAG,1,1,Stadio Giuseppe Meazza,Milano,Italy,0,24.0,6.0,11.0,2.0,68.1,31.9,,,4-3-3,4-4-1-1,,,,,1
+712309,ita.1,2024,2025-01-12T11:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,115,Parma,PAR,1,0,Luigi Ferraris,Genova,Italy,0,14.0,9.0,4.0,3.0,61.2,38.8,,,4-1-4-1,4-2-3-1,,,,,1
+712307,ita.1,2024,2025-01-12T14:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,110,Internazionale,INT,0,1,Pier Luigi Penzo,Venezia,Italy,0,7.0,17.0,2.0,6.0,40.9,59.1,,,3-5-2,3-1-4-2,,,,,1
+712311,ita.1,2024,2025-01-12T17:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,104,AS Roma,ROMA,2,2,Renato Dall'Ara,Bologna,Italy,0,14.0,11.0,8.0,4.0,53.9,46.1,,,4-2-3-1,3-5-2,,,,,1
+712304,ita.1,2024,2025-01-12T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,119,Hellas Verona,VER,2,0,Diego Armando Maradona,Napoli,Italy,0,14.0,6.0,3.0,2.0,69.1,30.9,,,4-3-3,3-4-1-2,,,,,1
+712303,ita.1,2024,2025-01-13T19:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,109,Fiorentina,FIO,2,1,U-Power Stadium,Monza,Italy,0,10.0,11.0,3.0,2.0,34.3,65.7,,,3-4-2-1,4-2-3-1,,,,,1
+712300,ita.1,2024,2025-01-14T17:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,103,AC Milan,MIL,1,2,Giuseppe Sinigaglia,Como,Italy,0,12.0,12.0,4.0,6.0,51.1,48.9,,,3-4-2-1,4-2-3-1,,,,,1
+712301,ita.1,2024,2025-01-14T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,111,Juventus,JUV,1,1,New Balance Arena,Bergamo,Italy,0,17.0,17.0,6.0,9.0,60.4,39.6,,,3-4-1-2,4-2-3-1,,,,,1
+712302,ita.1,2024,2025-01-15T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,107,Bologna,BOL,2,2,Stadio Giuseppe Meazza,Milano,Italy,0,12.0,14.0,6.0,6.0,47.8,52.2,,,3-5-2,4-2-3-1,,,,,1
+712314,ita.1,2024,2025-01-17T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,3263,Genoa,GEN,3,1,Stadio Olimpico,Roma,Italy,0,16.0,7.0,7.0,3.0,52.7,47.3,,,3-5-2,4-2-3-1,,,,,1
+712315,ita.1,2024,2025-01-18T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,4007,Monza,MON,3,1,Renato Dall'Ara,Bologna,Italy,0,18.0,3.0,7.0,1.0,58.6,41.4,,,4-2-3-1,4-4-2,,,,,1
+712317,ita.1,2024,2025-01-18T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,103,AC Milan,MIL,2,0,Allianz Stadium,Torino,Italy,0,15.0,13.0,6.0,3.0,60.0,40.0,,,4-2-3-1,4-3-3,,,,,1
+712316,ita.1,2024,2025-01-18T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,114,Napoli,NAP,2,3,New Balance Arena,Bergamo,Italy,0,15.0,6.0,6.0,3.0,56.6,43.4,,,3-4-1-2,4-3-3,,,,,1
+712320,ita.1,2024,2025-01-19T11:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,239,Torino,TOR,1,1,Artemio Franchi,Firenze,Italy,0,20.0,6.0,6.0,3.0,53.8,46.2,,,4-2-3-1,4-4-2,,,,,1
+712313,ita.1,2024,2025-01-19T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,17530,Venezia,VEN,1,1,Ennio Tardini,Parma,Italy,0,19.0,7.0,8.0,2.0,59.5,40.5,,,4-2-3-1,3-5-2,,,,,1
+712318,ita.1,2024,2025-01-19T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,113,Lecce,LEC,4,1,Unipol Domus,Cagliari,Italy,0,19.0,7.0,7.0,2.0,49.8,50.2,,,4-4-1-1,4-3-3,,,,,1
+712321,ita.1,2024,2025-01-19T17:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,112,Lazio,LAZ,0,3,Stadio Marcantonio Bentegodi,Verona,Italy,0,16.0,14.0,3.0,5.0,35.0,65.0,,,3-4-1-2,4-2-3-1,,,,,1
+712322,ita.1,2024,2025-01-19T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,2574,Empoli,EMP,3,1,Stadio Giuseppe Meazza,Milano,Italy,0,19.0,5.0,7.0,1.0,68.5,31.5,,,3-5-2,5-3-2,,,,,1
+712319,ita.1,2024,2025-01-20T19:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,118,Udinese,UDI,4,1,Giuseppe Sinigaglia,Como,Italy,0,11.0,6.0,8.0,2.0,51.0,49.0,,,4-2-3-1,3-5-2,,,,,1
+712325,ita.1,2024,2025-01-24T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,2925,Cagliari,CAG,2,0,Olimpico Grande Torino,Torino,Italy,0,19.0,6.0,6.0,1.0,49.9,50.1,,,4-4-2,4-4-1-1,,,,,1
+712323,ita.1,2024,2025-01-25T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,105,Atalanta,ATA,1,2,Giuseppe Sinigaglia,Como,Italy,0,15.0,5.0,5.0,3.0,54.0,46.0,,,4-2-3-1,3-4-1-2,,,,,1
+712326,ita.1,2024,2025-01-25T17:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,111,Juventus,JUV,2,1,Diego Armando Maradona,Napoli,Italy,0,14.0,5.0,3.0,2.0,49.3,50.7,,,4-3-3,4-2-3-1,,,,,1
+712332,ita.1,2024,2025-01-25T19:45Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,107,Bologna,BOL,1,1,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,5.0,9.0,1.0,8.0,36.2,63.8,,,3-4-2-1,4-2-3-1,,,,,1
+712327,ita.1,2024,2025-01-26T11:30Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,115,Parma,PAR,3,2,Stadio Giuseppe Meazza,Milano,Italy,0,14.0,12.0,5.0,5.0,60.6,39.4,,,4-3-3,4-2-3-1,,,,,1
+712324,ita.1,2024,2025-01-26T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,104,AS Roma,ROMA,1,2,Bluenergy Stadium,Udine,Italy,0,10.0,16.0,3.0,10.0,48.7,51.3,,,3-5-2,3-5-1-1,,,,,1
+712330,ita.1,2024,2025-01-26T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,110,Internazionale,INT,0,4,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,17.0,9.0,4.0,5.0,49.8,50.2,,,4-3-3,3-5-2,,,,,1
+712329,ita.1,2024,2025-01-26T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,109,Fiorentina,FIO,1,2,Stadio Olimpico,Roma,Italy,0,22.0,7.0,3.0,3.0,70.1,29.9,,,4-2-3-1,4-4-2,,,,,1
+712331,ita.1,2024,2025-01-27T17:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,119,Hellas Verona,VER,1,1,Pier Luigi Penzo,Venezia,Italy,0,9.0,21.0,1.0,5.0,49.3,50.7,,,3-5-2,3-4-1-2,,,,,1
+712328,ita.1,2024,2025-01-27T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,4007,Monza,MON,2,0,Luigi Ferraris,Genova,Italy,0,18.0,5.0,6.0,1.0,49.9,50.1,,,4-2-3-1,3-4-2-1,,,,,1
+712339,ita.1,2024,2025-01-31T19:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,113,Lecce,LEC,1,3,Ennio Tardini,Parma,Italy,0,19.0,6.0,7.0,3.0,46.9,53.1,,,4-2-3-1,4-3-3,,,,,1
+712338,ita.1,2024,2025-02-01T14:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,119,Hellas Verona,VER,0,1,U-Power Stadium,Monza,Italy,0,9.0,12.0,2.0,4.0,66.0,34.0,,,3-4-2-1,3-4-1-2,,,,,1
+712341,ita.1,2024,2025-02-01T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,17530,Venezia,VEN,3,2,Bluenergy Stadium,Udine,Italy,0,13.0,14.0,5.0,3.0,52.4,47.6,,,4-4-2,3-5-2,,,,,1
+712337,ita.1,2024,2025-02-01T17:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,239,Torino,TOR,1,1,New Balance Arena,Bergamo,Italy,0,22.0,5.0,10.0,3.0,65.4,34.6,,,3-4-1-2,5-4-1,,,,,1
+712333,ita.1,2024,2025-02-01T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,2572,Como,COMO,2,0,Renato Dall'Ara,Bologna,Italy,0,15.0,8.0,4.0,1.0,50.5,49.5,,,4-2-3-1,4-1-4-1,,,,,1
+712336,ita.1,2024,2025-02-02T11:30Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,2574,Empoli,EMP,4,1,Allianz Stadium,Torino,Italy,0,23.0,10.0,8.0,3.0,55.9,44.1,,,4-2-3-1,3-4-2-1,,,,,1
+712340,ita.1,2024,2025-02-02T14:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,3263,Genoa,GEN,2,1,Artemio Franchi,Firenze,Italy,0,7.0,17.0,6.0,3.0,40.4,59.6,,,4-2-3-1,4-2-3-1,,,,,1
+712342,ita.1,2024,2025-02-02T17:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,110,Internazionale,INT,1,1,Stadio Giuseppe Meazza,Milano,Italy,0,10.0,16.0,4.0,6.0,37.5,62.5,,,4-3-3,3-5-2,,,,,1
+712335,ita.1,2024,2025-02-02T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,114,Napoli,NAP,1,1,Stadio Olimpico,Roma,Italy,0,12.0,5.0,2.0,2.0,51.2,48.8,,,4-3-3,4-3-3,,,,,1
+712334,ita.1,2024,2025-02-03T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,112,Lazio,LAZ,1,2,,,,0,15.0,11.0,5.0,6.0,38.8,61.2,,,4-4-1-1,4-2-3-1,,,,,1
+712244,ita.1,2024,2025-02-06T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,110,Internazionale,INT,3,0,Artemio Franchi,Firenze,Italy,0,10.0,11.0,6.0,2.0,28.1,71.9,,,4-2-3-1,3-5-2,,,,,1
+712352,ita.1,2024,2025-02-07T19:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,111,Juventus,JUV,1,2,Giuseppe Sinigaglia,Como,Italy,0,16.0,8.0,6.0,3.0,52.2,47.8,,,4-2-3-1,4-2-3-1,,,,,1
+712349,ita.1,2024,2025-02-08T14:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,105,Atalanta,ATA,0,5,Stadio Marcantonio Bentegodi,Verona,Italy,0,19.0,17.0,8.0,7.0,38.0,62.0,,,3-4-1-2,3-4-2-1,,,,,1
+712348,ita.1,2024,2025-02-08T17:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,103,AC Milan,MIL,0,2,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,8.0,16.0,0.0,5.0,37.7,62.3,,,3-4-2-1,4-2-3-1,,,,,1
+712343,ita.1,2024,2025-02-08T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,3263,Genoa,GEN,1,1,Olimpico Grande Torino,Torino,Italy,0,10.0,6.0,3.0,2.0,56.5,43.5,,,3-4-2-1,4-4-2,,,,,1
+712347,ita.1,2024,2025-02-09T11:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,104,AS Roma,ROMA,0,1,Pier Luigi Penzo,Venezia,Italy,0,12.0,13.0,3.0,5.0,63.3,36.7,,,3-4-2-1,3-4-2-1,,,,,1
+712346,ita.1,2024,2025-02-09T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,115,Parma,PAR,2,1,Unipol Domus,Cagliari,Italy,0,14.0,9.0,3.0,1.0,38.5,61.5,,,4-4-1-1,4-3-3,,,,,1
+712351,ita.1,2024,2025-02-09T14:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,4007,Monza,MON,5,1,Stadio Olimpico,Roma,Italy,0,26.0,3.0,10.0,1.0,61.0,39.0,,,4-2-3-1,3-4-2-1,,,,,1
+712345,ita.1,2024,2025-02-09T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,107,Bologna,BOL,0,0,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,6.0,8.0,1.0,2.0,41.0,59.0,,,4-2-3-1,4-2-3-1,,,,,1
+712344,ita.1,2024,2025-02-09T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,118,Udinese,UDI,1,1,Diego Armando Maradona,Napoli,Italy,0,18.0,8.0,4.0,4.0,61.8,38.2,,,4-3-3,4-2-3-1,,,,,1
+712350,ita.1,2024,2025-02-10T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,109,Fiorentina,FIO,2,1,Stadio Giuseppe Meazza,Milano,Italy,0,22.0,7.0,8.0,2.0,62.3,37.7,,,3-5-2,3-5-1-1,,,,,1
+712356,ita.1,2024,2025-02-14T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,239,Torino,TOR,3,2,Renato Dall'Ara,Bologna,Italy,0,22.0,8.0,6.0,5.0,65.7,34.3,,,4-2-3-1,4-2-3-1,,,,,1
+712355,ita.1,2024,2025-02-15T14:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,2925,Cagliari,CAG,0,0,New Balance Arena,Bergamo,Italy,0,9.0,3.0,2.0,0.0,58.7,41.3,,,3-4-2-1,4-5-1,,,,,1
+712358,ita.1,2024,2025-02-15T17:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,114,Napoli,NAP,2,2,Stadio Olimpico,Roma,Italy,0,12.0,5.0,5.0,2.0,52.7,47.3,,,4-2-3-1,3-5-2,,,,,1
+712361,ita.1,2024,2025-02-15T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,119,Hellas Verona,VER,1,0,Stadio Giuseppe Meazza,Milano,Italy,0,18.0,7.0,3.0,2.0,73.7,26.3,,,4-2-3-1,3-5-1-1,,,,,1
+712357,ita.1,2024,2025-02-16T11:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2572,Como,COMO,0,2,Artemio Franchi,Firenze,Italy,0,5.0,8.0,3.0,4.0,50.4,49.6,,,4-2-3-1,4-3-3,,,,,1
+712353,ita.1,2024,2025-02-16T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,2574,Empoli,EMP,3,0,Bluenergy Stadium,Udine,Italy,0,17.0,16.0,9.0,4.0,57.1,42.9,,,4-4-2,3-5-2,,,,,1
+712362,ita.1,2024,2025-02-16T14:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,113,Lecce,LEC,0,0,U-Power Stadium,Monza,Italy,0,8.0,19.0,3.0,5.0,56.3,43.7,,,3-4-2-1,4-2-3-1,,,,,1
+712354,ita.1,2024,2025-02-16T17:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,104,AS Roma,ROMA,0,1,Ennio Tardini,Parma,Italy,0,5.0,16.0,1.0,4.0,28.3,71.7,,,4-3-3,3-5-2,,,,,1
+712359,ita.1,2024,2025-02-16T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,110,Internazionale,INT,1,0,Allianz Stadium,Torino,Italy,0,0.0,0.0,0.0,0.0,0.0,0.0,,,4-2-3-1,3-5-2,,,,,1
+712360,ita.1,2024,2025-02-17T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,17530,Venezia,VEN,2,0,Luigi Ferraris,Genova,Italy,0,14.0,7.0,5.0,3.0,50.3,49.7,,,4-4-2,3-5-2,,,,,1
+712363,ita.1,2024,2025-02-21T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,118,Udinese,UDI,0,1,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,10.0,12.0,1.0,5.0,45.4,54.6,,,4-2-3-1,4-4-2,,,,,1
+712366,ita.1,2024,2025-02-22T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,107,Bologna,BOL,2,0,Ennio Tardini,Parma,Italy,0,4.0,16.0,3.0,1.0,25.6,74.4,,,4-3-3,4-3-3,,,,,1
+712368,ita.1,2024,2025-02-22T14:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,112,Lazio,LAZ,0,0,Pier Luigi Penzo,Venezia,Italy,0,9.0,9.0,2.0,3.0,36.9,63.1,,,3-5-1-1,4-2-3-1,,,,,1
+712364,ita.1,2024,2025-02-22T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,103,AC Milan,MIL,2,1,Olimpico Grande Torino,Torino,Italy,0,9.0,26.0,3.0,8.0,35.3,64.7,,,4-2-3-1,4-2-3-1,,,,,1
+712371,ita.1,2024,2025-02-22T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,3263,Genoa,GEN,1,0,Stadio Giuseppe Meazza,Milano,Italy,0,18.0,11.0,5.0,2.0,62.4,37.6,,,3-1-4-2,4-2-3-1,,,,,1
+712367,ita.1,2024,2025-02-23T11:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,114,Napoli,NAP,2,1,Giuseppe Sinigaglia,Como,Italy,0,8.0,13.0,3.0,4.0,42.9,57.1,,,4-3-2-1,3-5-2,,,,,1
+712370,ita.1,2024,2025-02-23T14:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,109,Fiorentina,FIO,1,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,7.0,8.0,3.0,3.0,43.0,57.0,,,3-4-2-1,4-2-3-1,,,,,1
+712369,ita.1,2024,2025-02-23T17:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,105,Atalanta,ATA,0,5,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,10.0,14.0,1.0,8.0,46.4,53.6,,,3-1-4-2,3-4-2-1,,,,,1
+712372,ita.1,2024,2025-02-23T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,111,Juventus,JUV,0,1,Unipol Domus,Cagliari,Italy,0,8.0,14.0,2.0,7.0,39.3,60.7,,,4-5-1,4-2-3-1,,,,,1
+712365,ita.1,2024,2025-02-24T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,4007,Monza,MON,4,0,Stadio Olimpico,Roma,Italy,0,23.0,5.0,6.0,2.0,64.6,35.4,,,3-4-2-1,3-4-2-1,,,,,1
+712200,ita.1,2024,2025-02-27T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,103,AC Milan,MIL,2,1,Renato Dall'Ara,Bologna,Italy,0,14.0,8.0,4.0,4.0,57.1,42.9,,,4-2-3-1,4-2-3-1,,,,,1
+712379,ita.1,2024,2025-02-28T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,113,Lecce,LEC,1,0,Artemio Franchi,Firenze,Italy,0,10.0,8.0,3.0,3.0,47.4,52.6,,,3-5-2,4-2-3-1,,,,,1
+712381,ita.1,2024,2025-03-01T14:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,17530,Venezia,VEN,0,0,New Balance Arena,Bergamo,Italy,0,18.0,8.0,3.0,2.0,59.3,40.7,,,3-4-2-1,3-5-2,,,,,1
+712374,ita.1,2024,2025-03-01T17:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,110,Internazionale,INT,1,1,Diego Armando Maradona,Napoli,Italy,0,19.0,6.0,4.0,1.0,62.1,37.9,,,4-3-3,3-5-2,,,,,1
+712382,ita.1,2024,2025-03-01T19:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,115,Parma,PAR,1,0,Bluenergy Stadium,Udine,Italy,0,20.0,9.0,6.0,4.0,42.9,57.1,,,4-4-2,4-3-3,,,,,1
+712375,ita.1,2024,2025-03-02T11:30Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,239,Torino,TOR,0,2,U-Power Stadium,Monza,Italy,0,9.0,13.0,2.0,7.0,52.7,47.3,,,3-5-2,4-2-3-1,,,,,1
+712378,ita.1,2024,2025-03-02T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,2574,Empoli,EMP,1,1,Luigi Ferraris,Genova,Italy,0,4.0,7.0,1.0,1.0,60.6,39.4,,,3-4-2-1,3-4-2-1,,,,,1
+712380,ita.1,2024,2025-03-02T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,2925,Cagliari,CAG,2,1,Renato Dall'Ara,Bologna,Italy,0,15.0,2.0,5.0,1.0,63.2,36.8,,,4-2-3-1,4-4-2,,,,,1
+712373,ita.1,2024,2025-03-02T17:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,2572,Como,COMO,2,1,Stadio Olimpico,Roma,Italy,0,11.0,10.0,4.0,3.0,47.8,52.2,,,3-4-2-1,4-3-3,,,,,1
+712376,ita.1,2024,2025-03-02T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,112,Lazio,LAZ,1,2,Stadio Giuseppe Meazza,Milano,Italy,0,15.0,21.0,4.0,8.0,60.5,39.5,,,4-2-3-1,4-2-3-1,,,,,1
+712377,ita.1,2024,2025-03-03T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,119,Hellas Verona,VER,2,0,Allianz Stadium,Torino,Italy,0,27.0,5.0,9.0,2.0,76.1,23.9,,,4-2-3-1,5-3-2,,,,,1
+712391,ita.1,2024,2025-03-07T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,3263,Genoa,GEN,1,1,Unipol Domus,Cagliari,Italy,0,9.0,8.0,1.0,2.0,46.6,53.4,,,4-2-3-1,4-2-3-1,,,,,1
+712390,ita.1,2024,2025-03-08T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,17530,Venezia,VEN,1,1,Giuseppe Sinigaglia,Como,Italy,0,12.0,10.0,7.0,5.0,55.9,44.1,,,4-3-3,3-5-2,,,,,1
+712392,ita.1,2024,2025-03-08T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,239,Torino,TOR,2,2,Ennio Tardini,Parma,Italy,0,12.0,6.0,4.0,2.0,51.8,48.2,,,4-3-3,4-2-3-1,,,,,1
+712384,ita.1,2024,2025-03-08T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,103,AC Milan,MIL,2,3,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,11.0,16.0,3.0,9.0,29.5,70.5,,,4-2-3-1,4-2-3-1,,,,,1
+712387,ita.1,2024,2025-03-08T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,4007,Monza,MON,3,2,Stadio Giuseppe Meazza,Milano,Italy,0,0.0,0.0,0.0,0.0,0.0,0.0,,,3-5-2,3-5-2,,,,,1
+712388,ita.1,2024,2025-03-09T11:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,107,Bologna,BOL,1,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,7.0,12.0,2.0,6.0,32.0,68.0,,,3-4-2-1,4-2-3-1,,,,,1
+712383,ita.1,2024,2025-03-09T14:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,109,Fiorentina,FIO,2,1,Diego Armando Maradona,Napoli,Italy,0,19.0,7.0,11.0,2.0,48.8,51.2,,,3-5-2,3-5-1-1,,,,,1
+712389,ita.1,2024,2025-03-09T17:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,104,AS Roma,ROMA,0,1,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,3.0,15.0,1.0,6.0,36.2,63.8,,,3-4-2-1,3-4-2-1,,,,,1
+712386,ita.1,2024,2025-03-09T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,105,Atalanta,ATA,0,4,Allianz Stadium,Torino,Italy,0,9.0,19.0,2.0,9.0,63.1,36.9,,,4-2-3-1,3-4-3,,,,,1
+712385,ita.1,2024,2025-03-10T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,118,Udinese,UDI,1,1,Stadio Olimpico,Roma,Italy,0,10.0,15.0,5.0,4.0,49.0,51.0,,,4-2-3-1,3-5-2,,,,,1
+712396,ita.1,2024,2025-03-14T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,113,Lecce,LEC,2,1,Luigi Ferraris,Genova,Italy,0,8.0,15.0,2.0,2.0,43.7,56.3,,,4-2-3-1,4-2-3-1,,,,,1
+712398,ita.1,2024,2025-03-15T14:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,115,Parma,PAR,1,1,U-Power Stadium,Monza,Italy,0,12.0,14.0,4.0,6.0,44.8,55.2,,,3-5-2,4-3-3,,,,,1
+712401,ita.1,2024,2025-03-15T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,119,Hellas Verona,VER,0,1,Bluenergy Stadium,Udine,Italy,0,11.0,7.0,3.0,2.0,63.9,36.1,,,4-4-2,3-4-1-2,,,,,1
+712397,ita.1,2024,2025-03-15T17:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,2572,Como,COMO,2,1,Stadio Giuseppe Meazza,Milano,Italy,0,9.0,15.0,3.0,6.0,42.0,58.0,,,4-2-3-1,4-2-3-1,,,,,1
+712400,ita.1,2024,2025-03-15T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,2574,Empoli,EMP,1,0,Olimpico Grande Torino,Torino,Italy,0,13.0,16.0,3.0,2.0,50.6,49.4,,,4-3-3,3-4-2-1,,,,,1
+712402,ita.1,2024,2025-03-16T11:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,114,Napoli,NAP,0,0,Pier Luigi Penzo,Venezia,Italy,0,12.0,15.0,4.0,7.0,42.4,57.6,,,3-5-2,4-2-3-1,,,,,1
+712394,ita.1,2024,2025-03-16T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,112,Lazio,LAZ,5,0,Renato Dall'Ara,Bologna,Italy,0,13.0,7.0,7.0,2.0,51.6,48.4,,,4-2-3-1,4-2-3-1,,,,,1
+712399,ita.1,2024,2025-03-16T15:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,2925,Cagliari,CAG,1,0,Stadio Olimpico,Roma,Italy,0,13.0,11.0,1.0,5.0,61.0,39.0,,,3-4-2-1,3-5-1-1,,,,,1
+712395,ita.1,2024,2025-03-16T17:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,111,Juventus,JUV,3,0,Artemio Franchi,Firenze,Italy,0,9.0,11.0,3.0,2.0,36.7,63.3,,,3-5-1-1,4-2-3-1,,,,,1
+712393,ita.1,2024,2025-03-16T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,110,Internazionale,INT,0,2,New Balance Arena,Bergamo,Italy,0,16.0,14.0,3.0,5.0,49.3,50.7,,,3-4-1-2,3-5-2,,,,,1
+712404,ita.1,2024,2025-03-29T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,2574,Empoli,EMP,1,1,Giuseppe Sinigaglia,Como,Italy,0,16.0,14.0,5.0,4.0,71.4,28.6,,,4-2-3-1,3-4-2-1,,,,,1
+712408,ita.1,2024,2025-03-29T14:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,107,Bologna,BOL,0,1,Pier Luigi Penzo,Venezia,Italy,0,6.0,13.0,3.0,4.0,39.8,60.2,,,3-5-2,4-2-3-1,,,,,1
+712407,ita.1,2024,2025-03-29T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,3263,Genoa,GEN,1,0,Allianz Stadium,Torino,Italy,0,9.0,9.0,6.0,3.0,49.2,50.8,,,3-4-2-1,4-2-3-1,,,,,1
+712410,ita.1,2024,2025-03-29T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,104,AS Roma,ROMA,0,1,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,17.0,16.0,4.0,6.0,45.0,55.0,,,4-2-3-1,3-4-2-1,,,,,1
+712403,ita.1,2024,2025-03-30T10:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,4007,Monza,MON,3,0,Unipol Domus,Cagliari,Italy,0,11.0,12.0,4.0,3.0,41.3,58.7,,,3-4-2-1,3-5-2,,,,,1
+712405,ita.1,2024,2025-03-30T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,105,Atalanta,ATA,1,0,Artemio Franchi,Firenze,Italy,0,12.0,9.0,4.0,0.0,45.3,54.7,,,3-5-2,3-4-1-2,,,,,1
+712412,ita.1,2024,2025-03-30T16:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,118,Udinese,UDI,2,1,Stadio Giuseppe Meazza,Milano,Italy,0,13.0,11.0,3.0,4.0,59.9,40.1,,,3-5-2,3-5-1-1,,,,,1
+712411,ita.1,2024,2025-03-30T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,103,AC Milan,MIL,2,1,Diego Armando Maradona,Napoli,Italy,0,8.0,17.0,3.0,4.0,51.5,48.5,,,4-3-3,4-2-3-1,,,,,1
+712406,ita.1,2024,2025-03-31T16:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,115,Parma,PAR,0,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,6.0,10.0,0.0,1.0,41.7,58.3,,,3-5-2,4-1-4-1,,,,,1
+712409,ita.1,2024,2025-03-31T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,239,Torino,TOR,1,1,Stadio Olimpico,Roma,Italy,0,16.0,7.0,6.0,2.0,59.0,41.0,,,4-2-3-1,4-2-3-1,,,,,1
+712415,ita.1,2024,2025-04-04T18:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,118,Udinese,UDI,1,0,Luigi Ferraris,Genova,Italy,0,13.0,5.0,7.0,2.0,53.4,46.6,,,3-4-2-1,4-4-2,,,,,1
+712418,ita.1,2024,2025-04-05T13:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,2572,Como,COMO,1,3,U-Power Stadium,Monza,Italy,0,8.0,17.0,4.0,7.0,41.9,58.1,,,3-5-2,4-2-3-1,,,,,1
+712420,ita.1,2024,2025-04-05T16:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,110,Internazionale,INT,2,2,Ennio Tardini,Parma,Italy,0,8.0,20.0,4.0,4.0,37.4,62.6,,,5-3-2,3-5-2,,,,,1
+712422,ita.1,2024,2025-04-05T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,109,Fiorentina,FIO,2,2,Stadio Giuseppe Meazza,Milano,Italy,0,19.0,15.0,6.0,8.0,52.3,47.7,,,4-2-3-1,3-5-2,,,,,1
+712416,ita.1,2024,2025-04-06T10:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,17530,Venezia,VEN,1,1,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,23.0,13.0,4.0,3.0,49.9,50.1,,,4-2-3-1,3-5-2,,,,,1
+712414,ita.1,2024,2025-04-06T13:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,2925,Cagliari,CAG,0,0,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,7.0,7.0,1.0,1.0,45.0,55.0,,,3-4-2-1,3-4-2-1,,,,,1
+712419,ita.1,2024,2025-04-06T13:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,119,Hellas Verona,VER,1,1,Olimpico Grande Torino,Torino,Italy,0,7.0,13.0,3.0,1.0,61.4,38.6,,,4-2-3-1,3-5-2,,,,,1
+712417,ita.1,2024,2025-04-06T16:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,112,Lazio,LAZ,0,1,New Balance Arena,Bergamo,Italy,0,10.0,8.0,2.0,3.0,58.3,41.7,,,3-4-2-1,4-2-3-1,,,,,1
+712421,ita.1,2024,2025-04-06T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,111,Juventus,JUV,1,1,Stadio Olimpico,Roma,Italy,0,11.0,11.0,4.0,7.0,40.7,59.3,,,3-4-2-1,3-4-2-1,,,,,1
+712413,ita.1,2024,2025-04-07T18:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,114,Napoli,NAP,1,1,Renato Dall'Ara,Bologna,Italy,0,12.0,6.0,4.0,2.0,60.8,39.2,,,4-2-3-1,4-3-3,,,,,1
+712431,ita.1,2024,2025-04-11T18:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,103,AC Milan,MIL,0,4,Bluenergy Stadium,Udine,Italy,0,14.0,15.0,5.0,7.0,53.1,46.9,,,3-5-1-1,3-4-3,,,,,1
+712429,ita.1,2024,2025-04-12T13:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,4007,Monza,MON,1,0,Pier Luigi Penzo,Venezia,Italy,0,8.0,11.0,4.0,3.0,43.5,56.5,,,3-5-2,3-5-2,,,,,1
+712425,ita.1,2024,2025-04-12T16:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,2925,Cagliari,CAG,3,1,Stadio Giuseppe Meazza,Milano,Italy,0,13.0,8.0,4.0,4.0,61.8,38.2,,,3-5-2,3-5-1-1,,,,,1
+712424,ita.1,2024,2025-04-12T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,113,Lecce,LEC,2,1,Allianz Stadium,Torino,Italy,0,22.0,14.0,7.0,3.0,66.1,33.9,,,3-4-2-1,3-4-2-1,,,,,1
+712430,ita.1,2024,2025-04-13T10:30Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,107,Bologna,BOL,2,0,New Balance Arena,Bergamo,Italy,0,4.0,12.0,2.0,5.0,40.4,59.6,,,3-4-2-1,4-2-3-1,,,,,1
+712426,ita.1,2024,2025-04-13T13:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,3263,Genoa,GEN,0,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,14.0,4.0,2.0,1.0,45.9,54.1,,,3-5-2,3-4-2-1,,,,,1
+712427,ita.1,2024,2025-04-13T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,115,Parma,PAR,0,0,Artemio Franchi,Firenze,Italy,0,9.0,7.0,3.0,3.0,57.4,42.6,,,3-5-1-1,3-5-2,,,,,1
+712428,ita.1,2024,2025-04-13T16:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,239,Torino,TOR,1,0,Giuseppe Sinigaglia,Como,Italy,0,15.0,10.0,7.0,4.0,58.0,42.0,,,4-3-3,4-1-3-2,,,,,1
+712423,ita.1,2024,2025-04-13T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,104,AS Roma,ROMA,1,1,Stadio Olimpico,Roma,Italy,0,12.0,9.0,7.0,4.0,47.0,53.0,,,4-2-3-1,4-2-3-1,,,,,1
+712432,ita.1,2024,2025-04-14T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,2574,Empoli,EMP,3,0,Diego Armando Maradona,Napoli,Italy,0,17.0,12.0,6.0,1.0,63.3,36.7,,,4-3-3,3-4-2-1,,,,,1
+712438,ita.1,2024,2025-04-19T13:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,2572,Como,COMO,0,3,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,14.0,10.0,7.0,5.0,44.1,55.9,,,4-2-3-1,4-2-3-1,,,,,1
+712436,ita.1,2024,2025-04-19T16:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,114,Napoli,NAP,0,1,U-Power Stadium,Monza,Italy,0,8.0,16.0,0.0,5.0,40.5,59.5,,,3-5-2,4-3-3,,,,,1
+712433,ita.1,2024,2025-04-19T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,119,Hellas Verona,VER,1,0,Stadio Olimpico,Roma,Italy,0,6.0,8.0,3.0,2.0,54.7,45.3,,,3-4-2-1,3-5-2,,,,,1
+712440,ita.1,2024,2025-04-20T13:00Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,17530,Venezia,VEN,2,2,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,11.0,13.0,4.0,7.0,45.6,54.4,,,3-4-2-1,3-5-2,,,,,1
+712434,ita.1,2024,2025-04-20T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,110,Internazionale,INT,1,0,Renato Dall'Ara,Bologna,Italy,0,12.0,8.0,3.0,1.0,47.9,52.1,,,4-2-3-1,3-5-2,,,,,1
+712437,ita.1,2024,2025-04-20T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,105,Atalanta,ATA,0,1,Stadio Giuseppe Meazza,Milano,Italy,0,12.0,11.0,1.0,2.0,47.8,52.2,,,3-4-3,3-4-2-1,,,,,1
+712435,ita.1,2024,2025-04-23T16:30Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,111,Juventus,JUV,1,0,Ennio Tardini,Parma,Italy,0,6.0,16.0,3.0,2.0,34.1,65.9,,,3-5-2,3-4-2-1,,,,,1
+712439,ita.1,2024,2025-04-23T16:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,112,Lazio,LAZ,0,2,Luigi Ferraris,Genova,Italy,0,8.0,15.0,4.0,6.0,38.3,61.7,,,4-4-2,4-2-3-1,,,,,1
+712441,ita.1,2024,2025-04-23T16:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,109,Fiorentina,FIO,1,2,Unipol Domus,Cagliari,Italy,0,8.0,8.0,2.0,4.0,47.7,52.3,,,3-5-2,3-5-1-1,,,,,1
+712442,ita.1,2024,2025-04-23T16:30Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,118,Udinese,UDI,2,0,Olimpico Grande Torino,Torino,Italy,0,10.0,10.0,4.0,6.0,43.9,56.1,,,4-4-2,4-4-1-1,,,,,1
+712444,ita.1,2024,2025-04-27T10:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,3263,Genoa,GEN,1,0,Giuseppe Sinigaglia,Como,Italy,0,14.0,4.0,3.0,1.0,52.6,47.4,,,4-2-3-1,4-1-4-1,,,,,1
+712451,ita.1,2024,2025-04-27T10:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,103,AC Milan,MIL,0,2,Pier Luigi Penzo,Venezia,Italy,0,15.0,11.0,2.0,2.0,50.2,49.8,,,3-5-2,3-4-3,,,,,1
+712445,ita.1,2024,2025-04-27T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2574,Empoli,EMP,2,1,Artemio Franchi,Firenze,Italy,0,6.0,8.0,3.0,5.0,53.4,46.6,,,3-5-2,3-4-2-1,,,,,1
+712452,ita.1,2024,2025-04-27T13:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,104,AS Roma,ROMA,0,1,Stadio Giuseppe Meazza,Milano,Italy,0,17.0,19.0,2.0,7.0,69.4,30.6,,,3-5-2,3-5-2,,,,,1
+712447,ita.1,2024,2025-04-27T16:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,4007,Monza,MON,2,0,Allianz Stadium,Torino,Italy,0,10.0,12.0,5.0,3.0,34.5,65.5,,,3-4-2-1,3-5-2,,,,,1
+712448,ita.1,2024,2025-04-27T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,113,Lecce,LEC,1,1,New Balance Arena,Bergamo,Italy,0,21.0,10.0,6.0,3.0,73.8,26.2,,,3-4-2-1,4-2-3-1,,,,,1
+712450,ita.1,2024,2025-04-27T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,239,Torino,TOR,2,0,Diego Armando Maradona,Napoli,Italy,0,8.0,9.0,2.0,0.0,57.8,42.2,,,4-3-3,3-5-2,,,,,1
+712443,ita.1,2024,2025-04-28T16:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,107,Bologna,BOL,0,0,Bluenergy Stadium,Udine,Italy,0,13.0,12.0,4.0,1.0,34.6,65.4,,,5-4-1,4-2-3-1,,,,,1
+712446,ita.1,2024,2025-04-28T18:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,2925,Cagliari,CAG,0,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,6.0,6.0,2.0,4.0,55.2,44.8,,,3-1-4-2,3-5-2,,,,,1
+712449,ita.1,2024,2025-04-28T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,115,Parma,PAR,2,2,Stadio Olimpico,Roma,Italy,0,14.0,7.0,7.0,5.0,69.6,30.4,,,4-2-3-1,5-3-2,,,,,1
+712460,ita.1,2024,2025-05-02T18:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,17530,Venezia,VEN,1,1,Olimpico Grande Torino,Torino,Italy,0,19.0,7.0,4.0,3.0,55.1,44.9,,,4-3-2-1,3-5-2,,,,,1
+712458,ita.1,2024,2025-05-03T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,2572,Como,COMO,0,1,Ennio Tardini,Parma,Italy,0,13.0,13.0,3.0,4.0,38.9,61.1,,,3-5-2,4-2-3-1,,,,,1
+712462,ita.1,2024,2025-05-03T13:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,118,Udinese,UDI,1,2,Unipol Domus,Cagliari,Italy,0,8.0,11.0,2.0,3.0,44.5,55.5,,,3-5-2,3-4-2-1,,,,,1
+712456,ita.1,2024,2025-05-03T16:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,114,Napoli,NAP,0,1,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,9.0,8.0,1.0,2.0,45.0,55.0,,,4-2-3-1,4-3-3,,,,,1
+712455,ita.1,2024,2025-05-03T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,119,Hellas Verona,VER,1,0,Stadio Giuseppe Meazza,Milano,Italy,0,9.0,6.0,2.0,1.0,69.1,30.9,,,3-5-2,3-5-1-1,,,,,1
+712453,ita.1,2024,2025-05-04T10:30Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,112,Lazio,LAZ,0,1,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,7.0,9.0,2.0,3.0,37.3,62.7,,,3-4-2-1,4-2-3-1,,,,,1
+712457,ita.1,2024,2025-05-04T13:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,105,Atalanta,ATA,0,4,U-Power Stadium,Monza,Italy,0,14.0,15.0,7.0,5.0,51.5,48.5,,,3-5-1-1,3-4-2-1,,,,,1
+712459,ita.1,2024,2025-05-04T16:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,109,Fiorentina,FIO,1,0,Stadio Olimpico,Roma,Italy,0,12.0,13.0,4.0,5.0,41.4,58.6,,,3-5-2,3-5-2,,,,,1
+712461,ita.1,2024,2025-05-04T18:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,111,Juventus,JUV,1,1,Renato Dall'Ara,Bologna,Italy,0,9.0,6.0,2.0,3.0,64.8,35.2,,,4-2-3-1,3-4-1-2,,,,,1
+712454,ita.1,2024,2025-05-05T18:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,103,AC Milan,MIL,1,2,Luigi Ferraris,Genova,Italy,0,11.0,10.0,4.0,5.0,39.8,60.2,,,4-2-3-1,3-4-2-1,,,,,1
+712467,ita.1,2024,2025-05-09T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,107,Bologna,BOL,3,1,Stadio Giuseppe Meazza,Milano,Italy,0,10.0,10.0,5.0,4.0,47.2,52.8,,,3-4-2-1,4-3-3,,,,,1
+712463,ita.1,2024,2025-05-10T13:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,2925,Cagliari,CAG,3,1,Giuseppe Sinigaglia,Como,Italy,0,19.0,9.0,5.0,3.0,61.9,38.1,,,4-2-3-1,4-4-1-1,,,,,1
+712468,ita.1,2024,2025-05-10T16:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,111,Juventus,JUV,1,1,Stadio Olimpico,Roma,Italy,0,19.0,8.0,6.0,3.0,57.6,42.4,,,4-2-3-1,3-4-2-1,,,,,1
+712470,ita.1,2024,2025-05-10T18:45Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,115,Parma,PAR,2,1,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,15.0,3.0,4.0,1.0,46.0,54.0,,,3-4-2-1,3-5-2,,,,,1
+712464,ita.1,2024,2025-05-11T10:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,4007,Monza,MON,1,2,Bluenergy Stadium,Udine,Italy,0,21.0,5.0,5.0,2.0,59.6,40.4,,,3-4-2-1,3-5-2,,,,,1
+712469,ita.1,2024,2025-05-11T13:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,113,Lecce,LEC,1,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,0.0,0.0,0.0,0.0,0.0,0.0,,,3-4-1-2,4-2-3-1,,,,,1
+712465,ita.1,2024,2025-05-11T16:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,110,Internazionale,INT,0,2,Olimpico Grande Torino,Torino,Italy,0,17.0,12.0,3.0,7.0,42.4,57.6,,,4-2-3-1,3-4-2-1,,,,,1
+712466,ita.1,2024,2025-05-11T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,3263,Genoa,GEN,2,2,Diego Armando Maradona,Napoli,Italy,0,22.0,8.0,11.0,2.0,59.3,40.7,,,3-5-2,4-2-3-1,,,,,1
+712472,ita.1,2024,2025-05-12T16:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,109,Fiorentina,FIO,2,1,Pier Luigi Penzo,Venezia,Italy,0,9.0,16.0,4.0,5.0,34.0,66.0,,,3-5-2,3-4-2-1,,,,,1
+712471,ita.1,2024,2025-05-12T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,104,AS Roma,ROMA,2,1,New Balance Arena,Bergamo,Italy,0,16.0,10.0,3.0,4.0,57.3,42.7,,,3-4-2-1,3-4-2-1,,,,,1
+712474,ita.1,2024,2025-05-17T18:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,105,Atalanta,ATA,2,3,Luigi Ferraris,Genova,Italy,0,12.0,13.0,5.0,6.0,55.7,44.3,,,4-3-3,3-4-2-1,,,,,1
+712473,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,17530,Venezia,VEN,3,0,Unipol Domus,Cagliari,Italy,0,20.0,10.0,5.0,1.0,42.5,57.5,,,3-5-2,3-5-2,,,,,1
+712475,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,103,AC Milan,MIL,3,1,Stadio Olimpico,Roma,Italy,0,15.0,12.0,6.0,3.0,53.6,46.4,,,3-5-2,3-4-2-1,,,,,1
+712476,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,107,Bologna,BOL,3,2,Artemio Franchi,Firenze,Italy,0,6.0,15.0,5.0,3.0,39.6,60.4,,,4-5-1,4-2-3-1,,,,,1
+712477,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,114,Napoli,NAP,0,0,Ennio Tardini,Parma,Italy,0,6.0,7.0,4.0,2.0,27.9,72.1,,,3-1-4-2,4-2-3-1,,,,,1
+712478,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,2574,Empoli,EMP,1,3,U-Power Stadium,Monza,Italy,0,12.0,9.0,4.0,4.0,68.3,31.7,,,3-5-2,3-4-2-1,,,,,1
+712479,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,239,Torino,TOR,1,0,Stadio Ettore Giardiniero - Via del Mare,Lecce,Italy,0,10.0,10.0,4.0,4.0,42.1,57.9,,,4-2-3-1,4-2-3-1,,,,,1
+712480,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,118,Udinese,UDI,2,0,Allianz Stadium,Torino,Italy,0,24.0,7.0,7.0,2.0,64.3,35.7,,,4-2-3-1,3-4-2-1,,,,,1
+712481,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,112,Lazio,LAZ,2,2,Stadio Giuseppe Meazza,Milano,Italy,0,10.0,12.0,3.0,4.0,55.8,44.2,,,3-5-2,4-2-3-1,,,,,1
+712482,ita.1,2024,2025-05-18T18:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,2572,Como,COMO,1,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,16.0,12.0,3.0,6.0,31.6,68.4,,,3-4-1-2,4-2-3-1,,,,,1
+712484,ita.1,2024,2025-05-23T18:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,110,Internazionale,INT,0,2,Giuseppe Sinigaglia,Como,Italy,0,18.0,11.0,4.0,7.0,39.5,60.5,,,4-2-3-1,3-4-2-1,,,,,1
+712488,ita.1,2024,2025-05-23T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,2925,Cagliari,CAG,2,0,Diego Armando Maradona,Napoli,Italy,0,18.0,4.0,6.0,1.0,66.5,33.5,,,4-3-3,3-5-2,,,,,1
+712485,ita.1,2024,2025-05-24T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,3263,Genoa,GEN,1,3,Renato Dall'Ara,Bologna,Italy,0,16.0,5.0,5.0,3.0,60.2,39.8,,,4-2-3-1,4-2-3-1,,,,,1
+712492,ita.1,2024,2025-05-24T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,4007,Monza,MON,2,0,Stadio Giuseppe Meazza,Milano,Italy,0,21.0,6.0,6.0,2.0,55.1,44.9,,,4-2-3-1,3-4-3,,,,,1
+712483,ita.1,2024,2025-05-25T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,115,Parma,PAR,2,3,New Balance Arena,Bergamo,Italy,0,11.0,18.0,5.0,10.0,52.8,47.2,,,3-4-2-1,3-1-4-2,,,,,1
+712486,ita.1,2024,2025-05-25T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,113,Lecce,LEC,0,1,Stadio Olimpico,Roma,Italy,0,26.0,9.0,7.0,3.0,72.4,27.6,,,4-2-3-1,4-2-3-1,,,,,1
+712487,ita.1,2024,2025-05-25T18:45Z,post,STATUS_FULL_TIME,1,1,2574,Empoli,EMP,119,Hellas Verona,VER,1,2,Stadio Carlo Castellani – Computer Gross Arena,Empoli,Italy,0,15.0,5.0,5.0,2.0,69.8,30.2,,,3-4-2-1,3-5-1-1,,,,,1
+712489,ita.1,2024,2025-05-25T18:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,104,AS Roma,ROMA,0,2,Olimpico Grande Torino,Torino,Italy,0,11.0,15.0,4.0,5.0,45.9,54.1,,,4-2-3-1,4-1-4-1,,,,,1
+712490,ita.1,2024,2025-05-25T18:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,109,Fiorentina,FIO,2,3,Bluenergy Stadium,Udine,Italy,0,12.0,25.0,3.0,11.0,35.2,64.8,,,3-5-2,3-5-2,,,,,1
+712491,ita.1,2024,2025-05-25T18:45Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,111,Juventus,JUV,2,3,Pier Luigi Penzo,Venezia,Italy,0,12.0,15.0,5.0,5.0,43.2,56.8,,,3-5-2,3-4-2-1,,,,,1
+736784,ita.1,2025,2025-08-23T16:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,114,Napoli,NAP,0,2,Mapei Stadium,Reggio Emilia,Italy,0,7.0,13.0,2.0,4.0,37.8,62.2,,,4-3-3,4-1-4-1,,,,,1
+736790,ita.1,2025,2025-08-23T16:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,113,Lecce,LEC,0,0,Stadio Luigi Ferraris,Genova,Italy,0,5.0,7.0,2.0,0.0,58.7,41.3,,,4-2-3-1,4-3-3,,,,,1
+736785,ita.1,2025,2025-08-23T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,107,Bologna,BOL,1,0,Olimpico,Roma,Italy,0,14.0,10.0,4.0,2.0,51.0,49.0,,,3-4-2-1,4-2-3-1,,,,,1
+736793,ita.1,2025,2025-08-23T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,4050,Cremonese,CRE,1,2,San Siro,Milano,Italy,0,24.0,4.0,6.0,3.0,63.8,36.2,,,3-5-2,3-5-2,,,,,1
+736788,ita.1,2025,2025-08-24T16:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,109,Fiorentina,FIO,1,1,Unipol Domus,Cagliari,Italy,0,14.0,4.0,6.0,1.0,45.2,54.8,,,4-3-1-2,3-4-2-1,,,,,1
+736789,ita.1,2025,2025-08-24T16:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,112,Lazio,LAZ,2,0,Giuseppe Sinigaglia,Como,Italy,0,19.0,5.0,6.0,1.0,63.4,36.6,,,4-2-3-1,4-3-3,,,,,1
+736787,ita.1,2025,2025-08-24T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,3956,Pisa,PIS,1,1,New Balance Arena,Bergamo,Italy,0,21.0,11.0,6.0,2.0,65.8,34.2,,,3-4-2-1,3-4-2-1,,,,,1
+736792,ita.1,2025,2025-08-24T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,115,Parma,PAR,2,0,Allianz Stadium,Torino,Italy,0,25.0,8.0,8.0,2.0,64.3,35.7,,,3-4-2-1,3-4-2-1,,,,,1
+736786,ita.1,2025,2025-08-25T16:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,119,Hellas Verona,VER,1,1,Stadio Friuli,Udine,Italy,0,14.0,9.0,4.0,3.0,62.8,37.2,,,3-5-2,3-5-2,,,,,1
+736791,ita.1,2025,2025-08-25T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,239,Torino,TOR,5,0,San Siro,Milano,Italy,0,20.0,12.0,9.0,4.0,60.0,40.0,,,3-5-2,4-3-3,,,,,1
+736802,ita.1,2025,2025-08-29T16:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,3997,Sassuolo,SAS,3,2,Stadio Giovanni Zini,Cremona,Italy,0,11.0,9.0,6.0,6.0,41.9,58.1,,,3-5-2,4-3-3,,,,,1
+736803,ita.1,2025,2025-08-29T18:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,103,AC Milan,MIL,0,2,Via Del Mare,Lecce,Italy,0,7.0,14.0,2.0,6.0,45.0,55.0,,,4-3-3,3-4-2-1,,,,,1
+736794,ita.1,2025,2025-08-30T16:30Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,2572,Como,COMO,1,0,Renato Dall'Ara,Bologna,Italy,0,15.0,13.0,2.0,2.0,35.8,64.2,,,4-2-3-1,4-2-3-1,,,,,1
+736796,ita.1,2025,2025-08-30T16:30Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,105,Atalanta,ATA,1,1,Ennio Tardini,Parma,Italy,0,7.0,11.0,3.0,3.0,46.2,53.8,,,3-4-2-1,3-4-2-1,,,,,1
+736795,ita.1,2025,2025-08-30T18:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,104,AS Roma,ROMA,0,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,7.0,10.0,3.0,5.0,31.2,68.8,,,3-5-2,3-4-3,,,,,1
+736797,ita.1,2025,2025-08-30T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,2925,Cagliari,CAG,1,0,Stadio Diego Armando Maradona,Napoli,Italy,0,20.0,10.0,6.0,1.0,67.3,32.7,,,4-1-4-1,3-5-1-1,,,,,1
+736798,ita.1,2025,2025-08-31T16:30Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,109,Fiorentina,FIO,0,0,Stadio Olimpico Grande Torino,Torino,Italy,0,7.0,16.0,4.0,4.0,45.2,54.8,,,4-3-3,3-4-1-2,,,,,1
+736801,ita.1,2025,2025-08-31T16:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,111,Juventus,JUV,0,1,Stadio Luigi Ferraris,Genova,Italy,0,10.0,13.0,1.0,3.0,44.1,55.9,,,4-2-3-1,3-4-2-1,,,,,1
+736799,ita.1,2025,2025-08-31T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,119,Hellas Verona,VER,4,0,Olimpico,Roma,Italy,0,22.0,12.0,6.0,4.0,70.0,30.0,,,4-3-3,3-5-2,,,,,1
+736800,ita.1,2025,2025-08-31T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,118,Udinese,UDI,1,2,San Siro,Milano,Italy,0,16.0,10.0,4.0,5.0,67.7,32.3,,,3-5-2,3-5-2,,,,,1
+736811,ita.1,2025,2025-09-13T13:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,115,Parma,PAR,2,0,Unipol Domus,Cagliari,Italy,0,12.0,17.0,5.0,5.0,51.0,49.0,,,4-3-2-1,3-5-2,,,,,1
+736807,ita.1,2025,2025-09-13T16:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,110,Internazionale,INT,4,3,Allianz Stadium,Torino,Italy,0,12.0,18.0,4.0,4.0,41.1,58.9,,,3-5-1-1,3-5-2,,,,,1
+736809,ita.1,2025,2025-09-13T18:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,114,Napoli,NAP,1,3,Stadio Artemio Franchi,Firenze,Italy,0,19.0,14.0,3.0,9.0,52.6,47.4,,,3-5-2,4-1-4-1,,,,,1
+736804,ita.1,2025,2025-09-14T10:30Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,239,Torino,TOR,0,1,Olimpico,Roma,Italy,0,22.0,8.0,5.0,4.0,72.7,27.3,,,3-4-1-2,3-4-3,,,,,1
+736805,ita.1,2025,2025-09-14T13:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,118,Udinese,UDI,0,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,12.0,13.0,2.0,3.0,51.4,48.6,,,3-4-2-1,3-5-2,,,,,1
+736812,ita.1,2025,2025-09-14T13:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,113,Lecce,LEC,4,1,New Balance Arena,Bergamo,Italy,0,19.0,12.0,8.0,3.0,56.5,43.5,,,3-4-2-1,4-3-3,,,,,1
+736813,ita.1,2025,2025-09-14T16:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,112,Lazio,LAZ,1,0,Mapei Stadium,Reggio Emilia,Italy,0,10.0,13.0,3.0,3.0,41.0,59.0,,,4-3-3,4-3-3,,,,,1
+736806,ita.1,2025,2025-09-14T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,107,Bologna,BOL,1,0,San Siro,Milano,Italy,0,14.0,5.0,3.0,0.0,39.2,60.8,,,3-4-2-1,4-3-3,,,,,1
+736808,ita.1,2025,2025-09-15T16:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,4050,Cremonese,CRE,0,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,20.0,6.0,9.0,2.0,46.4,53.6,,,3-1-4-2,3-5-2,,,,,1
+736810,ita.1,2025,2025-09-15T18:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,3263,Genoa,GEN,1,1,Giuseppe Sinigaglia,Como,Italy,0,13.0,12.0,4.0,6.0,52.6,47.4,,,4-2-3-1,4-2-3-1,,,,,1
+736820,ita.1,2025,2025-09-19T18:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,2925,Cagliari,CAG,1,2,Via Del Mare,Lecce,Italy,0,11.0,15.0,5.0,6.0,51.7,48.3,,,4-3-3,3-5-2,,,,,1
+736817,ita.1,2025,2025-09-20T13:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,3263,Genoa,GEN,2,1,Renato Dall'Ara,Bologna,Italy,0,14.0,7.0,6.0,4.0,58.9,41.1,,,4-2-3-1,4-2-3-1,,,,,1
+736814,ita.1,2025,2025-09-20T16:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,111,Juventus,JUV,1,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,14.0,10.0,4.0,4.0,27.9,72.1,,,3-5-2,3-4-2-1,,,,,1
+736818,ita.1,2025,2025-09-20T18:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,103,AC Milan,MIL,0,3,Stadio Friuli,Udine,Italy,0,10.0,13.0,4.0,6.0,39.6,60.4,,,4-4-2,3-5-2,,,,,1
+736819,ita.1,2025,2025-09-21T10:30Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,104,AS Roma,ROMA,0,1,Olimpico,Roma,Italy,0,10.0,13.0,2.0,6.0,48.9,51.1,,,4-3-3,3-4-1-2,,,,,1
+736816,ita.1,2025,2025-09-21T13:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,115,Parma,PAR,0,0,Stadio Giovanni Zini,Cremona,Italy,0,3.0,15.0,1.0,3.0,52.1,47.9,,,3-5-2,3-5-2,,,,,1
+736822,ita.1,2025,2025-09-21T13:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,105,Atalanta,ATA,0,3,Stadio Olimpico Grande Torino,Torino,Italy,0,11.0,9.0,5.0,5.0,38.8,61.2,,,3-4-2-1,3-4-2-1,,,,,1
+736815,ita.1,2025,2025-09-21T16:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2572,Como,COMO,1,2,Stadio Artemio Franchi,Firenze,Italy,0,8.0,19.0,1.0,7.0,38.8,61.2,,,4-4-2,4-2-3-1,,,,,1
+736823,ita.1,2025,2025-09-21T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,3997,Sassuolo,SAS,2,1,San Siro,Milano,Italy,0,20.0,9.0,6.0,5.0,61.1,38.9,,,3-5-2,4-3-3,,,,,1
+736821,ita.1,2025,2025-09-22T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,3956,Pisa,PIS,3,2,Stadio Diego Armando Maradona,Napoli,Italy,0,18.0,15.0,6.0,6.0,63.5,36.5,,,4-1-4-1,3-5-2,,,,,1
+736826,ita.1,2025,2025-09-27T13:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,4050,Cremonese,CRE,1,1,Giuseppe Sinigaglia,Como,Italy,0,14.0,9.0,6.0,2.0,57.6,42.4,,,4-2-3-1,3-5-2,,,,,1
+736824,ita.1,2025,2025-09-27T16:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,105,Atalanta,ATA,1,1,Allianz Stadium,Torino,Italy,0,24.0,12.0,10.0,2.0,67.0,33.0,,,3-4-2-1,3-4-2-1,,,,,1
+736827,ita.1,2025,2025-09-27T18:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,110,Internazionale,INT,0,2,Unipol Domus,Cagliari,Italy,0,6.0,20.0,0.0,5.0,41.7,58.3,,,3-5-2,3-5-2,,,,,1
+736829,ita.1,2025,2025-09-28T10:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,118,Udinese,UDI,3,1,Mapei Stadium,Reggio Emilia,Italy,0,11.0,12.0,5.0,5.0,44.0,56.0,,,4-3-3,3-5-2,,,,,1
+736830,ita.1,2025,2025-09-28T13:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,119,Hellas Verona,VER,2,0,Olimpico,Roma,Italy,0,10.0,12.0,5.0,3.0,57.3,42.7,,,3-4-2-1,3-5-2,,,,,1
+736831,ita.1,2025,2025-09-28T13:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,109,Fiorentina,FIO,0,0,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,11.0,14.0,1.0,2.0,38.5,61.5,,,3-5-2,3-4-2-1,,,,,1
+736828,ita.1,2025,2025-09-28T16:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,107,Bologna,BOL,2,2,Via Del Mare,Lecce,Italy,0,12.0,14.0,4.0,5.0,33.2,66.8,,,4-3-3,4-2-3-1,,,,,1
+736833,ita.1,2025,2025-09-28T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,114,Napoli,NAP,2,1,San Siro,Milano,Italy,0,6.0,19.0,3.0,7.0,36.5,63.5,,,3-5-2,4-1-4-1,,,,,1
+736832,ita.1,2025,2025-09-29T16:30Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,239,Torino,TOR,2,1,Ennio Tardini,Parma,Italy,0,13.0,15.0,2.0,4.0,37.4,62.6,,,3-4-1-2,3-4-3,,,,,1
+736825,ita.1,2025,2025-09-29T18:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,112,Lazio,LAZ,0,3,Stadio Luigi Ferraris,Genova,Italy,0,17.0,9.0,5.0,6.0,65.1,34.9,,,4-2-3-1,4-2-3-1,,,,,1
+736837,ita.1,2025,2025-10-03T18:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,3997,Sassuolo,SAS,0,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,17.0,11.0,9.0,3.0,58.4,41.6,,,3-1-4-2,4-3-3,,,,,1
+736840,ita.1,2025,2025-10-04T13:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,239,Torino,TOR,3,3,Olimpico,Roma,Italy,0,9.0,16.0,4.0,8.0,48.7,51.3,,,4-2-3-1,3-5-2,,,,,1
+736843,ita.1,2025,2025-10-04T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,113,Lecce,LEC,0,1,Ennio Tardini,Parma,Italy,0,10.0,7.0,2.0,3.0,62.9,37.1,,,3-5-2,4-3-3,,,,,1
+736842,ita.1,2025,2025-10-04T16:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,4050,Cremonese,CRE,4,1,San Siro,Milano,Italy,0,27.0,3.0,9.0,2.0,65.7,34.3,,,3-5-2,5-3-2,,,,,1
+736834,ita.1,2025,2025-10-04T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,2572,Como,COMO,1,1,New Balance Arena,Bergamo,Italy,0,16.0,12.0,4.0,4.0,50.5,49.5,,,3-4-2-1,4-2-3-1,,,,,1
+736838,ita.1,2025,2025-10-05T10:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,2925,Cagliari,CAG,1,1,Stadio Friuli,Udine,Italy,0,23.0,8.0,4.0,2.0,59.8,40.2,,,3-5-2,3-5-2,,,,,1
+736835,ita.1,2025,2025-10-05T13:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,3956,Pisa,PIS,4,0,Renato Dall'Ara,Bologna,Italy,0,24.0,2.0,7.0,0.0,71.4,28.6,,,4-2-3-1,3-5-2,,,,,1
+736836,ita.1,2025,2025-10-05T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,104,AS Roma,ROMA,1,2,Stadio Artemio Franchi,Firenze,Italy,0,11.0,8.0,3.0,3.0,44.8,55.2,,,3-4-2-1,3-4-2-1,,,,,1
+736839,ita.1,2025,2025-10-05T16:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,3263,Genoa,GEN,2,1,Stadio Diego Armando Maradona,Napoli,Italy,0,12.0,6.0,5.0,1.0,69.0,31.0,,,4-1-4-1,4-2-3-1,,,,,1
+736841,ita.1,2025,2025-10-05T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,103,AC Milan,MIL,0,0,Allianz Stadium,Torino,Italy,0,12.0,13.0,3.0,4.0,51.2,48.8,,,3-4-2-1,3-5-2,,,,,1
+736845,ita.1,2025,2025-10-18T13:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,3997,Sassuolo,SAS,0,0,Via Del Mare,Lecce,Italy,0,11.0,9.0,2.0,2.0,51.5,48.5,,,4-3-3,4-3-3,,,,,1
+736847,ita.1,2025,2025-10-18T13:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,119,Hellas Verona,VER,0,0,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,7.0,15.0,0.0,3.0,60.0,40.0,,,3-5-2,3-5-2,,,,,1
+736849,ita.1,2025,2025-10-18T16:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,114,Napoli,NAP,1,0,Stadio Olimpico Grande Torino,Torino,Italy,0,12.0,22.0,2.0,5.0,31.3,68.7,,,5-3-2,4-1-4-1,,,,,1
+736848,ita.1,2025,2025-10-18T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,110,Internazionale,INT,0,1,Olimpico,Roma,Italy,0,15.0,12.0,5.0,3.0,57.0,43.0,,,3-4-2-1,3-5-2,,,,,1
+736852,ita.1,2025,2025-10-19T10:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,111,Juventus,JUV,2,0,Giuseppe Sinigaglia,Como,Italy,0,12.0,15.0,6.0,3.0,45.2,54.8,,,4-2-3-1,4-3-3,,,,,1
+736844,ita.1,2025,2025-10-19T13:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,115,Parma,PAR,0,0,Stadio Luigi Ferraris,Genova,Italy,0,23.0,1.0,7.0,0.0,68.5,31.5,,,3-4-2-1,3-5-2,,,,,1
+736851,ita.1,2025,2025-10-19T13:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,107,Bologna,BOL,0,2,Unipol Domus,Cagliari,Italy,0,4.0,10.0,3.0,7.0,41.8,58.2,,,4-5-1,4-2-3-1,,,,,1
+736850,ita.1,2025,2025-10-19T16:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,112,Lazio,LAZ,0,0,New Balance Arena,Bergamo,Italy,0,16.0,4.0,6.0,1.0,58.2,41.8,,,3-4-2-1,4-3-3,,,,,1
+736846,ita.1,2025,2025-10-19T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,109,Fiorentina,FIO,2,1,San Siro,Milano,Italy,0,14.0,5.0,4.0,1.0,56.4,43.6,,,3-5-2,3-5-1-1,,,,,1
+736853,ita.1,2025,2025-10-20T18:45Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,118,Udinese,UDI,1,1,Stadio Giovanni Zini,Cremona,Italy,0,11.0,8.0,4.0,1.0,51.8,48.2,,,3-5-2,3-5-2,,,,,1
+736861,ita.1,2025,2025-10-24T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,3956,Pisa,PIS,2,2,San Siro,Milano,Italy,0,20.0,8.0,7.0,2.0,67.8,32.2,,,3-1-4-2,3-5-2,,,,,1
+736856,ita.1,2025,2025-10-25T13:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,113,Lecce,LEC,3,2,Stadio Friuli,Udine,Italy,0,8.0,13.0,4.0,3.0,44.1,55.9,,,3-5-2,4-2-3-1,,,,,1
+736859,ita.1,2025,2025-10-25T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,2572,Como,COMO,0,0,Ennio Tardini,Parma,Italy,0,10.0,6.0,3.0,2.0,29.1,70.9,,,3-5-2,4-2-3-1,,,,,1
+736860,ita.1,2025,2025-10-25T16:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,110,Internazionale,INT,3,1,Stadio Diego Armando Maradona,Napoli,Italy,0,7.0,15.0,3.0,3.0,43.3,56.7,,,4-1-4-1,3-5-2,,,,,1
+736854,ita.1,2025,2025-10-25T18:45Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,105,Atalanta,ATA,1,1,Stadio Giovanni Zini,Cremona,Italy,0,9.0,20.0,5.0,6.0,34.6,65.4,,,3-1-4-2,4-3-3,,,,,1
+736857,ita.1,2025,2025-10-26T11:30Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,3263,Genoa,GEN,2,1,Stadio Olimpico Grande Torino,Torino,Italy,0,13.0,11.0,6.0,3.0,59.0,41.0,,,3-4-1-2,3-4-2-1,,,,,1
+736858,ita.1,2025,2025-10-26T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,104,AS Roma,ROMA,0,1,Mapei Stadium,Reggio Emilia,Italy,0,11.0,15.0,1.0,8.0,41.0,59.0,,,4-3-3,3-5-2,,,,,1
+736863,ita.1,2025,2025-10-26T14:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,2925,Cagliari,CAG,2,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,10.0,7.0,6.0,3.0,37.4,62.6,,,3-5-2,3-5-2,,,,,1
+736855,ita.1,2025,2025-10-26T17:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,107,Bologna,BOL,2,2,Stadio Artemio Franchi,Firenze,Italy,0,19.0,6.0,7.0,3.0,50.4,49.6,,,3-5-2,4-2-3-1,,,,,1
+736862,ita.1,2025,2025-10-26T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,111,Juventus,JUV,1,0,Olimpico,Roma,Italy,0,13.0,14.0,3.0,5.0,39.8,60.2,,,4-3-3,3-5-2,,,,,1
+736866,ita.1,2025,2025-10-28T17:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,114,Napoli,NAP,0,1,Via Del Mare,Lecce,Italy,0,7.0,14.0,2.0,3.0,41.2,58.8,,,4-3-3,4-3-3,,,,,1
+736864,ita.1,2025,2025-10-28T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,103,AC Milan,MIL,1,1,New Balance Arena,Bergamo,Italy,0,17.0,6.0,3.0,1.0,56.0,44.0,,,3-4-1-2,3-5-2,,,,,1
+736867,ita.1,2025,2025-10-29T17:30Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,118,Udinese,UDI,3,1,Allianz Stadium,Torino,Italy,0,25.0,8.0,11.0,2.0,56.6,43.4,,,3-1-4-2,3-5-2,,,,,1
+736868,ita.1,2025,2025-10-29T17:30Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,115,Parma,PAR,2,1,Olimpico,Roma,Italy,0,18.0,8.0,6.0,5.0,60.3,39.7,,,3-4-2-1,4-4-2,,,,,1
+736870,ita.1,2025,2025-10-29T17:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,119,Hellas Verona,VER,3,1,Giuseppe Sinigaglia,Como,Italy,0,15.0,13.0,5.0,9.0,71.0,29.0,,,4-2-3-1,3-5-2,,,,,1
+736869,ita.1,2025,2025-10-29T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,4050,Cremonese,CRE,0,2,Stadio Luigi Ferraris,Genova,Italy,0,16.0,11.0,1.0,4.0,54.2,45.8,,,4-2-3-1,3-1-4-2,,,,,1
+736872,ita.1,2025,2025-10-29T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,239,Torino,TOR,0,0,Renato Dall'Ara,Bologna,Italy,0,11.0,8.0,2.0,2.0,71.2,28.8,,,4-2-3-1,5-3-2,,,,,1
+736873,ita.1,2025,2025-10-29T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,109,Fiorentina,FIO,3,0,San Siro,Milano,Italy,0,22.0,10.0,8.0,2.0,64.0,36.0,,,3-5-2,3-5-1-1,,,,,1
+736871,ita.1,2025,2025-10-30T17:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,3997,Sassuolo,SAS,1,2,Unipol Domus,Cagliari,Italy,0,8.0,12.0,1.0,4.0,45.6,54.4,,,3-5-2,4-3-3,,,,,1
+736865,ita.1,2025,2025-10-30T19:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,112,Lazio,LAZ,0,0,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,10.0,11.0,2.0,6.0,39.3,60.7,,,3-4-2-1,4-3-3,,,,,1
+736881,ita.1,2025,2025-11-01T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,105,Atalanta,ATA,1,0,Stadio Friuli,Udine,Italy,0,11.0,5.0,5.0,0.0,39.8,60.2,,,3-5-2,3-4-2-1,,,,,1
+736875,ita.1,2025,2025-11-01T17:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,2572,Como,COMO,0,0,Stadio Diego Armando Maradona,Napoli,Italy,0,13.0,13.0,8.0,2.0,44.8,55.2,,,4-3-3,4-2-3-1,,,,,1
+736880,ita.1,2025,2025-11-01T19:45Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,111,Juventus,JUV,1,2,Stadio Giovanni Zini,Cremona,Italy,0,9.0,15.0,2.0,5.0,50.9,49.1,,,3-5-2,3-4-2-1,,,,,1
+736883,ita.1,2025,2025-11-02T11:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,110,Internazionale,INT,1,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,8.0,21.0,2.0,6.0,27.3,72.7,,,3-5-2,3-5-2,,,,,1
+736879,ita.1,2025,2025-11-02T14:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,113,Lecce,LEC,0,1,Stadio Artemio Franchi,Firenze,Italy,0,15.0,11.0,4.0,4.0,62.7,37.3,,,3-5-2,4-2-3-1,,,,,1
+736882,ita.1,2025,2025-11-02T14:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,3956,Pisa,PIS,2,2,Stadio Olimpico Grande Torino,Torino,Italy,0,15.0,11.0,3.0,3.0,64.4,35.6,,,3-5-2,5-3-2,,,,,1
+736874,ita.1,2025,2025-11-02T17:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,107,Bologna,BOL,1,3,Ennio Tardini,Parma,Italy,0,7.0,22.0,1.0,6.0,35.0,65.0,,,4-2-2-2,4-2-3-1,,,,,1
+736876,ita.1,2025,2025-11-02T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,104,AS Roma,ROMA,1,0,San Siro,Milano,Italy,0,17.0,20.0,8.0,6.0,36.9,63.1,,,3-5-2,3-5-2,,,,,1
+736878,ita.1,2025,2025-11-03T17:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,3263,Genoa,GEN,1,2,Mapei Stadium,Reggio Emilia,Italy,0,13.0,16.0,4.0,5.0,61.1,38.9,,,4-3-3,3-5-2,,,,,1
+736877,ita.1,2025,2025-11-03T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,2925,Cagliari,CAG,2,0,Olimpico,Roma,Italy,0,8.0,17.0,3.0,5.0,51.2,48.8,,,4-3-3,4-1-2-1-2,,,,,1
+736886,ita.1,2025,2025-11-07T19:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,4050,Cremonese,CRE,1,0,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,13.0,13.0,6.0,3.0,37.9,62.1,,,3-5-2,3-1-4-2,,,,,1
+736884,ita.1,2025,2025-11-08T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,2925,Cagliari,CAG,0,0,Giuseppe Sinigaglia,Como,Italy,0,10.0,4.0,6.0,2.0,74.7,25.3,,,4-2-3-1,4-5-1,,,,,1
+736888,ita.1,2025,2025-11-08T14:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,119,Hellas Verona,VER,0,0,Via Del Mare,Lecce,Italy,0,11.0,5.0,6.0,2.0,59.1,40.9,,,4-2-3-1,3-5-2,,,,,1
+736889,ita.1,2025,2025-11-08T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,239,Torino,TOR,0,0,Allianz Stadium,Torino,Italy,0,22.0,8.0,6.0,3.0,72.4,27.6,,,3-4-2-1,3-5-2,,,,,1
+736887,ita.1,2025,2025-11-08T19:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,103,AC Milan,MIL,2,2,Ennio Tardini,Parma,Italy,0,14.0,9.0,4.0,5.0,43.3,56.7,,,3-5-2,3-5-2,,,,,1
+736893,ita.1,2025,2025-11-09T11:30Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,3997,Sassuolo,SAS,0,3,New Balance Arena,Bergamo,Italy,0,14.0,8.0,2.0,4.0,67.5,32.5,,,3-4-2-1,4-3-3,,,,,1
+736891,ita.1,2025,2025-11-09T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,109,Fiorentina,FIO,2,2,Stadio Luigi Ferraris,Genova,Italy,0,10.0,7.0,6.0,3.0,41.3,58.7,,,3-5-2,3-5-2,,,,,1
+736892,ita.1,2025,2025-11-09T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,114,Napoli,NAP,2,0,Renato Dall'Ara,Bologna,Italy,0,11.0,4.0,4.0,1.0,40.6,59.4,,,4-2-3-1,4-3-3,,,,,1
+736885,ita.1,2025,2025-11-09T17:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,118,Udinese,UDI,2,0,Olimpico,Roma,Italy,0,13.0,10.0,4.0,4.0,57.6,42.4,,,3-4-2-1,3-5-2,,,,,1
+736890,ita.1,2025,2025-11-09T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,112,Lazio,LAZ,2,0,San Siro,Milano,Italy,0,8.0,8.0,3.0,5.0,53.8,46.2,,,3-5-2,4-3-3,,,,,1
+736902,ita.1,2025,2025-11-22T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,107,Bologna,BOL,0,3,Stadio Friuli,Udine,Italy,0,12.0,10.0,3.0,5.0,47.3,52.7,,,3-5-1-1,4-2-3-1,,,,,1
+736903,ita.1,2025,2025-11-22T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,3263,Genoa,GEN,3,3,Unipol Domus,Cagliari,Italy,0,11.0,13.0,5.0,8.0,49.8,50.2,,,3-5-2,3-5-2,,,,,1
+736896,ita.1,2025,2025-11-22T17:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,111,Juventus,JUV,1,1,Stadio Artemio Franchi,Firenze,Italy,0,11.0,17.0,2.0,4.0,40.9,59.1,,,3-5-2,3-4-2-1,,,,,1
+736900,ita.1,2025,2025-11-22T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,105,Atalanta,ATA,3,1,Stadio Diego Armando Maradona,Napoli,Italy,0,11.0,14.0,6.0,3.0,44.6,55.4,,,3-4-3,3-4-1-2,,,,,1
+736895,ita.1,2025,2025-11-23T11:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,115,Parma,PAR,1,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,10.0,15.0,2.0,7.0,58.8,41.2,,,3-5-2,3-5-2,,,,,1
+736897,ita.1,2025,2025-11-23T14:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,104,AS Roma,ROMA,1,3,Stadio Giovanni Zini,Cremona,Italy,0,9.0,12.0,4.0,6.0,50.0,50.0,,,3-5-2,3-4-2-1,,,,,1
+736901,ita.1,2025,2025-11-23T17:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,113,Lecce,LEC,2,0,Olimpico,Roma,Italy,0,19.0,5.0,9.0,1.0,67.3,32.7,,,4-3-3,4-2-3-1,,,,,1
+736894,ita.1,2025,2025-11-23T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,103,AC Milan,MIL,0,1,San Siro,Milano,Italy,0,20.0,7.0,6.0,3.0,63.8,36.2,,,3-5-2,3-5-2,,,,,1
+736898,ita.1,2025,2025-11-24T17:30Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,2572,Como,COMO,1,5,Stadio Olimpico Grande Torino,Torino,Italy,0,10.0,15.0,2.0,7.0,35.2,64.8,,,3-5-2,4-2-3-1,,,,,1
+736899,ita.1,2025,2025-11-24T19:45Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,3956,Pisa,PIS,2,2,Mapei Stadium,Reggio Emilia,Italy,0,22.0,10.0,7.0,3.0,62.6,37.4,,,4-3-3,4-4-2,,,,,1
+736908,ita.1,2025,2025-11-28T19:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,3997,Sassuolo,SAS,2,0,Giuseppe Sinigaglia,Como,Italy,0,18.0,12.0,13.0,5.0,63.1,36.9,,,4-2-3-1,4-3-3,,,,,1
+736907,ita.1,2025,2025-11-29T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,119,Hellas Verona,VER,2,1,Stadio Luigi Ferraris,Genova,Italy,0,15.0,13.0,4.0,5.0,60.2,39.8,,,3-5-2,3-5-2,,,,,1
+736911,ita.1,2025,2025-11-29T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,118,Udinese,UDI,0,2,Ennio Tardini,Parma,Italy,0,17.0,14.0,2.0,5.0,50.5,49.5,,,3-5-2,3-5-2,,,,,1
+736906,ita.1,2025,2025-11-29T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,2925,Cagliari,CAG,2,1,Allianz Stadium,Torino,Italy,0,14.0,5.0,6.0,3.0,56.9,43.1,,,3-4-2-1,3-5-2,,,,,1
+736904,ita.1,2025,2025-11-29T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,112,Lazio,LAZ,1,0,San Siro,Milano,Italy,0,16.0,9.0,4.0,4.0,46.4,53.6,,,3-5-2,4-3-3,,,,,1
+736905,ita.1,2025,2025-11-30T11:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,239,Torino,TOR,2,1,Via Del Mare,Lecce,Italy,0,10.0,15.0,2.0,6.0,47.7,52.3,,,4-2-3-1,3-5-2,,,,,1
+736912,ita.1,2025,2025-11-30T14:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,110,Internazionale,INT,0,2,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,10.0,14.0,2.0,3.0,40.0,60.0,,,3-5-2,3-5-2,,,,,1
+736910,ita.1,2025,2025-11-30T17:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,109,Fiorentina,FIO,2,0,New Balance Arena,Bergamo,Italy,0,21.0,15.0,9.0,3.0,48.2,51.8,,,3-4-2-1,3-1-4-2,,,,,1
+736913,ita.1,2025,2025-11-30T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,114,Napoli,NAP,0,1,Olimpico,Roma,Italy,0,8.0,7.0,2.0,5.0,56.0,44.0,,,3-4-2-1,3-4-3,,,,,1
+736909,ita.1,2025,2025-12-01T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,4050,Cremonese,CRE,1,3,Renato Dall'Ara,Bologna,Italy,0,29.0,10.0,7.0,5.0,65.4,34.6,,,4-2-3-1,3-1-4-2,,,,,1
+736915,ita.1,2025,2025-12-06T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,109,Fiorentina,FIO,3,1,Mapei Stadium,Reggio Emilia,Italy,0,13.0,9.0,5.0,1.0,40.1,59.9,,,4-3-3,3-5-2,,,,,1
+736919,ita.1,2025,2025-12-06T17:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,2572,Como,COMO,4,0,San Siro,Milano,Italy,0,11.0,15.0,7.0,3.0,41.8,58.2,,,3-5-2,4-2-3-1,,,,,1
+736920,ita.1,2025,2025-12-06T19:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,105,Atalanta,ATA,3,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,12.0,12.0,7.0,5.0,36.3,63.7,,,3-5-2,3-4-2-1,,,,,1
+736921,ita.1,2025,2025-12-07T11:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,113,Lecce,LEC,2,0,Stadio Giovanni Zini,Cremona,Italy,0,11.0,9.0,4.0,1.0,48.7,51.3,,,3-5-2,4-2-3-1,,,,,1
+736922,ita.1,2025,2025-12-07T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,104,AS Roma,ROMA,1,0,Unipol Domus,Cagliari,Italy,0,15.0,6.0,8.0,2.0,46.7,53.3,,,3-5-2,3-4-2-1,,,,,1
+736923,ita.1,2025,2025-12-07T17:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,107,Bologna,BOL,1,1,Olimpico,Roma,Italy,0,16.0,13.0,9.0,6.0,47.3,52.7,,,4-3-3,4-2-3-1,,,,,1
+736917,ita.1,2025,2025-12-07T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,111,Juventus,JUV,2,1,Stadio Diego Armando Maradona,Napoli,Italy,0,9.0,5.0,4.0,2.0,49.7,50.3,,,3-4-3,3-5-2,,,,,1
+736916,ita.1,2025,2025-12-08T14:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,115,Parma,PAR,0,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,14.0,9.0,2.0,2.0,60.3,39.7,,,3-5-2,4-3-3,,,,,1
+736918,ita.1,2025,2025-12-08T17:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,3263,Genoa,GEN,1,2,Stadio Friuli,Udine,Italy,0,23.0,12.0,6.0,6.0,58.2,41.8,,,3-5-2,3-5-2,,,,,1
+736914,ita.1,2025,2025-12-08T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,103,AC Milan,MIL,2,3,Stadio Olimpico Grande Torino,Torino,Italy,0,8.0,17.0,4.0,6.0,35.8,64.2,,,3-5-2,3-5-2,,,,,1
+736928,ita.1,2025,2025-12-12T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,3956,Pisa,PIS,1,0,Via Del Mare,Lecce,Italy,0,21.0,5.0,3.0,0.0,51.4,48.6,,,4-1-4-1,3-5-2,2.5,2.75,3.2,espn:DraftKings,1
+736924,ita.1,2025,2025-12-13T14:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,4050,Cremonese,CRE,1,0,Stadio Olimpico Grande Torino,Torino,Italy,0,18.0,10.0,6.0,3.0,46.3,53.7,,,3-4-1-2,3-5-2,,,,,1
+736926,ita.1,2025,2025-12-13T17:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,112,Lazio,LAZ,0,1,Ennio Tardini,Parma,Italy,0,19.0,15.0,5.0,5.0,47.1,52.9,,,4-4-2,4-3-3,,,,,1
+736932,ita.1,2025,2025-12-13T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,2925,Cagliari,CAG,2,1,New Balance Arena,Bergamo,Italy,0,17.0,8.0,8.0,1.0,58.5,41.5,,,3-4-2-1,3-5-2,1.3226,4.8,8.5,espn:DraftKings,1
+736927,ita.1,2025,2025-12-14T11:30Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,3997,Sassuolo,SAS,2,2,San Siro,Milano,Italy,0,13.0,8.0,5.0,3.0,58.8,41.2,,,3-5-2,4-3-3,1.4651,4.1,6.5,espn:DraftKings,1
+736930,ita.1,2025,2025-12-14T14:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,119,Hellas Verona,VER,1,2,Stadio Artemio Franchi,Firenze,Italy,0,20.0,13.0,4.0,3.0,65.3,34.7,,,3-5-2,3-5-2,1.9524,3.05,4.1,espn:DraftKings,1
+736933,ita.1,2025,2025-12-14T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,114,Napoli,NAP,1,0,Stadio Friuli,Udine,Italy,0,18.0,7.0,5.0,0.0,38.1,61.9,,,3-5-2,3-4-3,4.4,3.2,1.8333,espn:DraftKings,1
+736929,ita.1,2025,2025-12-14T17:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,110,Internazionale,INT,1,2,Stadio Luigi Ferraris,Genova,Italy,0,5.0,18.0,3.0,8.0,35.8,64.2,,,3-5-2,3-5-2,7.0,4.1,1.4348,espn:DraftKings,1
+736931,ita.1,2025,2025-12-14T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,111,Juventus,JUV,0,1,Renato Dall'Ara,Bologna,Italy,0,11.0,13.0,4.0,3.0,50.6,49.4,,,4-2-3-1,3-4-2-1,,,,,1
+736925,ita.1,2025,2025-12-15T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,2572,Como,COMO,1,0,Olimpico,Roma,Italy,0,14.0,13.0,4.0,1.0,52.6,47.4,,,3-4-2-1,4-2-3-1,2.15,3.05,3.45,espn:DraftKings,1
+736938,ita.1,2025,2025-12-20T17:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,4050,Cremonese,CRE,0,0,Olimpico,Roma,Italy,0,8.0,9.0,2.0,2.0,57.4,42.6,,,4-3-3,3-5-2,1.5,3.8,6.5,espn:DraftKings,1
+736939,ita.1,2025,2025-12-20T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,104,AS Roma,ROMA,2,1,Allianz Stadium,Torino,Italy,0,13.0,14.0,9.0,5.0,40.8,59.2,,,3-4-2-1,3-4-2-1,2.0,3.0,4.0,espn:DraftKings,1
+736934,ita.1,2025,2025-12-21T11:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,3956,Pisa,PIS,2,2,Unipol Domus,Cagliari,Italy,0,14.0,15.0,5.0,3.0,59.0,41.0,,,4-3-2-1,3-5-2,2.0,3.0,4.1,espn:DraftKings,1
+736936,ita.1,2025,2025-12-21T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,239,Torino,TOR,0,1,Mapei Stadium,Reggio Emilia,Italy,0,7.0,10.0,1.0,5.0,53.0,47.0,,,4-3-3,3-5-2,2.3,2.95,3.25,espn:DraftKings,1
+736943,ita.1,2025,2025-12-21T17:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,118,Udinese,UDI,5,1,Stadio Artemio Franchi,Firenze,Italy,0,20.0,11.0,7.0,4.0,63.1,36.9,,,4-4-2,3-4-2-1,2.05,3.15,3.6,espn:DraftKings,1
+736942,ita.1,2025,2025-12-21T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,105,Atalanta,ATA,0,1,Stadio Luigi Ferraris,Genova,Italy,0,6.0,16.0,3.0,4.0,29.3,70.7,,,3-5-2,3-4-2-1,3.7,3.1,2.0,espn:DraftKings,1
+736953,ita.1,2025,2025-12-27T11:30Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,109,Fiorentina,FIO,1,0,Ennio Tardini,Parma,Italy,0,13.0,23.0,2.0,4.0,41.7,58.3,,,4-3-3,3-5-2,3.6,3.1,2.05,espn:DraftKings,1
+736945,ita.1,2025,2025-12-27T14:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,2925,Cagliari,CAG,1,2,Stadio Olimpico Grande Torino,Torino,Italy,0,19.0,9.0,10.0,4.0,55.8,44.2,,,3-4-1-2,3-5-1-1,1.7407,3.25,4.8,espn:DraftKings,1
+736950,ita.1,2025,2025-12-27T14:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,2572,Como,COMO,0,3,Via Del Mare,Lecce,Italy,0,11.0,12.0,5.0,6.0,38.4,61.6,,,4-1-4-1,4-2-3-1,4.7,3.2,1.8,espn:DraftKings,1
+736948,ita.1,2025,2025-12-27T17:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,112,Lazio,LAZ,1,1,Stadio Friuli,Udine,Italy,0,15.0,14.0,4.0,1.0,46.2,53.8,,,3-5-2,4-3-3,3.1,2.8,2.5,espn:DraftKings,1
+736947,ita.1,2025,2025-12-27T19:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,111,Juventus,JUV,0,2,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,8.0,15.0,0.0,7.0,40.6,59.4,,,3-5-2,3-4-2-1,7.0,4.0,1.4545,espn:DraftKings,1
+736949,ita.1,2025,2025-12-28T11:30Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,119,Hellas Verona,VER,3,0,San Siro,Milano,Italy,0,11.0,9.0,5.0,1.0,52.2,47.8,,,3-5-2,3-5-1-1,1.3571,4.5,8.0,espn:DraftKings,1
+736951,ita.1,2025,2025-12-28T14:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,114,Napoli,NAP,0,2,Stadio Giovanni Zini,Cremona,Italy,0,6.0,22.0,2.0,8.0,47.4,52.6,,,3-5-2,3-4-2-1,6.0,3.65,1.5405,espn:DraftKings,1
+736952,ita.1,2025,2025-12-28T17:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,3997,Sassuolo,SAS,1,1,Renato Dall'Ara,Bologna,Italy,0,16.0,8.0,6.0,5.0,58.3,41.7,,,4-2-3-1,4-3-3,2.0,3.15,3.85,espn:DraftKings,1
+736944,ita.1,2025,2025-12-28T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,110,Internazionale,INT,0,1,New Balance Arena,Bergamo,Italy,0,7.0,15.0,0.0,4.0,45.2,54.8,,,3-4-2-1,3-5-2,3.35,3.35,2.05,espn:DraftKings,1
+736946,ita.1,2025,2025-12-29T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,3263,Genoa,GEN,3,1,Olimpico,Roma,Italy,0,16.0,10.0,8.0,2.0,60.5,39.5,,,3-4-2-1,3-5-2,1.5714,3.6,6.0,espn:DraftKings,1
+736955,ita.1,2025,2026-01-02T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,103,AC Milan,MIL,0,1,Unipol Domus,Cagliari,Italy,0,6.0,11.0,1.0,4.0,45.9,54.1,,,3-5-2,3-5-2,6.0,3.75,1.5405,espn:DraftKings,1
+736956,ita.1,2025,2026-01-03T11:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,118,Udinese,UDI,1,0,Giuseppe Sinigaglia,Como,Italy,0,15.0,3.0,3.0,0.0,61.7,38.3,,,4-3-3,3-5-2,1.7143,3.4,4.8,espn:DraftKings,1
+736958,ita.1,2025,2026-01-03T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,115,Parma,PAR,1,1,Mapei Stadium,Reggio Emilia,Italy,0,11.0,16.0,3.0,5.0,52.6,47.4,,,4-3-3,4-3-3,2.0,3.1,3.8,espn:DraftKings,1
+736963,ita.1,2025,2026-01-03T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,3956,Pisa,PIS,1,1,Stadio Luigi Ferraris,Genova,Italy,0,12.0,10.0,4.0,2.0,62.1,37.9,,,3-5-2,3-5-2,1.8696,3.0,4.7,espn:DraftKings,1
+736961,ita.1,2025,2026-01-03T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,113,Lecce,LEC,1,1,Allianz Stadium,Torino,Italy,0,25.0,6.0,5.0,1.0,71.7,28.3,,,4-2-3-1,4-3-3,1.2222,5.5,12.0,espn:DraftKings,1
+736954,ita.1,2025,2026-01-03T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,104,AS Roma,ROMA,1,0,New Balance Arena,Bergamo,Italy,0,13.0,10.0,2.0,4.0,45.4,54.6,,,3-4-2-1,3-4-2-1,2.25,2.95,3.35,espn:DraftKings,1
+736962,ita.1,2025,2026-01-04T11:30Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,114,Napoli,NAP,0,2,Olimpico,Roma,Italy,0,5.0,14.0,0.0,3.0,34.7,65.3,,,4-3-3,3-4-2-1,3.7,2.9,2.1,espn:DraftKings,1
+736957,ita.1,2025,2026-01-04T14:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,4050,Cremonese,CRE,1,0,Stadio Artemio Franchi,Firenze,Italy,0,22.0,6.0,8.0,2.0,64.9,35.1,,,4-2-3-1,3-5-2,1.6667,3.6,4.8,espn:DraftKings,1
+736959,ita.1,2025,2026-01-04T17:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,239,Torino,TOR,0,3,Stadio Marcantonio Bentegodi,Verona,Italy,0,7.0,21.0,3.0,5.0,47.6,52.4,,,3-4-2-1,3-5-2,2.65,2.8,2.85,espn:DraftKings,1
+736960,ita.1,2025,2026-01-04T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,107,Bologna,BOL,3,1,San Siro,Milano,Italy,0,19.0,6.0,10.0,2.0,57.7,42.3,,,3-5-2,4-2-3-1,1.3774,4.6,7.5,espn:DraftKings,1
+736971,ita.1,2025,2026-01-06T14:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,2572,Como,COMO,0,3,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,10.0,15.0,4.0,7.0,27.0,73.0,,,3-5-2,4-2-3-1,4.9,3.4,1.7143,espn:DraftKings,1
+736967,ita.1,2025,2026-01-06T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,104,AS Roma,ROMA,0,2,Via Del Mare,Lecce,Italy,0,6.0,10.0,1.0,3.0,50.6,49.4,,,4-3-3,3-4-1-2,5.0,3.25,1.7143,espn:DraftKings,1
+736972,ita.1,2025,2026-01-06T19:45Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,111,Juventus,JUV,0,3,Mapei Stadium,Reggio Emilia,Italy,0,6.0,17.0,2.0,10.0,43.8,56.2,,,4-3-3,3-4-2-1,5.25,3.55,1.6452,espn:DraftKings,1
+736964,ita.1,2025,2026-01-07T17:30Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,105,Atalanta,ATA,0,2,Renato Dall'Ara,Bologna,Italy,0,11.0,11.0,2.0,5.0,52.6,47.4,,,4-2-3-1,3-4-2-1,3.0,3.1,2.35,espn:DraftKings,1
+736969,ita.1,2025,2026-01-07T17:30Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,119,Hellas Verona,VER,2,2,Stadio Diego Armando Maradona,Napoli,Italy,0,15.0,11.0,4.0,4.0,69.6,30.4,,,3-4-2-1,3-5-2,1.2857,4.8,10.5,espn:DraftKings,1
+736966,ita.1,2025,2026-01-07T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,109,Fiorentina,FIO,2,2,Olimpico,Roma,Italy,0,17.0,8.0,9.0,5.0,48.8,51.2,,,4-3-3,4-3-3,2.3,2.95,3.3,espn:DraftKings,1
+736970,ita.1,2025,2026-01-07T19:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,110,Internazionale,INT,0,2,Ennio Tardini,Parma,Italy,0,4.0,26.0,0.0,8.0,37.0,63.0,,,4-3-3,3-5-2,8.5,5.0,1.3125,espn:DraftKings,1
+736973,ita.1,2025,2026-01-07T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,118,Udinese,UDI,1,2,Stadio Olimpico Grande Torino,Torino,Italy,0,10.0,9.0,4.0,4.0,53.7,46.3,,,3-5-2,4-4-2,2.15,2.95,3.6,espn:DraftKings,1
+736965,ita.1,2025,2026-01-08T17:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,2925,Cagliari,CAG,2,2,Stadio Giovanni Zini,Cremona,Italy,0,12.0,21.0,5.0,5.0,43.6,56.4,,,3-5-2,3-4-2-1,2.4,2.75,3.25,espn:DraftKings,1
+736968,ita.1,2025,2026-01-08T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,3263,Genoa,GEN,1,1,San Siro,Milano,Italy,0,32.0,7.0,8.0,2.0,61.3,38.7,,,3-5-2,3-5-2,1.4651,3.8,7.5,espn:DraftKings,1
+736976,ita.1,2025,2026-01-10T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,107,Bologna,BOL,1,1,Giuseppe Sinigaglia,Como,Italy,0,12.0,7.0,3.0,2.0,58.6,41.4,,,4-2-3-1,4-2-3-1,1.9524,3.15,3.9,espn:DraftKings,1
+736978,ita.1,2025,2026-01-10T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,3956,Pisa,PIS,2,2,Stadio Friuli,Udine,Italy,0,11.0,14.0,2.0,7.0,53.7,46.3,,,4-4-2,3-4-1-2,1.8696,3.05,4.4,espn:DraftKings,1
+736982,ita.1,2025,2026-01-10T17:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,3997,Sassuolo,SAS,2,0,Olimpico,Roma,Italy,0,26.0,5.0,6.0,3.0,64.3,35.7,,,3-4-1-2,4-3-3,1.6667,3.4,5.25,espn:DraftKings,1
+736977,ita.1,2025,2026-01-10T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,239,Torino,TOR,2,0,New Balance Arena,Bergamo,Italy,0,18.0,10.0,5.0,3.0,56.3,43.7,,,3-4-2-1,3-5-2,1.5714,3.6,6.0,espn:DraftKings,1
+736981,ita.1,2025,2026-01-11T11:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,115,Parma,PAR,1,2,Via Del Mare,Lecce,Italy,0,10.0,12.0,1.0,2.0,41.0,59.0,,,4-2-3-1,4-3-3,2.75,2.8,2.8,espn:DraftKings,1
+736975,ita.1,2025,2026-01-11T14:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,103,AC Milan,MIL,1,1,Stadio Artemio Franchi,Firenze,Italy,0,20.0,13.0,7.0,3.0,52.1,47.9,,,4-3-3,3-5-2,3.2,3.15,2.2,espn:DraftKings,1
+736983,ita.1,2025,2026-01-11T17:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,112,Lazio,LAZ,0,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,10.0,11.0,2.0,2.0,36.1,63.9,,,3-5-2,4-3-3,3.5,2.8,2.25,espn:DraftKings,1
+736979,ita.1,2025,2026-01-11T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,114,Napoli,NAP,2,2,San Siro,Milano,Italy,0,13.0,7.0,4.0,3.0,50.1,49.9,,,3-5-2,3-4-2-1,1.6897,3.4,5.0,espn:DraftKings,1
+736974,ita.1,2025,2026-01-12T17:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,2925,Cagliari,CAG,3,0,Stadio Luigi Ferraris,Genova,Italy,0,11.0,15.0,7.0,3.0,44.3,55.7,,,3-5-2,4-3-3,2.15,2.85,3.85,espn:DraftKings,1
+736980,ita.1,2025,2026-01-12T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,4050,Cremonese,CRE,5,0,Allianz Stadium,Torino,Italy,0,18.0,9.0,11.0,2.0,58.3,41.7,,,4-2-3-1,3-5-2,1.2353,5.5,11.0,espn:DraftKings,1
+736937,ita.1,2025,2026-01-14T17:30Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,115,Parma,PAR,0,0,Stadio Diego Armando Maradona,Napoli,Italy,0,16.0,4.0,4.0,1.0,69.3,30.7,,,3-4-2-1,3-5-2,1.2778,5.0,10.5,espn:DraftKings,1
+736940,ita.1,2025,2026-01-14T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,113,Lecce,LEC,1,0,San Siro,Milano,Italy,0,21.0,10.0,7.0,1.0,67.6,32.4,,,3-5-2,4-2-3-1,1.1429,7.0,16.0,espn:DraftKings,1
+736941,ita.1,2025,2026-01-15T17:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,107,Bologna,BOL,2,3,Stadio Marcantonio Bentegodi,Verona,Italy,0,15.0,14.0,5.0,5.0,39.2,60.8,,,3-5-2,4-2-3-1,3.7,3.0,2.1,espn:DraftKings,1
+736935,ita.1,2025,2026-01-15T19:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,103,AC Milan,MIL,1,3,Giuseppe Sinigaglia,Como,Italy,0,18.0,7.0,8.0,4.0,67.6,32.4,,,4-2-3-1,3-5-2,2.95,3.05,2.35,espn:DraftKings,1
+736991,ita.1,2025,2026-01-16T19:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,105,Atalanta,ATA,1,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,14.0,9.0,6.0,4.0,42.8,57.2,,,3-4-2-1,3-4-2-1,6.0,3.95,1.5263,espn:DraftKings,1
+736989,ita.1,2025,2026-01-17T14:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,110,Internazionale,INT,0,1,Stadio Friuli,Udine,Italy,0,5.0,14.0,1.0,5.0,37.5,62.5,,,3-4-2-1,3-5-2,6.5,4.2,1.4444,espn:DraftKings,1
+736993,ita.1,2025,2026-01-17T17:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,3997,Sassuolo,SAS,1,0,Stadio Diego Armando Maradona,Napoli,Italy,0,11.0,21.0,4.0,4.0,52.7,47.3,,,3-4-2-1,4-3-3,1.4082,4.1,8.0,espn:DraftKings,1
+736986,ita.1,2025,2026-01-17T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,111,Juventus,JUV,1,0,Unipol Domus,Cagliari,Italy,0,3.0,21.0,1.0,5.0,21.9,78.1,,,3-5-2,4-2-3-1,6.5,3.75,1.5128,espn:DraftKings,1
+736992,ita.1,2025,2026-01-18T11:30Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,3263,Genoa,GEN,0,0,Ennio Tardini,Parma,Italy,0,14.0,11.0,2.0,3.0,50.9,49.1,,,4-3-3,3-5-2,2.85,2.65,2.85,espn:DraftKings,1
+736987,ita.1,2025,2026-01-18T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,109,Fiorentina,FIO,1,2,Renato Dall'Ara,Bologna,Italy,0,18.0,11.0,3.0,4.0,61.0,39.0,,,4-2-3-1,4-3-3,2.3,3.2,3.0,espn:DraftKings,1
+736990,ita.1,2025,2026-01-18T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,104,AS Roma,ROMA,0,2,Stadio Olimpico Grande Torino,Torino,Italy,0,8.0,14.0,4.0,5.0,37.1,62.9,,,3-1-4-2,3-4-2-1,4.2,3.15,1.9091,espn:DraftKings,1
+736988,ita.1,2025,2026-01-18T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,113,Lecce,LEC,1,0,San Siro,Milano,Italy,0,20.0,3.0,6.0,0.0,68.8,31.2,,,3-5-2,4-3-3,1.2703,5.0,10.5,espn:DraftKings,1
+736985,ita.1,2025,2026-01-19T17:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,119,Hellas Verona,VER,0,0,Stadio Giovanni Zini,Cremona,Italy,0,7.0,11.0,1.0,4.0,56.2,43.8,,,3-5-2,3-4-2-1,2.4,2.9,3.1,espn:DraftKings,1
+736984,ita.1,2025,2026-01-19T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,2572,Como,COMO,0,3,Olimpico,Roma,Italy,0,8.0,11.0,4.0,6.0,34.0,66.0,,,4-3-3,4-4-2,3.15,2.75,2.5,espn:DraftKings,1
+737001,ita.1,2025,2026-01-23T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,3956,Pisa,PIS,6,2,San Siro,Milano,Italy,0,34.0,8.0,14.0,3.0,66.4,33.6,,,3-5-2,3-4-2-1,1.2564,5.5,9.0,espn:DraftKings,1
+736995,ita.1,2025,2026-01-24T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,239,Torino,TOR,6,0,Giuseppe Sinigaglia,Como,Italy,0,17.0,7.0,7.0,1.0,58.8,41.2,,,4-2-3-1,3-1-4-2,1.5128,3.75,6.5,espn:DraftKings,1
+736996,ita.1,2025,2026-01-24T17:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2925,Cagliari,CAG,1,2,Stadio Artemio Franchi,Firenze,Italy,0,15.0,10.0,3.0,6.0,69.8,30.2,,,4-3-3,3-5-1-1,1.7692,3.4,4.6,espn:DraftKings,1
+736999,ita.1,2025,2026-01-24T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,112,Lazio,LAZ,0,0,Via Del Mare,Lecce,Italy,0,15.0,6.0,2.0,1.0,38.9,61.1,,,4-2-3-1,4-3-3,4.4,2.85,1.9524,espn:DraftKings,1
+736998,ita.1,2025,2026-01-25T11:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,4050,Cremonese,CRE,1,0,Mapei Stadium,Reggio Emilia,Italy,0,13.0,10.0,7.0,4.0,45.3,54.7,,,4-3-3,3-5-2,2.0,3.0,4.0,espn:DraftKings,1
+736994,ita.1,2025,2026-01-25T14:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,115,Parma,PAR,4,0,New Balance Arena,Bergamo,Italy,0,21.0,15.0,9.0,2.0,48.3,51.7,,,3-4-2-1,3-4-2-1,1.3226,4.8,8.5,espn:DraftKings,1
+736997,ita.1,2025,2026-01-25T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,107,Bologna,BOL,3,2,Stadio Luigi Ferraris,Genova,Italy,0,8.0,13.0,6.0,3.0,48.6,51.4,,,3-5-2,4-2-3-1,3.2,2.9,2.35,espn:DraftKings,1
+737000,ita.1,2025,2026-01-25T17:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,114,Napoli,NAP,3,0,Allianz Stadium,Torino,Italy,0,12.0,9.0,6.0,1.0,42.1,57.9,,,3-4-2-1,3-4-2-1,1.8696,3.1,4.5,espn:DraftKings,1
+737003,ita.1,2025,2026-01-25T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,103,AC Milan,MIL,1,1,Olimpico,Roma,Italy,0,15.0,5.0,7.0,2.0,57.9,42.1,,,3-4-2-1,3-5-2,2.55,2.85,2.9,espn:DraftKings,1
+737002,ita.1,2025,2026-01-26T19:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,118,Udinese,UDI,1,3,Stadio Marcantonio Bentegodi,Verona,Italy,0,7.0,20.0,4.0,7.0,52.7,47.3,,,3-4-2-1,3-4-2-1,2.95,2.8,2.6,espn:DraftKings,1
+737013,ita.1,2025,2026-01-30T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,3263,Genoa,GEN,3,2,Olimpico,Roma,Italy,0,14.0,16.0,4.0,4.0,54.9,45.1,,,4-3-3,3-5-2,2.25,2.8,3.65,espn:DraftKings,1
+737005,ita.1,2025,2026-01-31T14:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,3997,Sassuolo,SAS,1,3,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,15.0,21.0,6.0,5.0,53.9,46.1,,,3-4-2-1,4-3-3,3.0,2.95,2.4,espn:DraftKings,1
+737007,ita.1,2025,2026-01-31T17:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,109,Fiorentina,FIO,2,1,Stadio Diego Armando Maradona,Napoli,Italy,0,19.0,15.0,6.0,5.0,53.1,46.9,,,3-4-2-1,4-1-4-1,1.9091,3.1,4.3,espn:DraftKings,1
+737011,ita.1,2025,2026-01-31T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,119,Hellas Verona,VER,4,0,Unipol Domus,Cagliari,Italy,0,13.0,9.0,7.0,3.0,62.1,37.9,,,3-5-2,3-5-2,2.15,2.9,3.65,espn:DraftKings,1
+737004,ita.1,2025,2026-02-01T11:30Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,113,Lecce,LEC,1,0,Stadio Olimpico Grande Torino,Torino,Italy,0,17.0,14.0,5.0,2.0,42.0,58.0,,,3-5-2,4-2-3-1,2.1,2.85,4.0,espn:DraftKings,1
+737010,ita.1,2025,2026-02-01T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,105,Atalanta,ATA,0,0,Giuseppe Sinigaglia,Como,Italy,0,28.0,6.0,9.0,2.0,79.3,20.7,,,4-2-3-1,3-4-2-1,2.3,3.1,3.1,espn:DraftKings,1
+737009,ita.1,2025,2026-02-01T17:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,110,Internazionale,INT,0,2,Stadio Giovanni Zini,Cremona,Italy,0,9.0,15.0,3.0,4.0,31.2,68.8,,,3-5-2,3-5-2,11.0,5.5,1.2353,espn:DraftKings,1
+737006,ita.1,2025,2026-02-01T19:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,111,Juventus,JUV,1,4,Ennio Tardini,Parma,Italy,0,10.0,15.0,4.0,8.0,39.4,60.6,,,4-3-2-1,4-2-3-1,8.5,4.3,1.3774,espn:DraftKings,1
+737008,ita.1,2025,2026-02-02T19:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,104,AS Roma,ROMA,1,0,Stadio Friuli,Udine,Italy,0,7.0,10.0,4.0,3.0,36.1,63.9,,,3-4-2-1,3-4-2-1,4.2,3.0,1.9524,espn:DraftKings,1
+737012,ita.1,2025,2026-02-03T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,103,AC Milan,MIL,0,3,Renato Dall'Ara,Bologna,Italy,0,13.0,10.0,2.0,7.0,54.2,45.8,,,4-2-3-1,3-5-2,3.05,2.95,2.4,espn:DraftKings,1
+737018,ita.1,2025,2026-02-06T19:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,3956,Pisa,PIS,0,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,3.0,11.0,0.0,3.0,61.0,39.0,,,3-5-2,3-4-2-1,2.55,2.8,3.0,espn:DraftKings,1
+737019,ita.1,2025,2026-02-07T17:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,114,Napoli,NAP,2,3,Stadio Luigi Ferraris,Genova,Italy,0,12.0,14.0,3.0,5.0,40.0,60.0,,,3-5-2,3-4-2-1,4.0,2.85,2.05,espn:DraftKings,1
+737020,ita.1,2025,2026-02-07T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,239,Torino,TOR,2,2,Stadio Artemio Franchi,Firenze,Italy,0,21.0,12.0,5.0,4.0,54.6,45.4,,,4-3-2-1,3-5-2,1.6897,3.7,4.6,espn:DraftKings,1
+737021,ita.1,2025,2026-02-08T11:30Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,115,Parma,PAR,0,1,Renato Dall'Ara,Bologna,Italy,0,16.0,5.0,2.0,1.0,51.6,48.4,,,4-3-3,3-5-2,1.6061,3.7,5.25,espn:DraftKings,1
+737016,ita.1,2025,2026-02-08T14:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,118,Udinese,UDI,2,1,Via Del Mare,Lecce,Italy,0,16.0,6.0,5.0,1.0,53.7,46.3,,,4-2-3-1,3-4-2-1,2.8,2.7,2.8,espn:DraftKings,1
+737023,ita.1,2025,2026-02-08T17:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,110,Internazionale,INT,0,5,Mapei Stadium,Reggio Emilia,Italy,0,7.0,23.0,2.0,11.0,37.9,62.1,,,4-3-3,3-5-2,7.0,4.4,1.4082,espn:DraftKings,1
+737017,ita.1,2025,2026-02-08T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,112,Lazio,LAZ,2,2,Allianz Stadium,Torino,Italy,0,34.0,9.0,8.0,2.0,62.9,37.1,,,3-4-2-1,4-3-3,1.3774,4.3,8.5,espn:DraftKings,1
+737022,ita.1,2025,2026-02-09T17:30Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,4050,Cremonese,CRE,2,1,New Balance Arena,Bergamo,Italy,0,29.0,12.0,9.0,2.0,56.3,43.7,,,3-4-2-1,3-5-2,1.339,4.9,8.0,espn:DraftKings,1
+737014,ita.1,2025,2026-02-09T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,2925,Cagliari,CAG,2,0,Olimpico,Roma,Italy,0,15.0,3.0,5.0,1.0,52.5,47.5,,,3-4-2-1,3-5-2,1.4444,4.0,7.0,espn:DraftKings,1
+737028,ita.1,2025,2026-02-13T19:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,103,AC Milan,MIL,1,2,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,7.0,7.0,2.0,2.0,33.7,66.3,,,3-4-2-1,3-5-2,6.0,3.7,1.5405,espn:DraftKings,1
+737025,ita.1,2025,2026-02-14T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,109,Fiorentina,FIO,1,2,Giuseppe Sinigaglia,Como,Italy,0,16.0,7.0,3.0,3.0,67.0,33.0,,,4-2-3-1,4-3-3,1.6667,3.7,4.7,espn:DraftKings,1
+737031,ita.1,2025,2026-02-14T17:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,105,Atalanta,ATA,0,2,Olimpico,Roma,Italy,0,18.0,12.0,5.0,5.0,49.9,50.1,,,4-3-3,3-4-2-1,3.35,3.1,2.15,espn:DraftKings,1
+737032,ita.1,2025,2026-02-14T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,111,Juventus,JUV,3,2,San Siro,Milano,Italy,0,21.0,10.0,9.0,8.0,59.9,40.1,,,3-5-2,4-3-3,2.0,3.15,3.8,espn:DraftKings,1
+737026,ita.1,2025,2026-02-15T11:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,3997,Sassuolo,SAS,1,2,Stadio Friuli,Udine,Italy,0,8.0,10.0,2.0,3.0,50.6,49.4,,,4-4-1-1,4-3-3,2.55,2.95,2.9,espn:DraftKings,1
+737029,ita.1,2025,2026-02-15T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,119,Hellas Verona,VER,2,1,Ennio Tardini,Parma,Italy,0,27.0,4.0,8.0,1.0,75.8,24.2,,,3-5-2,3-5-2,2.2,2.9,3.55,espn:DraftKings,1
+737033,ita.1,2025,2026-02-15T14:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,3263,Genoa,GEN,0,0,Stadio Giovanni Zini,Cremona,Italy,0,19.0,19.0,8.0,6.0,34.6,65.4,,,3-5-2,3-4-2-1,3.35,2.8,2.35,espn:DraftKings,1
+737027,ita.1,2025,2026-02-15T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,107,Bologna,BOL,1,2,Stadio Olimpico Grande Torino,Torino,Italy,0,7.0,15.0,2.0,7.0,46.8,53.2,,,3-5-2,4-2-3-1,2.95,3.0,2.4,espn:DraftKings,1
+737030,ita.1,2025,2026-02-15T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,104,AS Roma,ROMA,2,2,Stadio Diego Armando Maradona,Napoli,Italy,0,11.0,9.0,7.0,2.0,61.4,38.6,,,3-4-2-1,3-4-2-1,2.45,2.75,3.25,espn:DraftKings,1
+737024,ita.1,2025,2026-02-16T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,113,Lecce,LEC,0,2,Unipol Domus,Cagliari,Italy,0,11.0,13.0,0.0,4.0,59.3,40.7,,,5-4-1,4-3-3,2.35,2.75,3.4,espn:DraftKings,1
+737015,ita.1,2025,2026-02-18T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,2572,Como,COMO,1,1,San Siro,Milano,Italy,0,6.0,10.0,4.0,4.0,53.7,46.3,,,3-5-2,3-4-2-1,2.5,2.85,3.0,espn:DraftKings,1
+737038,ita.1,2025,2026-02-20T19:45Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,119,Hellas Verona,VER,3,0,Mapei Stadium,Reggio Emilia,Italy,0,8.0,12.0,4.0,1.0,47.2,52.8,,,4-3-3,3-5-2,1.7407,3.3,4.9,espn:DraftKings,1
+737043,ita.1,2025,2026-02-21T14:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,2572,Como,COMO,0,2,Allianz Stadium,Torino,Italy,0,11.0,11.0,3.0,2.0,51.8,48.2,,,3-4-2-1,4-2-3-1,2.1,3.2,3.45,espn:DraftKings,1
+737037,ita.1,2025,2026-02-21T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,110,Internazionale,INT,0,2,Via Del Mare,Lecce,Italy,0,3.0,24.0,0.0,9.0,32.1,67.9,,,4-3-3,3-5-2,6.5,4.0,1.4545,espn:DraftKings,1
+737041,ita.1,2025,2026-02-21T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,112,Lazio,LAZ,0,0,Unipol Domus,Cagliari,Italy,0,11.0,10.0,2.0,3.0,41.7,58.3,,,4-4-2,4-3-3,3.2,2.7,2.5,espn:DraftKings,1
+737039,ita.1,2025,2026-02-22T11:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,239,Torino,TOR,3,0,Stadio Luigi Ferraris,Genova,Italy,0,16.0,7.0,5.0,3.0,62.0,38.0,,,3-5-2,3-5-2,2.2,2.8,3.6,espn:DraftKings,1
+737034,ita.1,2025,2026-02-22T14:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,114,Napoli,NAP,2,1,New Balance Arena,Bergamo,Italy,0,10.0,10.0,7.0,4.0,56.6,43.4,,,3-4-2-1,3-4-2-1,2.4,2.9,3.15,espn:DraftKings,1
+737036,ita.1,2025,2026-02-22T17:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,115,Parma,PAR,0,1,San Siro,Milano,Italy,0,25.0,9.0,6.0,3.0,66.7,33.3,,,3-5-2,3-5-2,1.2857,5.0,9.5,espn:DraftKings,1
+737035,ita.1,2025,2026-02-22T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,4050,Cremonese,CRE,3,0,Olimpico,Roma,Italy,0,23.0,2.0,5.0,0.0,58.2,41.8,,,3-4-2-1,3-5-2,1.2941,5.0,9.5,espn:DraftKings,1
+737040,ita.1,2025,2026-02-23T17:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,3956,Pisa,PIS,1,0,Stadio Artemio Franchi,Firenze,Italy,0,15.0,7.0,5.0,1.0,56.4,43.6,,,4-3-3,3-4-2-1,1.5714,3.85,5.5,espn:DraftKings,1
+737042,ita.1,2025,2026-02-23T19:45Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,118,Udinese,UDI,1,0,Renato Dall'Ara,Bologna,Italy,0,11.0,10.0,6.0,3.0,46.0,54.0,,,4-3-3,3-5-2,1.8333,3.3,4.2,espn:DraftKings,1
+737053,ita.1,2025,2026-02-27T19:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,2925,Cagliari,CAG,1,1,Ennio Tardini,Parma,Italy,0,18.0,11.0,4.0,5.0,55.7,44.3,,,3-1-4-2,3-5-2,2.15,2.85,3.8,espn:DraftKings,1
+737052,ita.1,2025,2026-02-28T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,113,Lecce,LEC,3,1,Giuseppe Sinigaglia,Como,Italy,0,12.0,5.0,7.0,2.0,69.0,31.0,,,4-2-3-1,3-5-1-1,1.4082,4.1,8.0,espn:DraftKings,1
+737050,ita.1,2025,2026-02-28T17:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,114,Napoli,NAP,1,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,8.0,8.0,2.0,5.0,35.3,64.7,,,3-5-2,3-4-2-1,6.0,3.4,1.625,espn:DraftKings,1
+737049,ita.1,2025,2026-02-28T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,3263,Genoa,GEN,2,0,San Siro,Milano,Italy,0,14.0,6.0,6.0,2.0,56.0,44.0,,,3-5-2,3-4-2-1,1.3125,5.0,8.5,espn:DraftKings,1
+737051,ita.1,2025,2026-03-01T11:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,103,AC Milan,MIL,0,2,Stadio Giovanni Zini,Cremona,Italy,0,15.0,20.0,3.0,6.0,46.5,53.5,,,3-5-2,3-5-2,8.0,4.6,1.3636,espn:DraftKings,1
+737045,ita.1,2025,2026-03-01T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,105,Atalanta,ATA,2,1,Mapei Stadium,Reggio Emilia,Italy,0,7.0,26.0,5.0,7.0,23.9,76.1,,,4-3-3,3-4-2-1,3.2,3.15,2.25,espn:DraftKings,1
+737044,ita.1,2025,2026-03-01T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,112,Lazio,LAZ,2,0,Stadio Olimpico Grande Torino,Torino,Italy,0,13.0,12.0,5.0,3.0,44.6,55.4,,,3-4-1-2,4-3-3,2.8,2.7,2.85,espn:DraftKings,1
+737046,ita.1,2025,2026-03-01T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,111,Juventus,JUV,3,3,Olimpico,Roma,Italy,0,11.0,13.0,5.0,5.0,46.5,53.5,,,3-5-2,3-4-2-1,2.5,2.95,2.9,espn:DraftKings,1
+737047,ita.1,2025,2026-03-02T17:30Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,107,Bologna,BOL,0,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,6.0,8.0,3.0,1.0,40.6,59.4,,,3-5-2,4-3-3,4.3,3.2,1.8696,espn:DraftKings,1
+737048,ita.1,2025,2026-03-02T19:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,109,Fiorentina,FIO,3,0,Stadio Friuli,Udine,Italy,0,10.0,10.0,7.0,0.0,35.0,65.0,,,3-5-2,3-5-1-1,3.2,3.0,2.3,espn:DraftKings,1
+737063,ita.1,2025,2026-03-06T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,239,Torino,TOR,2,1,Stadio Diego Armando Maradona,Napoli,Italy,0,14.0,7.0,9.0,4.0,64.1,35.9,,,3-4-2-1,3-4-1-2,1.5405,3.7,6.0,espn:DraftKings,1
+737060,ita.1,2025,2026-03-07T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,2572,Como,COMO,1,2,Unipol Domus,Cagliari,Italy,0,8.0,8.0,3.0,2.0,43.1,56.9,,,4-3-3,4-2-3-1,6.5,3.95,1.4878,espn:DraftKings,1
+737062,ita.1,2025,2026-03-07T17:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,118,Udinese,UDI,2,2,New Balance Arena,Bergamo,Italy,0,22.0,8.0,4.0,2.0,67.8,32.2,,,3-4-2-1,3-5-2,1.6897,3.45,5.0,espn:DraftKings,1
+737057,ita.1,2025,2026-03-07T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,3956,Pisa,PIS,4,0,Allianz Stadium,Torino,Italy,0,25.0,7.0,7.0,2.0,59.5,40.5,,,3-4-2-1,3-5-2,1.1905,6.0,12.0,espn:DraftKings,1
+737055,ita.1,2025,2026-03-08T11:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,4050,Cremonese,CRE,2,1,Via Del Mare,Lecce,Italy,0,9.0,10.0,3.0,5.0,41.2,58.8,,,4-2-3-1,3-5-2,2.25,2.85,3.5,espn:DraftKings,1
+737059,ita.1,2025,2026-03-08T14:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,115,Parma,PAR,0,0,Stadio Artemio Franchi,Firenze,Italy,0,12.0,8.0,1.0,0.0,56.1,43.9,,,4-1-4-1,3-1-4-2,1.7143,3.45,4.7,espn:DraftKings,1
+737061,ita.1,2025,2026-03-08T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,119,Hellas Verona,VER,1,2,Renato Dall'Ara,Bologna,Italy,0,19.0,15.0,2.0,5.0,67.4,32.6,,,4-1-4-1,5-3-2,1.5714,3.65,6.0,espn:DraftKings,1
+737058,ita.1,2025,2026-03-08T17:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,104,AS Roma,ROMA,2,1,Stadio Luigi Ferraris,Genova,Italy,0,11.0,8.0,5.0,1.0,35.6,64.4,,,3-4-2-1,3-4-2-1,4.1,3.0,1.9524,espn:DraftKings,1
+737054,ita.1,2025,2026-03-08T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,110,Internazionale,INT,1,0,San Siro,Milano,Italy,0,9.0,11.0,2.0,2.0,37.2,62.8,,,3-5-2,3-5-2,3.05,3.1,2.3,espn:DraftKings,1
+737056,ita.1,2025,2026-03-09T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,3997,Sassuolo,SAS,2,1,Olimpico,Roma,Italy,0,13.0,7.0,5.0,4.0,50.2,49.8,,,4-3-3,4-3-3,2.15,3.1,3.35,espn:DraftKings,1
+737067,ita.1,2025,2026-03-13T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,115,Parma,PAR,4,1,Stadio Olimpico Grande Torino,Torino,Italy,0,15.0,6.0,6.0,3.0,49.9,50.1,,,3-4-1-2,3-1-4-2,2.2,2.85,3.6,espn:DraftKings,1
+737072,ita.1,2025,2026-03-14T14:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,105,Atalanta,ATA,1,1,San Siro,Milano,Italy,0,16.0,8.0,3.0,3.0,57.5,42.5,,,3-5-2,3-4-2-1,1.4878,4.3,5.75,espn:DraftKings,1
+737070,ita.1,2025,2026-03-14T17:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,113,Lecce,LEC,2,1,Stadio Diego Armando Maradona,Napoli,Italy,0,12.0,12.0,4.0,2.0,69.9,30.1,,,3-4-2-1,4-2-3-1,1.4082,4.1,8.0,espn:DraftKings,1
+737066,ita.1,2025,2026-03-14T19:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,111,Juventus,JUV,0,1,Stadio Friuli,Udine,Italy,0,10.0,22.0,2.0,8.0,44.6,55.4,,,3-1-4-2,3-4-2-1,6.0,4.0,1.5128,espn:DraftKings,1
+737073,ita.1,2025,2026-03-15T11:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,3263,Genoa,GEN,0,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,8.0,11.0,1.0,3.0,42.2,57.8,,,3-5-2,3-5-2,3.3,2.85,2.35,espn:DraftKings,1
+737068,ita.1,2025,2026-03-15T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,107,Bologna,BOL,0,1,Mapei Stadium,Reggio Emilia,Italy,0,9.0,16.0,3.0,3.0,54.5,45.5,,,4-3-3,4-2-3-1,2.4,3.05,3.0,espn:DraftKings,1
+737069,ita.1,2025,2026-03-15T14:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,2925,Cagliari,CAG,3,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,10.0,14.0,6.0,4.0,28.3,71.7,,,3-4-3,4-4-2,2.5,2.85,3.0,espn:DraftKings,1
+737064,ita.1,2025,2026-03-15T17:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,104,AS Roma,ROMA,2,1,Giuseppe Sinigaglia,Como,Italy,0,22.0,3.0,7.0,1.0,66.4,33.6,,,3-4-2-1,3-4-2-1,2.05,2.95,3.85,espn:DraftKings,1
+737071,ita.1,2025,2026-03-15T19:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,103,AC Milan,MIL,1,0,Olimpico,Roma,Italy,0,7.0,17.0,2.0,3.0,41.2,58.8,,,4-3-3,3-5-2,4.4,3.4,1.8,espn:DraftKings,1
+737065,ita.1,2025,2026-03-16T19:45Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,109,Fiorentina,FIO,1,4,Stadio Giovanni Zini,Cremona,Italy,0,13.0,13.0,3.0,6.0,47.9,52.1,,,3-5-2,4-3-3,4.1,3.3,1.8696,espn:DraftKings,1
+737081,ita.1,2025,2026-03-20T17:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,114,Napoli,NAP,0,1,Unipol Domus,Cagliari,Italy,0,7.0,17.0,0.0,5.0,32.8,67.2,,,3-5-2,3-4-2-1,5.0,3.25,1.7407,espn:DraftKings,1
+737083,ita.1,2025,2026-03-20T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,118,Udinese,UDI,0,2,Stadio Luigi Ferraris,Genova,Italy,0,18.0,6.0,2.0,4.0,62.4,37.6,,,3-4-2-1,3-1-4-2,2.15,2.95,3.7,espn:DraftKings,1
+737075,ita.1,2025,2026-03-21T14:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,4050,Cremonese,CRE,0,2,Ennio Tardini,Parma,Italy,0,8.0,7.0,1.0,4.0,51.6,48.4,,,3-4-3,4-4-2,2.2,2.95,3.45,espn:DraftKings,1
+737076,ita.1,2025,2026-03-21T17:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,239,Torino,TOR,3,2,San Siro,Milano,Italy,0,15.0,19.0,6.0,7.0,63.0,37.0,,,3-5-2,3-5-2,1.339,4.6,8.5,espn:DraftKings,1
+737077,ita.1,2025,2026-03-21T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,3997,Sassuolo,SAS,1,1,Allianz Stadium,Torino,Italy,0,18.0,7.0,8.0,1.0,65.6,34.4,,,4-1-4-1,4-4-2,1.2778,5.5,9.0,espn:DraftKings,1
+737080,ita.1,2025,2026-03-22T11:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,3956,Pisa,PIS,5,0,Giuseppe Sinigaglia,Como,Italy,0,14.0,7.0,7.0,0.0,72.6,27.4,,,4-2-3-1,3-5-2,1.2778,5.25,9.5,espn:DraftKings,1
+737074,ita.1,2025,2026-03-22T14:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,119,Hellas Verona,VER,1,0,New Balance Arena,Bergamo,Italy,0,11.0,12.0,3.0,3.0,59.8,40.2,,,3-4-2-1,3-5-2,1.3704,4.5,7.5,espn:DraftKings,1
+737082,ita.1,2025,2026-03-22T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,112,Lazio,LAZ,0,2,Renato Dall'Ara,Bologna,Italy,0,15.0,9.0,4.0,5.0,53.6,46.4,,,4-2-3-1,4-3-3,2.3,3.0,3.2,espn:DraftKings,1
+737078,ita.1,2025,2026-03-22T17:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,113,Lecce,LEC,1,0,Olimpico,Roma,Italy,0,14.0,8.0,2.0,3.0,67.1,32.9,,,3-4-2-1,4-2-3-1,1.4651,3.9,7.0,espn:DraftKings,1
+737079,ita.1,2025,2026-03-22T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,110,Internazionale,INT,1,1,Stadio Artemio Franchi,Firenze,Italy,0,16.0,12.0,6.0,4.0,40.0,60.0,,,4-1-4-1,3-5-2,5.0,3.9,1.6061,espn:DraftKings,1
+737084,ita.1,2025,2026-04-04T13:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,2925,Cagliari,CAG,2,1,Mapei Stadium,Reggio Emilia,Italy,0,9.0,11.0,2.0,3.0,49.6,50.4,,,4-2-3-1,3-5-2,2.1,3.05,3.7,espn:DraftKings,1
+737091,ita.1,2025,2026-04-04T16:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,109,Fiorentina,FIO,0,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,21.0,5.0,8.0,1.0,49.4,50.6,,,3-5-2,4-3-3,3.85,3.05,2.05,espn:DraftKings,1
+737093,ita.1,2025,2026-04-04T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,115,Parma,PAR,1,1,Olimpico,Roma,Italy,0,7.0,7.0,3.0,4.0,60.9,39.1,,,4-3-3,3-5-2,1.9524,3.05,4.1,espn:DraftKings,1
+737092,ita.1,2025,2026-04-05T13:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,107,Bologna,BOL,1,2,Stadio Giovanni Zini,Cremona,Italy,0,9.0,14.0,3.0,7.0,37.2,62.8,,,4-1-3-2,4-1-4-1,3.4,3.2,2.1,espn:DraftKings,1
+737085,ita.1,2025,2026-04-05T16:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,239,Torino,TOR,0,1,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,7.0,13.0,1.0,2.0,49.9,50.1,,,3-5-2,3-4-1-2,3.0,2.95,2.45,espn:DraftKings,1
+737090,ita.1,2025,2026-04-05T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,104,AS Roma,ROMA,5,2,San Siro,Milano,Italy,0,17.0,9.0,9.0,3.0,55.6,44.4,,,3-5-2,3-4-2-1,1.5556,3.85,5.75,espn:DraftKings,1
+737088,ita.1,2025,2026-04-06T10:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,2572,Como,COMO,0,0,Stadio Friuli,Udine,Italy,0,14.0,12.0,4.0,4.0,48.9,51.1,,,3-4-2-1,4-2-3-1,5.25,3.65,1.625,espn:DraftKings,1
+737087,ita.1,2025,2026-04-06T13:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,105,Atalanta,ATA,0,3,Via Del Mare,Lecce,Italy,0,11.0,16.0,0.0,6.0,42.2,57.8,,,4-2-3-1,3-4-2-1,5.25,3.65,1.625,espn:DraftKings,1
+737089,ita.1,2025,2026-04-06T16:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,3263,Genoa,GEN,2,0,Allianz Stadium,Torino,Italy,0,16.0,12.0,5.0,3.0,61.7,38.3,,,4-1-4-1,5-4-1,1.3846,4.5,7.5,espn:DraftKings,1
+737086,ita.1,2025,2026-04-06T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,103,AC Milan,MIL,1,0,Stadio Diego Armando Maradona,Napoli,Italy,0,10.0,7.0,3.0,1.0,52.5,47.5,,,3-4-2-1,3-5-2,2.4,2.85,3.2,espn:DraftKings,1
+737094,ita.1,2025,2026-04-10T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,3956,Pisa,PIS,3,0,Olimpico,Roma,Italy,0,8.0,9.0,3.0,5.0,59.2,40.8,,,3-4-2-1,3-4-2-1,1.3636,4.6,8.0,espn:DraftKings,1
+737100,ita.1,2025,2026-04-11T13:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,4050,Cremonese,CRE,1,0,Unipol Domus,Cagliari,Italy,0,17.0,5.0,5.0,2.0,34.7,65.3,,,4-2-3-1,4-4-2,2.0,3.0,4.0,espn:DraftKings,1
+737103,ita.1,2025,2026-04-11T13:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,119,Hellas Verona,VER,2,1,Stadio Olimpico Grande Torino,Torino,Italy,0,11.0,18.0,2.0,4.0,46.4,53.6,,,3-5-2,3-5-2,2.0,3.0,4.1,espn:DraftKings,1
+737096,ita.1,2025,2026-04-11T16:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,118,Udinese,UDI,0,3,San Siro,Milano,Italy,0,20.0,12.0,3.0,6.0,63.3,36.7,,,4-3-3,5-4-1,1.4167,4.3,7.0,espn:DraftKings,1
+737102,ita.1,2025,2026-04-11T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,111,Juventus,JUV,0,1,New Balance Arena,Bergamo,Italy,0,22.0,7.0,3.0,2.0,55.6,44.4,,,3-4-2-1,3-4-2-1,2.95,3.35,2.25,espn:DraftKings,1
+737097,ita.1,2025,2026-04-12T10:30Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,3997,Sassuolo,SAS,2,1,Stadio Luigi Ferraris,Genova,Italy,0,14.0,15.0,7.0,6.0,51.7,48.3,,,3-4-2-1,4-3-3,2.15,3.15,3.4,espn:DraftKings,1
+737095,ita.1,2025,2026-04-12T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,114,Napoli,NAP,1,1,Ennio Tardini,Parma,Italy,0,3.0,20.0,2.0,6.0,25.5,74.5,,,3-5-2,3-4-2-1,6.5,3.65,1.5405,espn:DraftKings,1
+737101,ita.1,2025,2026-04-12T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,113,Lecce,LEC,2,0,Renato Dall'Ara,Bologna,Italy,0,12.0,6.0,4.0,1.0,64.4,35.6,,,4-2-3-1,4-2-3-1,1.8,3.2,4.6,espn:DraftKings,1
+737099,ita.1,2025,2026-04-12T18:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,110,Internazionale,INT,3,4,Giuseppe Sinigaglia,Como,Italy,0,24.0,7.0,8.0,5.0,60.0,40.0,,,4-2-3-1,3-5-2,3.3,3.2,2.15,espn:DraftKings,1
+737098,ita.1,2025,2026-04-13T18:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,112,Lazio,LAZ,1,0,Stadio Artemio Franchi,Firenze,Italy,0,8.0,13.0,2.0,6.0,34.4,65.6,,,4-3-3,4-3-3,2.35,3.0,3.15,espn:DraftKings,1
+737107,ita.1,2025,2026-04-17T16:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,2572,Como,COMO,2,1,Mapei Stadium,Reggio Emilia,Italy,0,11.0,12.0,4.0,3.0,30.1,69.9,,,4-3-3,4-2-3-1,6.0,4.3,1.4651,espn:DraftKings,1
+737113,ita.1,2025,2026-04-17T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,2925,Cagliari,CAG,3,0,San Siro,Milano,Italy,0,18.0,10.0,5.0,1.0,55.3,44.7,,,3-5-2,3-5-2,1.2222,5.5,11.0,espn:DraftKings,1
+737106,ita.1,2025,2026-04-18T13:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,115,Parma,PAR,0,1,Stadio Friuli,Udine,Italy,0,16.0,10.0,3.0,1.0,56.5,43.5,,,3-4-1-2,3-4-2-1,2.1,2.9,3.8,espn:DraftKings,1
+737110,ita.1,2025,2026-04-18T16:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,112,Lazio,LAZ,0,2,Stadio Diego Armando Maradona,Napoli,Italy,0,12.0,14.0,0.0,7.0,67.0,33.0,,,3-4-2-1,4-3-3,1.5128,3.8,6.5,espn:DraftKings,1
+737108,ita.1,2025,2026-04-18T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,105,Atalanta,ATA,1,1,Olimpico,Roma,Italy,0,19.0,8.0,9.0,2.0,52.8,47.2,,,3-4-2-1,3-4-2-1,2.4,3.15,2.85,espn:DraftKings,1
+737104,ita.1,2025,2026-04-19T10:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,239,Torino,TOR,0,0,Stadio Giovanni Zini,Cremona,Italy,0,14.0,4.0,4.0,1.0,64.6,35.4,,,4-4-2,3-4-1-2,2.8,3.0,2.55,espn:DraftKings,1
+737105,ita.1,2025,2026-04-19T13:00Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,103,AC Milan,MIL,0,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,13.0,6.0,2.0,3.0,47.3,52.7,,,3-4-2-1,3-5-2,6.5,3.9,1.5,espn:DraftKings,1
+737109,ita.1,2025,2026-04-19T16:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,3263,Genoa,GEN,1,2,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,12.0,13.0,4.0,5.0,44.3,55.7,,,3-4-2-1,3-4-1-2,2.9,2.95,2.55,espn:DraftKings,1
+737112,ita.1,2025,2026-04-19T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,107,Bologna,BOL,2,0,Allianz Stadium,Torino,Italy,0,14.0,7.0,4.0,0.0,55.2,44.8,,,3-4-2-1,4-3-3,1.4348,4.4,6.5,espn:DraftKings,1
+737111,ita.1,2025,2026-04-20T18:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,109,Fiorentina,FIO,1,1,Via Del Mare,Lecce,Italy,0,14.0,5.0,4.0,3.0,54.9,45.1,,,4-2-3-1,4-3-3,3.55,3.15,2.1,espn:DraftKings,1
+737116,ita.1,2025,2026-04-24T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,4050,Cremonese,CRE,4,0,Stadio Diego Armando Maradona,Napoli,Italy,0,25.0,7.0,9.0,4.0,56.3,43.7,,,3-4-2-1,4-4-2,1.3125,4.8,9.5,espn:DraftKings,1
+737115,ita.1,2025,2026-04-25T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,3956,Pisa,PIS,1,0,Ennio Tardini,Parma,Italy,0,15.0,12.0,5.0,3.0,50.8,49.2,,,3-5-2,3-5-2,2.2,2.9,3.5,espn:DraftKings,1
+737114,ita.1,2025,2026-04-25T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,104,AS Roma,ROMA,0,2,Renato Dall'Ara,Bologna,Italy,0,10.0,7.0,2.0,2.0,60.3,39.7,,,3-4-2-1,3-4-2-1,3.45,3.2,2.1,espn:DraftKings,1
+737119,ita.1,2025,2026-04-25T18:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,113,Lecce,LEC,0,0,Stadio Marcantonio Bentegodi,Verona,Italy,0,6.0,12.0,3.0,2.0,46.2,53.8,,,3-5-1-1,4-2-3-1,2.5,2.8,3.1,espn:DraftKings,1
+737121,ita.1,2025,2026-04-26T10:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,3997,Sassuolo,SAS,0,0,Stadio Artemio Franchi,Firenze,Italy,0,22.0,11.0,5.0,1.0,48.7,51.3,,,4-3-3,4-3-3,2.0,3.15,3.7,espn:DraftKings,1
+737120,ita.1,2025,2026-04-26T13:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,2572,Como,COMO,0,2,Stadio Luigi Ferraris,Genova,Italy,0,9.0,8.0,1.0,2.0,50.1,49.9,,,3-5-2,4-2-3-1,5.25,3.85,1.5714,espn:DraftKings,1
+737118,ita.1,2025,2026-04-26T16:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,110,Internazionale,INT,2,2,Stadio Olimpico Grande Torino,Torino,Italy,0,14.0,14.0,2.0,5.0,37.0,63.0,,,3-4-2-1,3-5-2,7.0,4.7,1.3774,espn:DraftKings,1
+737117,ita.1,2025,2026-04-26T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,111,Juventus,JUV,0,0,San Siro,Milano,Italy,0,8.0,10.0,1.0,5.0,46.9,53.1,,,3-5-2,3-4-2-1,2.65,2.95,2.7,espn:DraftKings,1
+737122,ita.1,2025,2026-04-27T16:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,105,Atalanta,ATA,3,2,Unipol Domus,Cagliari,Italy,0,9.0,12.0,4.0,6.0,26.5,73.5,,,5-3-2,3-4-2-1,4.6,3.7,1.6897,espn:DraftKings,1
+737123,ita.1,2025,2026-04-27T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,118,Udinese,UDI,3,3,Olimpico,Roma,Italy,0,13.0,16.0,5.0,7.0,47.0,53.0,,,4-3-3,3-4-2-1,2.25,2.95,3.35,espn:DraftKings,1
+737126,ita.1,2025,2026-05-01T18:45Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,113,Lecce,LEC,1,2,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,17.0,7.0,7.0,4.0,58.2,41.8,,,3-5-1-1,4-2-3-1,3.3,2.85,2.35,espn:DraftKings,1
+737128,ita.1,2025,2026-05-02T13:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,239,Torino,TOR,2,0,Stadio Friuli,Udine,Italy,0,19.0,9.0,8.0,1.0,52.9,47.1,,,3-4-2-1,3-5-1-1,1.9524,3.2,3.8,espn:DraftKings,1
+737130,ita.1,2025,2026-05-02T16:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,114,Napoli,NAP,0,0,Giuseppe Sinigaglia,Como,Italy,0,16.0,8.0,5.0,1.0,57.0,43.0,,,4-2-3-1,3-4-2-1,2.15,3.1,3.35,espn:DraftKings,1
+737132,ita.1,2025,2026-05-02T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,3263,Genoa,GEN,0,0,New Balance Arena,Bergamo,Italy,0,21.0,7.0,7.0,2.0,60.2,39.8,,,3-4-1-2,3-4-2-1,1.4878,4.2,6.0,espn:DraftKings,1
+737131,ita.1,2025,2026-05-03T10:30Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,2925,Cagliari,CAG,0,0,Renato Dall'Ara,Bologna,Italy,0,13.0,8.0,4.0,2.0,64.6,35.4,,,4-2-3-1,4-5-1,2.2,2.95,3.45,espn:DraftKings,1
+737124,ita.1,2025,2026-05-03T13:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,103,AC Milan,MIL,2,0,Mapei Stadium,Reggio Emilia,Italy,0,13.0,7.0,4.0,1.0,57.7,42.3,,,4-3-3,3-5-2,4.6,3.8,1.6667,espn:DraftKings,1
+737127,ita.1,2025,2026-05-03T16:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,119,Hellas Verona,VER,1,1,Allianz Stadium,Torino,Italy,0,29.0,7.0,7.0,3.0,75.9,24.1,,,3-4-2-1,3-5-1-1,1.1667,6.5,14.0,espn:DraftKings,1
+737133,ita.1,2025,2026-05-03T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,115,Parma,PAR,2,0,San Siro,Milano,Italy,0,12.0,4.0,5.0,0.0,58.5,41.5,,,3-5-2,3-5-2,1.1905,6.0,12.0,espn:DraftKings,1
+737129,ita.1,2025,2026-05-04T16:30Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,112,Lazio,LAZ,1,2,Stadio Giovanni Zini,Cremona,Italy,0,13.0,8.0,5.0,3.0,41.9,58.1,,,3-4-3,4-3-3,3.05,3.05,2.35,espn:DraftKings,1
+737125,ita.1,2025,2026-05-04T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,109,Fiorentina,FIO,4,0,Olimpico,Roma,Italy,0,14.0,4.0,7.0,1.0,60.6,39.4,,,3-4-2-1,4-3-3,1.5128,4.0,6.0,espn:DraftKings,1
+737143,ita.1,2025,2026-05-08T18:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,3997,Sassuolo,SAS,2,1,Stadio Olimpico Grande Torino,Torino,Italy,0,18.0,13.0,4.0,7.0,48.3,51.7,,,3-4-2-1,4-3-3,2.8,3.0,2.55,espn:DraftKings,1
+737142,ita.1,2025,2026-05-09T13:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,118,Udinese,UDI,0,2,Unipol Domus,Cagliari,Italy,0,22.0,9.0,5.0,6.0,62.7,37.3,,,5-3-2,3-4-3,2.45,2.95,2.95,espn:DraftKings,1
+737138,ita.1,2025,2026-05-09T16:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,110,Internazionale,INT,0,3,Olimpico,Roma,Italy,0,9.0,14.0,5.0,5.0,41.5,58.5,,,4-3-3,3-5-2,4.1,3.55,1.8,espn:DraftKings,1
+737137,ita.1,2025,2026-05-09T18:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,111,Juventus,JUV,0,1,Via Del Mare,Lecce,Italy,0,8.0,15.0,3.0,6.0,34.9,65.1,,,4-2-3-1,4-2-3-1,8.0,4.3,1.3922,espn:DraftKings,1
+737139,ita.1,2025,2026-05-10T10:30Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,2572,Como,COMO,0,1,Stadio Marcantonio Bentegodi,Verona,Italy,0,11.0,11.0,3.0,4.0,36.2,63.8,,,3-5-1-1,4-2-3-1,7.5,4.4,1.3922,espn:DraftKings,1
+737140,ita.1,2025,2026-05-10T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,3263,Genoa,GEN,0,0,Stadio Artemio Franchi,Firenze,Italy,0,13.0,9.0,1.0,3.0,57.4,42.6,,,4-3-3,3-4-2-1,1.9524,3.25,3.85,espn:DraftKings,1
+737141,ita.1,2025,2026-05-10T13:00Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,3956,Pisa,PIS,3,0,Stadio Giovanni Zini,Cremona,Italy,0,10.0,0.0,6.0,0.0,76.9,23.1,,,4-4-2,3-4-2-1,1.8696,3.35,4.1,espn:DraftKings,1
+737134,ita.1,2025,2026-05-10T16:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,104,AS Roma,ROMA,2,3,Ennio Tardini,Parma,Italy,0,11.0,15.0,3.0,7.0,33.5,66.5,,,3-5-2,3-4-2-1,8.0,4.4,1.3774,espn:DraftKings,1
+737136,ita.1,2025,2026-05-10T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,105,Atalanta,ATA,2,3,San Siro,Milano,Italy,0,20.0,9.0,9.0,5.0,57.5,42.5,,,3-5-2,3-4-2-1,2.25,3.15,3.1,espn:DraftKings,1
+737135,ita.1,2025,2026-05-11T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,107,Bologna,BOL,2,3,Stadio Diego Armando Maradona,Napoli,Italy,0,14.0,10.0,5.0,4.0,52.2,47.8,,,3-4-2-1,4-3-3,1.5263,3.9,6.0,espn:DraftKings,1
+737148,ita.1,2025,2026-05-17T10:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,112,Lazio,LAZ,2,0,Olimpico,Roma,Italy,0,16.0,6.0,7.0,2.0,49.0,51.0,,,3-4-2-1,4-3-3,1.5128,3.9,6.0,espn:DraftKings,1
+737149,ita.1,2025,2026-05-17T10:00Z,post,STATUS_FULL_TIME,1,1,3956,Pisa,PIS,114,Napoli,NAP,0,3,Arena Garibaldi - Stadio Romeo Anconetani,Pisa,Italy,0,4.0,10.0,2.0,5.0,23.9,76.1,,,3-5-2,3-4-3,8.0,4.3,1.3922,espn:DraftKings,1
+737150,ita.1,2025,2026-05-17T10:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,109,Fiorentina,FIO,0,2,Allianz Stadium,Torino,Italy,0,26.0,10.0,9.0,4.0,57.8,42.2,,,4-2-3-1,4-3-3,1.2941,5.25,8.5,espn:DraftKings,1
+737152,ita.1,2025,2026-05-17T10:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,103,AC Milan,MIL,1,2,Stadio Luigi Ferraris,Genova,Italy,0,11.0,8.0,2.0,6.0,62.1,37.9,,,4-3-2-1,3-5-2,5.0,3.5,1.6897,espn:DraftKings,1
+737153,ita.1,2025,2026-05-17T10:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,115,Parma,PAR,1,0,Giuseppe Sinigaglia,Como,Italy,0,23.0,2.0,7.0,2.0,66.5,33.5,,,4-2-3-1,3-5-2,1.2222,5.5,12.0,espn:DraftKings,1
+737151,ita.1,2025,2026-05-17T13:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,119,Hellas Verona,VER,1,1,San Siro,Milano,Italy,0,17.0,14.0,6.0,5.0,73.8,26.2,,,3-5-2,5-3-2,1.3571,4.7,7.5,espn:DraftKings,1
+737144,ita.1,2025,2026-05-17T16:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,107,Bologna,BOL,0,1,New Balance Arena,Bergamo,Italy,0,10.0,10.0,1.0,5.0,45.4,54.6,,,3-4-2-1,4-3-3,1.7143,3.85,4.3,espn:DraftKings,1
+737145,ita.1,2025,2026-05-17T18:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,239,Torino,TOR,2,1,Unipol Domus,Cagliari,Italy,0,13.0,10.0,4.0,3.0,45.0,55.0,,,4-3-2-1,3-4-2-1,2.15,3.0,3.6,espn:DraftKings,1
+737146,ita.1,2025,2026-05-17T18:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,4050,Cremonese,CRE,0,1,Stadio Friuli,Udine,Italy,0,10.0,7.0,2.0,4.0,63.1,36.9,,,3-5-2,3-5-2,2.35,3.1,3.0,espn:DraftKings,1
+737147,ita.1,2025,2026-05-17T18:45Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,113,Lecce,LEC,2,3,Mapei Stadium,Reggio Emilia,Italy,0,15.0,11.0,6.0,6.0,73.6,26.4,,,4-3-3,4-2-3-1,2.55,3.1,2.75,espn:DraftKings,1
+737161,ita.1,2025,2026-05-22T18:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,105,Atalanta,ATA,1,1,Stadio Artemio Franchi,Firenze,Italy,0,11.0,21.0,4.0,6.0,40.2,59.8,,,4-3-3,3-4-2-1,3.05,3.45,2.15,espn:DraftKings,1
+737154,ita.1,2025,2026-05-23T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,110,Internazionale,INT,3,3,Renato Dall'Ara,Bologna,Italy,0,11.0,11.0,3.0,5.0,44.5,55.5,,,4-3-3,3-5-2,3.45,3.5,2.0,espn:DraftKings,1
+737159,ita.1,2025,2026-05-23T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,3956,Pisa,PIS,2,1,Olimpico,Roma,Italy,0,15.0,8.0,9.0,2.0,49.0,51.0,,,4-3-3,3-5-2,1.6667,3.65,4.9,espn:DraftKings,1
+737155,ita.1,2025,2026-05-24T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,3997,Sassuolo,SAS,1,0,Ennio Tardini,Parma,Italy,0,16.0,6.0,3.0,1.0,51.8,48.2,,,3-5-2,4-3-3,3.1,3.2,2.25,espn:DraftKings,1
+737156,ita.1,2025,2026-05-24T16:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,118,Udinese,UDI,1,0,Stadio Diego Armando Maradona,Napoli,Italy,0,14.0,10.0,6.0,3.0,67.2,32.8,,,3-4-3,3-4-2-1,1.5263,3.95,5.75,espn:DraftKings,1
+737157,ita.1,2025,2026-05-24T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,2925,Cagliari,CAG,1,2,San Siro,Milano,Italy,0,16.0,25.0,3.0,10.0,48.2,51.8,,,3-5-2,3-5-2,1.3509,4.5,8.5,espn:DraftKings,1
+737160,ita.1,2025,2026-05-24T18:45Z,post,STATUS_FULL_TIME,1,1,119,Hellas Verona,VER,104,AS Roma,ROMA,0,2,Stadio Marcantonio Bentegodi,Verona,Italy,0,8.0,19.0,3.0,7.0,32.5,67.5,,,3-5-2,3-4-2-1,9.0,4.7,1.3226,espn:DraftKings,1
+737162,ita.1,2025,2026-05-24T18:45Z,post,STATUS_FULL_TIME,1,1,4050,Cremonese,CRE,2572,Como,COMO,1,4,Stadio Giovanni Zini,Cremona,Italy,0,6.0,15.0,1.0,6.0,29.7,70.3,,,3-5-2,4-2-3-1,5.25,4.1,1.5263,espn:DraftKings,1
+737163,ita.1,2025,2026-05-24T18:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,3263,Genoa,GEN,1,0,Via Del Mare,Lecce,Italy,0,9.0,8.0,4.0,1.0,31.9,68.1,,,4-2-3-1,3-5-1-1,1.9091,3.1,4.3,espn:DraftKings,1
+737158,ita.1,2025,2026-05-24T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,111,Juventus,JUV,2,2,Stadio Olimpico Grande Torino,Torino,Italy,0,12.0,17.0,5.0,4.0,43.3,56.7,,,3-4-1-2,3-4-2-1,5.75,4.2,1.4878,espn:DraftKings,1
+401874745,ita.1,2026,2026-08-22T16:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,2572,Como,COMO,1,1,Stadio Friuli,Udine,Italy,0,17.0,20.0,3.0,6.0,41.1,58.9,,,3-4-2-1,4-2-3-1,5.0,3.5,1.6897,espn:DraftKings,1
+401874931,ita.1,2026,2026-08-22T16:30Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,4007,Monza,MON,4,1,San Siro,Milano,Italy,0,13.0,7.0,5.0,3.0,70.5,29.5,,,3-5-2,3-4-3,1.1333,7.0,16.0,espn:DraftKings,1
+401874747,ita.1,2026,2026-08-22T18:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,2925,Cagliari,CAG,0,1,Ennio Tardini,Parma,Italy,0,13.0,14.0,2.0,5.0,47.4,52.6,,,4-3-3,4-2-3-1,2.9,2.75,2.7,espn:DraftKings,1
+401874929,ita.1,2026,2026-08-22T18:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,114,Napoli,NAP,0,2,Stadio Luigi Ferraris,Genova,Italy,0,11.0,13.0,2.0,4.0,45.9,54.1,,,3-4-2-1,4-3-3,3.8,2.95,2.1,espn:DraftKings,1
+401874930,ita.1,2026,2026-08-23T16:30Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,111,Juventus,JUV,0,1,Stadio Benito Stirpe,Frosinone,Italy,0,11.0,20.0,2.0,5.0,36.7,63.3,,,4-2-3-1,4-2-3-1,6.5,4.5,1.4167,espn:DraftKings,1
+401874946,ita.1,2026,2026-08-23T16:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,113,Lecce,LEC,0,2,Stadio Pier Luigi Penzo,Venezia,Italy,0,19.0,12.0,7.0,5.0,71.1,28.9,,,3-5-2,4-3-3,1.7692,3.4,4.5,espn:DraftKings,1
+401874748,ita.1,2026,2026-08-23T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,3997,Sassuolo,SAS,2,1,New Balance Arena,Bergamo,Italy,0,14.0,22.0,7.0,8.0,55.8,44.2,,,4-3-3,4-3-3,1.5263,4.0,5.75,espn:DraftKings,1
+401874932,ita.1,2026,2026-08-23T18:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,103,AC Milan,MIL,1,2,Stadio Olimpico Grande Torino,Torino,Italy,0,8.0,19.0,1.0,4.0,41.1,58.9,,,3-4-2-1,3-4-2-1,4.3,3.25,1.8696,espn:DraftKings,1
+401874927,ita.1,2026,2026-08-24T16:30Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,112,Lazio,LAZ,0,1,Renato Dall'Ara,Bologna,Italy,0,14.0,10.0,5.0,3.0,58.6,41.4,,,4-2-3-1,4-3-3,2.4,2.9,3.1,espn:DraftKings,1
+401874928,ita.1,2026,2026-08-24T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,109,Fiorentina,FIO,4,0,Olimpico,Roma,Italy,0,17.0,9.0,8.0,4.0,61.1,38.9,,,3-4-2-1,4-3-2-1,1.6897,3.6,4.8,espn:DraftKings,1
+401874758,ita.1,2026,2026-08-28T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,17530,Venezia,VEN,2,0,San Siro,Milano,Italy,0,16.0,9.0,5.0,2.0,57.7,42.3,,,3-4-2-1,3-5-2,1.4651,4.2,6.0,espn:DraftKings,1
+401874743,ita.1,2026,2026-08-29T16:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,239,Torino,TOR,2,1,Mapei Stadium,Reggio Emilia,Italy,0,19.0,10.0,7.0,4.0,45.6,54.4,,,4-3-3,5-3-2,2.2,3.15,3.2,espn:DraftKings,1
+401874749,ita.1,2026,2026-08-29T16:30Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,118,Udinese,UDI,2,3,U-Power Stadium,Monza,Italy,0,15.0,12.0,5.0,5.0,51.0,49.0,,,3-4-2-1,3-4-2-1,2.85,3.0,2.5,espn:DraftKings,1
+401874942,ita.1,2026,2026-08-29T16:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,4057,Frosinone,FRO,0,3,Stadio Artemio Franchi,Firenze,Italy,0,25.0,12.0,4.0,6.0,59.6,40.4,,,4-3-3,4-2-3-1,1.7143,3.75,4.3,espn:DraftKings,1
+401874746,ita.1,2026,2026-08-29T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,115,Parma,PAR,2,0,Allianz Stadium,Torino,Italy,0,21.0,4.0,6.0,3.0,57.7,42.3,,,4-4-2,4-4-2,1.2,6.0,13.0,espn:DraftKings,1
+401874755,ita.1,2026,2026-08-30T16:30Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,2572,Como,COMO,1,2,Stadio Diego Armando Maradona,Napoli,Italy,0,13.0,21.0,2.0,6.0,42.3,57.7,,,4-3-3,4-2-3-1,2.2,3.0,3.35,espn:DraftKings,1
+401874742,ita.1,2026,2026-08-30T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,3263,Genoa,GEN,1,0,Olimpico,Roma,Italy,0,15.0,8.0,2.0,1.0,46.4,53.6,,,4-3-3,3-4-2-1,2.2,2.85,3.6,espn:DraftKings,1
+401874938,ita.1,2026,2026-08-30T18:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,110,Internazionale,INT,0,1,Unipol Domus,Cagliari,Italy,0,10.0,31.0,0.0,7.0,35.1,64.9,,,4-2-3-1,3-5-2,7.5,4.5,1.3774,espn:DraftKings,1
+401874945,ita.1,2026,2026-08-31T16:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,104,AS Roma,ROMA,0,4,Via Del Mare,Lecce,Italy,0,7.0,15.0,3.0,8.0,35.8,64.2,,,3-5-2,3-4-2-1,6.5,4.0,1.4762,espn:DraftKings,1
+401874970,ita.1,2026,2026-08-31T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,107,Bologna,BOL,1,0,New Balance Arena,Bergamo,Italy,0,6.0,16.0,2.0,3.0,41.5,58.5,,,4-3-3,4-2-3-1,1.8333,3.4,4.0,espn:DraftKings,1
+401874744,ita.1,2026,2026-09-04T18:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,2572,Como,COMO,1,4,Stadio Luigi Ferraris,Genova,Italy,0,11.0,20.0,2.0,9.0,37.6,62.4,,,3-4-1-2,4-2-3-1,5.25,3.5,1.6452,espn:DraftKings,1
+401874939,ita.1,2026,2026-09-05T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,239,Torino,TOR,1,2,Stadio Artemio Franchi,Firenze,Italy,0,14.0,7.0,6.0,4.0,39.4,60.6,,,4-3-3,3-1-4-2,2.0,3.2,3.65,espn:DraftKings,1
+401874937,ita.1,2026,2026-09-05T16:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,114,Napoli,NAP,3,2,San Siro,Milano,Italy,0,29.0,16.0,8.0,7.0,62.8,37.2,,,3-5-2,4-3-3,1.6061,3.7,5.25,espn:DraftKings,1
+401874781,ita.1,2026,2026-09-05T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,105,Atalanta,ATA,2,1,Olimpico,Roma,Italy,0,39.0,6.0,10.0,2.0,66.5,33.5,,,3-4-1-2,4-3-3,1.625,3.75,5.0,espn:DraftKings,1
+401874768,ita.1,2026,2026-09-06T13:00Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,17530,Venezia,VEN,3,2,Stadio Benito Stirpe,Frosinone,Italy,0,13.0,15.0,8.0,4.0,39.2,60.8,,,4-2-3-1,3-5-2,2.3,3.45,2.8,espn:DraftKings,1
+401874987,ita.1,2026,2026-09-06T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,4007,Monza,MON,1,1,Ennio Tardini,Parma,Italy,0,7.0,16.0,3.0,5.0,46.2,53.8,,,3-4-2-1,3-4-2-1,2.8,2.8,2.75,espn:DraftKings,1
+401874751,ita.1,2026,2026-09-06T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,3997,Sassuolo,SAS,2,2,Renato Dall'Ara,Bologna,Italy,0,21.0,15.0,5.0,6.0,61.4,38.6,,,4-2-3-1,4-3-3,1.9091,3.4,3.8,espn:DraftKings,1
+401874954,ita.1,2026,2026-09-06T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,103,AC Milan,MIL,1,1,Allianz Stadium,Torino,Italy,0,14.0,3.0,5.0,1.0,49.2,50.8,,,4-2-3-1,3-4-2-1,2.15,3.0,3.55,espn:DraftKings,1
+401874943,ita.1,2026,2026-09-07T16:30Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,113,Lecce,LEC,1,0,Unipol Domus,Cagliari,Italy,0,20.0,10.0,9.0,3.0,42.3,57.7,,,4-3-2-1,4-2-3-1,2.25,2.9,3.45,espn:DraftKings,1
+401874962,ita.1,2026,2026-09-07T18:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,112,Lazio,LAZ,1,2,Stadio Friuli,Udine,Italy,0,10.0,19.0,6.0,6.0,40.0,60.0,,,3-4-2-1,4-3-3,2.8,2.95,2.6,espn:DraftKings,1
+401874759,ita.1,2026,2026-09-11T18:45Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,109,Fiorentina,FIO,2,4,Stadio Pier Luigi Penzo,Venezia,Italy,0,10.0,19.0,3.0,10.0,62.6,37.4,,,3-5-2,4-2-3-1,2.8,3.35,2.35,espn:DraftKings,1
+401874991,ita.1,2026,2026-09-12T13:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,4057,Frosinone,FRO,1,1,Stadio Luigi Ferraris,Genova,Italy,0,17.0,26.0,5.0,6.0,43.9,56.1,,,3-5-2,4-2-3-1,2.25,3.15,3.1,espn:DraftKings,1
+401874941,ita.1,2026,2026-09-12T16:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,103,AC Milan,MIL,2,2,Olimpico,Roma,Italy,0,8.0,16.0,6.0,7.0,33.7,66.3,,,4-3-3,3-4-2-1,3.7,3.1,2.05,espn:DraftKings,1
+401874979,ita.1,2026,2026-09-12T18:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,2925,Cagliari,CAG,1,2,New Balance Arena,Bergamo,Italy,0,22.0,5.0,4.0,5.0,61.6,38.4,,,4-3-3,4-4-1-1,1.6667,3.6,5.0,espn:DraftKings,1
+401874936,ita.1,2026,2026-09-13T13:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,4007,Monza,MON,3,2,Via Del Mare,Lecce,Italy,0,7.0,19.0,3.0,11.0,39.3,60.7,,,4-3-3,3-4-2-1,2.85,2.9,2.65,espn:DraftKings,1
+401874792,ita.1,2026,2026-09-13T16:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,107,Bologna,BOL,1,0,Stadio Diego Armando Maradona,Napoli,Italy,0,15.0,5.0,3.0,2.0,57.5,42.5,,,4-2-3-1,4-2-3-1,1.7692,3.5,4.3,espn:DraftKings,1
+401874750,ita.1,2026,2026-09-13T18:45Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,111,Juventus,JUV,3,2,Mapei Stadium,Reggio Emilia,Italy,0,10.0,19.0,6.0,8.0,41.7,58.3,,,4-2-3-1,4-2-3-1,5.0,3.65,1.6452,espn:DraftKings,1
+401874933,ita.1,2026,2026-09-14T16:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,115,Parma,PAR,2,1,Giuseppe Sinigaglia,Como,Italy,0,28.0,12.0,7.0,4.0,64.3,35.7,,,4-2-3-1,3-4-2-1,1.2,6.0,12.0,espn:DraftKings,1
+401874950,ita.1,2026,2026-09-14T16:30Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,104,AS Roma,ROMA,0,2,Stadio Olimpico Grande Torino,Torino,Italy,0,8.0,14.0,3.0,5.0,52.5,47.5,,,5-3-2,3-4-2-1,6.0,4.0,1.5,espn:DraftKings,1
+401874966,ita.1,2026,2026-09-14T18:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,118,Udinese,UDI,5,3,San Siro,Milano,Italy,0,27.0,6.0,12.0,5.0,65.9,34.1,,,3-5-2,3-4-2-1,1.1818,6.5,13.0,espn:DraftKings,1
+401874756,ita.1,2026,2026-09-18T18:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,3997,Sassuolo,SAS,2,1,U-Power Stadium,Monza,Italy,0,15.0,20.0,6.0,8.0,35.1,64.9,,,3-4-2-1,4-3-3,2.8,3.2,2.45,espn:DraftKings,1
+401874767,ita.1,2026,2026-09-19T13:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,239,Torino,TOR,1,1,Renato Dall'Ara,Bologna,Italy,0,11.0,14.0,1.0,3.0,40.4,59.6,,,3-4-3,3-5-2,1.9524,3.1,4.1,espn:DraftKings,1
+401874964,ita.1,2026,2026-09-19T13:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,2925,Cagliari,CAG,0,1,Stadio Friuli,Udine,Italy,0,26.0,5.0,5.0,2.0,65.1,34.9,,,3-4-2-1,5-3-2,2.2,3.0,3.4,espn:DraftKings,1
+401874753,ita.1,2026,2026-09-19T16:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,110,Internazionale,INT,2,2,Olimpico,Roma,Italy,0,18.0,16.0,4.0,5.0,49.2,50.8,,,3-4-2-1,3-1-4-2,2.6,3.3,2.5,espn:DraftKings,1
+401874956,ita.1,2026,2026-09-19T18:45Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,112,Lazio,LAZ,0,2,Stadio Pier Luigi Penzo,Venezia,Italy,0,17.0,12.0,6.0,2.0,49.1,50.9,,,3-5-2,4-3-3,3.7,3.4,1.9524,espn:DraftKings,1
+401874934,ita.1,2026,2026-09-20T10:30Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,114,Napoli,NAP,1,1,Stadio Artemio Franchi,Firenze,Italy,0,17.0,13.0,4.0,5.0,42.2,57.8,,,4-3-3,4-2-3-1,3.05,3.25,2.25,espn:DraftKings,1
+401874752,ita.1,2026,2026-09-20T13:00Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,2572,Como,COMO,2,0,Stadio Benito Stirpe,Frosinone,Italy,0,22.0,27.0,6.0,8.0,35.2,64.8,,,4-2-3-1,4-2-3-1,5.75,4.7,1.4444,espn:DraftKings,1
+401874801,ita.1,2026,2026-09-20T13:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,3263,Genoa,GEN,2,1,Ennio Tardini,Parma,Italy,0,5.0,12.0,2.0,5.0,42.2,57.8,,,3-4-2-1,3-4-2-1,3.2,2.9,2.35,espn:DraftKings,1
+401874757,ita.1,2026,2026-09-20T16:00Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,105,Atalanta,ATA,2,0,Allianz Stadium,Torino,Italy,0,14.0,11.0,5.0,2.0,52.1,47.9,,,3-4-2-1,4-3-3,1.6061,3.8,5.0,espn:DraftKings,1
+401874944,ita.1,2026,2026-09-20T18:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,113,Lecce,LEC,3,0,San Siro,Milano,Italy,0,10.0,6.0,4.0,3.0,68.8,31.2,,,3-4-2-1,4-3-3,1.2105,5.75,11.0,espn:DraftKings,1
+401874947,ita.1,2026,2026-10-10T13:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,109,Fiorentina,FIO,2,1,Stadio Luigi Ferraris,Genova,Italy,0,10.0,13.0,4.0,3.0,36.7,63.3,,,4-2-3-1,4-2-3-1,3.1,3.1,2.3,espn:DraftKings,1
+401875021,ita.1,2026,2026-10-10T16:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,115,Parma,PAR,3,0,San Siro,Milano,Italy,0,19.0,9.0,6.0,2.0,59.4,40.6,,,3-5-2,3-4-2-1,1.1538,7.0,13.0,espn:DraftKings,1
+401874754,ita.1,2026,2026-10-10T18:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,4057,Frosinone,FRO,3,0,Stadio Diego Armando Maradona,Napoli,Italy,0,19.0,17.0,8.0,1.0,50.8,49.2,,,3-4-2-1,4-2-3-1,1.5263,4.3,5.0,espn:DraftKings,1
+401874940,ita.1,2026,2026-10-11T10:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,104,AS Roma,ROMA,0,0,Giuseppe Sinigaglia,Como,Italy,0,19.0,9.0,4.0,2.0,65.9,34.1,,,4-1-4-1,3-4-2-1,2.25,3.45,2.95,espn:DraftKings,1
+401874776,ita.1,2026,2026-10-11T13:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,107,Bologna,BOL,1,2,Via Del Mare,Lecce,Italy,0,19.0,10.0,5.0,5.0,56.7,43.3,,,4-3-3,3-4-2-1,3.65,3.05,2.1,espn:DraftKings,1
+401874951,ita.1,2026,2026-10-11T13:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,4007,Monza,MON,3,1,Olimpico,Roma,Italy,0,17.0,14.0,7.0,6.0,65.5,34.5,,,4-3-3,3-4-2-1,1.6452,3.75,4.9,espn:DraftKings,1
+401874789,ita.1,2026,2026-10-11T16:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,103,AC Milan,MIL,1,1,Mapei Stadium,Reggio Emilia,Italy,0,10.0,11.0,4.0,6.0,41.1,58.9,,,4-3-3,4-4-2,3.85,3.5,1.8696,espn:DraftKings,1
+401874764,ita.1,2026,2026-10-11T18:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,111,Juventus,JUV,1,1,Unipol Domus,Cagliari,Italy,0,4.0,22.0,2.0,10.0,28.4,71.6,,,4-3-2-1,4-2-3-1,6.0,3.75,1.5263,espn:DraftKings,1
+401875005,ita.1,2026,2026-10-12T16:30Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,17530,Venezia,VEN,3,1,New Balance Arena,Bergamo,Italy,0,22.0,19.0,11.0,4.0,36.1,63.9,,,4-2-3-1,3-5-2,1.5263,4.2,5.25,espn:DraftKings,1
+401874763,ita.1,2026,2026-10-12T18:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,118,Udinese,UDI,2,1,Stadio Olimpico Grande Torino,Torino,Italy,0,12.0,15.0,4.0,1.0,38.3,61.7,,,3-4-2-1,3-4-2-1,2.3,2.95,3.25,espn:DraftKings,1
+401874959,ita.1,2026,2026-10-16T18:45Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,3997,Sassuolo,SAS,4,2,Stadio Benito Stirpe,Frosinone,Italy,0,21.0,14.0,10.0,6.0,41.9,58.1,,,4-2-3-1,4-2-3-1,2.4,3.5,2.65,espn:DraftKings,1
+401874760,ita.1,2026,2026-10-17T13:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,114,Napoli,NAP,1,0,Stadio Pier Luigi Penzo,Venezia,Italy,0,9.0,29.0,4.0,10.0,29.3,70.7,,,3-5-2,3-4-2-1,4.2,3.6,1.7692,espn:DraftKings,1
+401874953,ita.1,2026,2026-10-17T16:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,110,Internazionale,INT,1,3,Renato Dall'Ara,Bologna,Italy,0,11.0,17.0,4.0,8.0,35.2,64.8,,,3-4-2-1,3-5-2,5.5,4.1,1.5263,espn:DraftKings,1
+401874935,ita.1,2026,2026-10-17T18:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,3263,Genoa,GEN,2,0,Olimpico,Roma,Italy,0,15.0,9.0,5.0,1.0,65.5,34.5,,,3-4-2-1,3-4-2-1,1.5556,3.8,5.75,espn:DraftKings,1
+401874771,ita.1,2026,2026-10-18T10:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,113,Lecce,LEC,0,3,Stadio Friuli,Udine,Italy,0,14.0,17.0,2.0,11.0,66.8,33.2,,,3-4-2-1,4-3-3,1.8,3.3,4.4,espn:DraftKings,1
+401874774,ita.1,2026,2026-10-18T13:00Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2572,Como,COMO,1,3,Stadio Artemio Franchi,Firenze,Italy,0,19.0,16.0,7.0,8.0,46.7,53.3,,,4-2-3-1,4-2-3-1,3.0,3.35,2.2,espn:DraftKings,1
+401874978,ita.1,2026,2026-10-18T16:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,105,Atalanta,ATA,3,2,San Siro,Milano,Italy,0,11.0,12.0,6.0,4.0,56.1,43.9,,,3-4-3,4-3-3,1.6061,3.95,4.8,espn:DraftKings,1
+401874765,ita.1,2026,2026-10-18T18:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,112,Lazio,LAZ,0,3,Allianz Stadium,Torino,Italy,0,9.0,9.0,2.0,3.0,57.7,42.3,,,4-2-3-1,4-3-3,1.625,3.75,5.0,espn:DraftKings,1
+401874762,ita.1,2026,2026-10-19T16:30Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,2925,Cagliari,CAG,4,0,U-Power Stadium,Monza,Italy,0,14.0,16.0,6.0,5.0,45.3,54.7,,,3-4-2-1,4-3-2-1,2.5,3.05,2.8,espn:DraftKings,1
+401874784,ita.1,2026,2026-10-19T18:45Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,239,Torino,TOR,0,3,Ennio Tardini,Parma,Italy,0,25.0,9.0,8.0,3.0,51.1,48.9,,,3-4-2-1,3-5-2,3.4,2.95,2.25,espn:DraftKings,1
+401874957,ita.1,2026,2026-10-23T18:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,4007,Monza,MON,3,2,Stadio Olimpico Grande Torino,Torino,Italy,0,17.0,7.0,7.0,3.0,51.0,49.0,,,3-1-4-2,3-4-2-1,2.05,3.2,3.6,espn:DraftKings,1
+401874958,ita.1,2026,2026-10-24T13:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,107,Bologna,BOL,0,2,Unipol Domus,Cagliari,Italy,0,4.0,10.0,1.0,5.0,57.1,42.9,,,4-3-2-1,3-4-3,2.95,2.85,2.55,espn:DraftKings,1
+401874961,ita.1,2026,2026-10-24T13:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,3997,Sassuolo,SAS,2,0,Giuseppe Sinigaglia,Como,Italy,0,14.0,7.0,6.0,0.0,55.6,44.4,,,4-2-3-1,4-2-3-1,1.4444,4.6,6.0,espn:DraftKings,1
+401874948,ita.1,2026,2026-10-24T16:00Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,104,AS Roma,ROMA,3,3,Stadio Diego Armando Maradona,Napoli,Italy,0,15.0,24.0,9.0,4.0,39.4,60.6,,,4-3-3,3-5-2,2.6,3.1,2.65,espn:DraftKings,1
+401874955,ita.1,2026,2026-10-24T18:45Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,115,Parma,PAR,2,1,Olimpico,Roma,Italy,0,21.0,10.0,5.0,4.0,68.4,31.6,,,4-3-3,5-3-2,1.4082,4.3,7.5,espn:DraftKings,1
+401875036,ita.1,2026,2026-10-25T11:30Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,109,Fiorentina,FIO,2,1,San Siro,Milano,Italy,0,33.0,7.0,11.0,2.0,63.3,36.7,,,3-5-2,4-3-3,1.3636,5.0,6.5,espn:DraftKings,1
+401874952,ita.1,2026,2026-10-25T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,17530,Venezia,VEN,1,0,Stadio Luigi Ferraris,Genova,Italy,0,7.0,19.0,4.0,5.0,44.7,55.3,,,3-4-2-1,3-5-2,2.05,3.25,3.55,espn:DraftKings,1
+401874972,ita.1,2026,2026-10-25T14:00Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,4057,Frosinone,FRO,4,4,New Balance Arena,Bergamo,Italy,0,22.0,24.0,9.0,10.0,46.4,53.6,,,4-2-3-1,4-2-3-1,1.9091,3.95,3.35,espn:DraftKings,1
+401874772,ita.1,2026,2026-10-25T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,111,Juventus,JUV,0,2,Via Del Mare,Lecce,Italy,0,16.0,8.0,4.0,2.0,41.7,58.3,,,4-3-3,3-1-4-2,6.5,4.1,1.4651,espn:DraftKings,1
+401874779,ita.1,2026,2026-10-25T19:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,103,AC Milan,MIL,0,2,Stadio Friuli,Udine,Italy,0,12.0,19.0,5.0,7.0,40.1,59.9,,,3-4-2-1,3-4-2-1,4.6,3.5,1.7407,espn:DraftKings,1
+401874980,ita.1,2026,2026-10-27T17:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,112,Lazio,LAZ,2,6,Mapei Stadium,Reggio Emilia,Italy,0,9.0,16.0,1.0,8.0,42.1,57.9,,,4-2-3-1,4-3-3,3.6,3.55,1.9091,espn:DraftKings,1
+401874780,ita.1,2026,2026-10-27T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,2925,Cagliari,CAG,4,2,Olimpico,Roma,Italy,0,20.0,19.0,8.0,8.0,60.7,39.3,,,3-5-2,3-4-2-1,1.3922,4.4,7.5,espn:DraftKings,1
+401874786,ita.1,2026,2026-10-27T19:45Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,2572,Como,COMO,1,3,Stadio Olimpico Grande Torino,Torino,Italy,0,11.0,18.0,5.0,5.0,27.6,72.4,,,3-5-2,4-2-3-1,4.7,3.7,1.6897,espn:DraftKings,1
+401874773,ita.1,2026,2026-10-28T17:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,110,Internazionale,INT,0,2,Stadio Pier Luigi Penzo,Venezia,Italy,0,12.0,16.0,4.0,2.0,34.8,65.2,,,3-5-2,3-5-2,6.5,5.25,1.3509,espn:DraftKings,1
+401874965,ita.1,2026,2026-10-28T17:30Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,118,Udinese,UDI,0,0,Ennio Tardini,Parma,Italy,0,8.0,20.0,2.0,5.0,41.8,58.2,,,3-4-2-1,3-4-2-1,2.9,3.0,2.5,espn:DraftKings,1
+401874993,ita.1,2026,2026-10-28T17:30Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,107,Bologna,BOL,2,4,San Siro,Milano,Italy,0,8.0,9.0,3.0,5.0,66.4,33.6,,,4-2-3-1,3-4-2-1,1.6897,3.5,5.0,espn:DraftKings,1
+401874799,ita.1,2026,2026-10-28T19:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,114,Napoli,NAP,1,4,U-Power Stadium,Monza,Italy,0,12.0,16.0,5.0,7.0,34.8,65.2,,,3-4-2-1,4-3-3,5.25,4.2,1.5405,espn:DraftKings,1
+401874988,ita.1,2026,2026-10-28T19:45Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,111,Juventus,JUV,2,0,Stadio Luigi Ferraris,Genova,Italy,0,14.0,17.0,2.0,4.0,36.6,63.4,,,3-4-2-1,3-4-2-1,5.25,3.35,1.6667,espn:DraftKings,1
+401874976,ita.1,2026,2026-10-29T17:30Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,113,Lecce,LEC,5,1,Stadio Benito Stirpe,Frosinone,Italy,0,26.0,15.0,9.0,6.0,59.6,40.4,,,4-2-3-1,3-4-2-1,1.7143,4.0,4.1,espn:DraftKings,1
+401874969,ita.1,2026,2026-10-29T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,105,Atalanta,ATA,2,2,Stadio Artemio Franchi,Firenze,Italy,0,26.0,10.0,4.0,5.0,50.2,49.8,,,4-3-3,4-2-3-1,2.25,3.65,2.8,espn:DraftKings,1
+401874798,ita.1,2026,2026-10-31T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,4007,Monza,MON,2,1,Renato Dall'Ara,Bologna,Italy,0,10.0,6.0,5.0,4.0,59.4,40.6,,,3-4-2-1,3-4-2-1,1.625,3.75,5.25,espn:DraftKings,1
+401874990,ita.1,2026,2026-10-31T17:00Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,104,AS Roma,ROMA,2,5,Stadio Friuli,Udine,Italy,0,15.0,14.0,7.0,9.0,45.9,54.1,,,3-4-2-1,3-4-2-1,5.25,4.3,1.5128,espn:DraftKings,1
+401874795,ita.1,2026,2026-10-31T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,110,Internazionale,INT,3,1,San Siro,Milano,Italy,0,7.0,19.0,4.0,8.0,43.1,56.9,,,3-4-2-1,3-4-2-1,3.6,3.35,2.0,espn:DraftKings,1
+401875002,ita.1,2026,2026-11-01T11:30Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,17530,Venezia,VEN,1,0,Giuseppe Sinigaglia,Como,Italy,0,19.0,7.0,4.0,1.0,65.7,34.3,,,4-2-3-1,3-5-2,1.2632,5.5,9.0,espn:DraftKings,1
+401874782,ita.1,2026,2026-11-01T14:00Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,239,Torino,TOR,2,0,Stadio Benito Stirpe,Frosinone,Italy,0,20.0,12.0,8.0,3.0,45.6,54.4,,,4-2-3-1,3-5-2,2.05,3.8,3.05,espn:DraftKings,1
+401874983,ita.1,2026,2026-11-01T14:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,2925,Cagliari,CAG,2,1,Olimpico,Roma,Italy,0,11.0,9.0,4.0,3.0,73.7,26.3,,,4-3-3,4-2-3-1,1.4651,4.2,6.0,espn:DraftKings,1
+401874968,ita.1,2026,2026-11-01T17:00Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,3263,Genoa,GEN,1,2,Via Del Mare,Lecce,Italy,0,18.0,13.0,7.0,3.0,52.9,47.1,,,4-3-3,3-4-2-1,3.35,2.85,2.3,espn:DraftKings,1
+401874949,ita.1,2026,2026-11-01T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,114,Napoli,NAP,2,0,Allianz Stadium,Torino,Italy,0,18.0,8.0,4.0,1.0,48.7,51.3,,,4-4-2,4-3-3,2.15,3.25,3.2,espn:DraftKings,1
+401874963,ita.1,2026,2026-11-02T17:30Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,109,Fiorentina,FIO,2,4,Mapei Stadium,Reggio Emilia,Italy,0,7.0,15.0,2.0,6.0,58.2,41.8,,,4-3-3,4-3-3,2.95,3.5,2.2,espn:DraftKings,1
+401874971,ita.1,2026,2026-11-02T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,115,Parma,PAR,0,3,New Balance Arena,Bergamo,Italy,0,20.0,6.0,6.0,3.0,69.6,30.4,,,4-2-3-1,3-5-2,1.3704,4.8,7.0,espn:DraftKings,1
+401874815,ita.1,2026,2026-11-06T19:45Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,118,Udinese,UDI,2,1,Stadio Pier Luigi Penzo,Venezia,Italy,0,15.0,13.0,4.0,5.0,46.3,53.7,,,3-5-2,3-4-2-1,2.4,3.2,2.85,espn:DraftKings,1
+401874791,ita.1,2026,2026-11-07T14:00Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,4057,Frosinone,FRO,1,0,Unipol Domus,Cagliari,Italy,0,14.0,29.0,4.0,9.0,36.3,63.7,,,4-3-3,4-2-3-1,2.95,3.7,2.1,espn:DraftKings,1
+401874811,ita.1,2026,2026-11-07T14:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,113,Lecce,LEC,1,1,Stadio Olimpico Grande Torino,Torino,Italy,0,9.0,6.0,2.0,1.0,64.1,35.9,,,3-5-2,3-5-2,1.7143,3.5,4.8,espn:DraftKings,1
+401874974,ita.1,2026,2026-11-07T17:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,107,Bologna,BOL,1,2,Ennio Tardini,Parma,Italy,0,11.0,33.0,2.0,10.0,31.5,68.5,,,3-5-2,3-4-3,5.25,3.4,1.6667,espn:DraftKings,1
+401874803,ita.1,2026,2026-11-07T19:45Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,3997,Sassuolo,SAS,3,0,Olimpico,Roma,Italy,0,28.0,6.0,9.0,1.0,65.1,34.9,,,3-4-2-1,3-5-2,1.2778,5.75,8.5,espn:DraftKings,1
+401874810,ita.1,2026,2026-11-08T11:30Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,112,Lazio,LAZ,1,1,Stadio Diego Armando Maradona,Napoli,Italy,0,15.0,15.0,6.0,6.0,49.0,51.0,,,3-4-2-1,4-3-3,2.05,3.6,3.15,espn:DraftKings,1
+401874800,ita.1,2026,2026-11-08T14:00Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,105,Atalanta,ATA,0,1,U-Power Stadium,Monza,Italy,0,22.0,13.0,7.0,7.0,48.6,51.4,,,3-5-2,4-2-3-1,3.5,3.7,1.9091,espn:DraftKings,1
+401875018,ita.1,2026,2026-11-08T14:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,103,AC Milan,MIL,1,2,Stadio Luigi Ferraris,Genova,Italy,0,17.0,6.0,5.0,2.0,37.7,62.3,,,3-4-2-1,3-4-2-1,3.8,3.3,1.9524,espn:DraftKings,1
+401874808,ita.1,2026,2026-11-08T17:00Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,2572,Como,COMO,2,0,San Siro,Milano,Italy,0,14.0,5.0,4.0,1.0,43.0,57.0,,,3-5-2,4-2-3-1,2.05,3.8,3.0,espn:DraftKings,1
+401875003,ita.1,2026,2026-11-08T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,111,Juventus,JUV,2,2,Stadio Artemio Franchi,Firenze,Italy,0,22.0,18.0,6.0,6.0,41.3,58.7,,,4-2-3-1,4-4-2,3.15,3.25,2.2,espn:DraftKings,1
+401874981,ita.1,2026,2026-11-21T14:00Z,post,STATUS_FULL_TIME,1,1,112,Lazio,LAZ,113,Lecce,LEC,3,0,Olimpico,Roma,Italy,0,10.0,10.0,6.0,2.0,61.4,38.6,,,4-3-3,4-3-3,1.4878,4.2,6.0,espn:DraftKings,1
+401875056,ita.1,2026,2026-11-21T14:00Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,2925,Cagliari,CAG,2,0,Giuseppe Sinigaglia,Como,Italy,0,10.0,6.0,6.0,1.0,63.3,36.7,,,4-2-3-1,3-5-2,1.2564,5.5,9.5,espn:DraftKings,1
+401874967,ita.1,2026,2026-11-21T17:00Z,post,STATUS_FULL_TIME,1,1,115,Parma,PAR,104,AS Roma,ROMA,1,5,Ennio Tardini,Parma,Italy,0,17.0,19.0,6.0,9.0,31.2,68.8,,,3-4-2-1,3-4-2-1,11.0,6.5,1.2,espn:DraftKings,1
+401875067,ita.1,2026,2026-11-21T19:45Z,post,STATUS_FULL_TIME,1,1,114,Napoli,NAP,239,Torino,TOR,1,0,Stadio Diego Armando Maradona,Napoli,Italy,0,22.0,12.0,10.0,2.0,52.5,47.5,,,3-5-1-1,3-5-2,1.5714,4.0,5.25,espn:DraftKings,1
+401875008,ita.1,2026,2026-11-22T11:30Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,17530,Venezia,VEN,4,0,Allianz Stadium,Torino,Italy,0,12.0,13.0,8.0,1.0,58.0,42.0,,,4-2-3-1,3-5-2,1.4,4.5,7.0,espn:DraftKings,1
+401874960,ita.1,2026,2026-11-22T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,3263,Genoa,GEN,0,2,Mapei Stadium,Reggio Emilia,Italy,0,25.0,11.0,7.0,5.0,64.7,35.3,,,3-4-3,3-4-2-1,2.65,3.0,2.7,espn:DraftKings,1
+401875047,ita.1,2026,2026-11-22T14:00Z,post,STATUS_FULL_TIME,1,1,107,Bologna,BOL,118,Udinese,UDI,1,1,Renato Dall'Ara,Bologna,Italy,0,18.0,11.0,4.0,3.0,51.5,48.5,,,3-4-2-1,3-1-4-2,1.8,3.4,4.4,espn:DraftKings,1
+401874989,ita.1,2026,2026-11-22T17:00Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,4057,Frosinone,FRO,5,1,San Siro,Milano,Italy,0,12.0,15.0,8.0,3.0,53.7,46.3,,,3-5-1-1,3-4-1-2,1.6667,4.0,4.4,espn:DraftKings,1
+401875001,ita.1,2026,2026-11-22T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,110,Internazionale,INT,4,4,New Balance Arena,Bergamo,Italy,0,15.0,16.0,10.0,6.0,40.6,59.4,,,4-2-3-1,3-5-2,4.6,4.3,1.5882,espn:DraftKings,1
+401875009,ita.1,2026,2026-11-23T19:45Z,post,STATUS_FULL_TIME,1,1,4007,Monza,MON,109,Fiorentina,FIO,3,0,U-Power Stadium,Monza,Italy,0,13.0,17.0,5.0,8.0,44.6,55.4,,,3-5-2,4-2-3-1,3.55,3.65,1.9091,espn:DraftKings,1
+401875004,ita.1,2026,2026-11-27T19:45Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,107,Bologna,BOL,0,0,Stadio Pier Luigi Penzo,Venezia,Italy,0,14.0,13.0,5.0,6.0,49.9,50.1,,,3-5-2,3-4-3,2.95,3.05,2.4,espn:DraftKings,1
+401875081,ita.1,2026,2026-11-28T14:00Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,115,Parma,PAR,3,0,Stadio Benito Stirpe,Frosinone,Italy,0,21.0,14.0,10.0,4.0,54.6,45.4,,,4-2-3-1,3-5-2,1.3846,5.0,6.5,espn:DraftKings,1
+401874826,ita.1,2026,2026-11-28T17:00Z,post,STATUS_FULL_TIME,1,1,239,Torino,TOR,112,Lazio,LAZ,1,2,Stadio Olimpico Grande Torino,Torino,Italy,0,12.0,20.0,7.0,4.0,40.1,59.9,,,4-2-3-1,4-3-3,3.55,3.4,2.0,espn:DraftKings,1
+401874977,ita.1,2026,2026-11-28T19:45Z,post,STATUS_FULL_TIME,1,1,110,Internazionale,INT,3263,Genoa,GEN,4,0,San Siro,Milano,Italy,0,15.0,11.0,4.0,3.0,71.2,28.8,,,3-5-2,3-4-2-1,1.2105,6.0,11.0,espn:DraftKings,1
+401875031,ita.1,2026,2026-11-29T11:30Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,109,Fiorentina,FIO,1,0,Stadio Friuli,Udine,Italy,0,14.0,7.0,4.0,3.0,46.6,53.4,,,3-5-2,4-3-3,3.45,3.35,2.05,espn:DraftKings,1
+401874992,ita.1,2026,2026-11-29T14:00Z,post,STATUS_FULL_TIME,1,1,3997,Sassuolo,SAS,114,Napoli,NAP,0,0,Mapei Stadium,Reggio Emilia,Italy,0,11.0,21.0,1.0,8.0,39.5,60.5,,,4-3-3,4-3-3,4.5,3.85,1.6667,espn:DraftKings,1
+401874769,ita.1,2026,2026-11-29T17:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,4007,Monza,MON,4,0,Olimpico,Roma,Italy,0,19.0,15.0,8.0,3.0,59.2,40.8,,,3-4-2-1,3-4-2-1,1.2353,6.0,9.5,espn:DraftKings,1
+401874994,ita.1,2026,2026-11-29T19:45Z,post,STATUS_FULL_TIME,1,1,2572,Como,COMO,111,Juventus,JUV,3,0,Giuseppe Sinigaglia,Como,Italy,0,18.0,6.0,8.0,1.0,74.8,25.2,,,4-2-3-1,3-5-2,1.8696,3.35,4.1,espn:DraftKings,1
+401875095,ita.1,2026,2026-11-30T17:30Z,pre,STATUS_SCHEDULED,0,0,113,Lecce,LEC,105,Atalanta,ATA,,,Via Del Mare,Lecce,Italy,0,,,,,,,,,,,3.95,3.75,1.7692,espn:DraftKings,0
+401875019,ita.1,2026,2026-11-30T19:45Z,pre,STATUS_SCHEDULED,0,0,2925,Cagliari,CAG,103,AC Milan,MIL,,,Unipol Domus,Cagliari,Italy,0,,,,,,,,,,,4.5,3.65,1.7143,espn:DraftKings,0
+401874984,ita.1,2026,2026-12-04T19:45Z,pre,STATUS_SCHEDULED,0,0,107,Bologna,BOL,104,AS Roma,ROMA,,,Renato Dall'Ara,Bologna,Italy,0,,,,,,,,,,,4.3,3.8,1.6667,espn:DraftKings,0
+401874975,ita.1,2026,2026-12-05T14:00Z,pre,STATUS_SCHEDULED,0,0,4007,Monza,MON,2572,Como,COMO,,,U-Power Stadium,Monza,Italy,0,,,,,,,,,,,6.5,4.3,1.4082,espn:DraftKings,0
+401875023,ita.1,2026,2026-12-05T17:00Z,pre,STATUS_SCHEDULED,0,0,4057,Frosinone,FRO,110,Internazionale,INT,,,Stadio Benito Stirpe,Frosinone,Italy,0,,,,,,,,,,,4.6,4.9,1.5,espn:DraftKings,0
+401874788,ita.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,114,Napoli,NAP,113,Lecce,LEC,,,Stadio Diego Armando Maradona,Napoli,Italy,0,,,,,,,,,,,1.303,5.0,7.5,espn:DraftKings,0
+401875017,ita.1,2026,2026-12-06T11:30Z,pre,STATUS_SCHEDULED,0,0,3263,Genoa,GEN,239,Torino,TOR,,,Stadio Luigi Ferraris,Genova,Italy,0,,,,,,,,,,,2.2,3.1,3.2,espn:DraftKings,0
+401875029,ita.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,112,Lazio,LAZ,105,Atalanta,ATA,,,Olimpico,Roma,Italy,0,,,,,,,,,,,1.8696,3.7,3.5,espn:DraftKings,0
+401875006,ita.1,2026,2026-12-06T17:00Z,pre,STATUS_SCHEDULED,0,0,111,Juventus,JUV,118,Udinese,UDI,,,Allianz Stadium,Torino,Italy,0,,,,,,,,,,,1.4,4.4,6.5,espn:DraftKings,0
+401874995,ita.1,2026,2026-12-06T19:45Z,pre,STATUS_SCHEDULED,0,0,103,AC Milan,MIL,115,Parma,PAR,,,San Siro,Milano,Italy,0,,,,,,,,,,,1.2105,5.75,10.5,espn:DraftKings,0

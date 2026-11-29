@@ -1,0 +1,1 @@
+[{"t":"2026-11-29T22:51:06+00:00","run_url":"https://github.com/EdwinPuertas/soccer-scanner/actions/runs/46319843356","leagues_ok":5,"leagues_warn":4,"leagues_error":0,"upcoming":69,"fuerte":17,"valor":15,"neutro":26,"evitar":11,"live_n":0,"live_rps":{"elo":null,"motor_a":null,"motor_b":null},"backtest_rps":{"frecuencias":0.2292,"elo":0.2101,"motor_a":0.2132,"motor_b":0.2091}}]
