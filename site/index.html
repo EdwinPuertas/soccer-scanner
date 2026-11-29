@@ -128,10 +128,10 @@ function pois(k,l){let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p;}
 function dc(lh,la,rho){const M=[];let tot=0;for(let i=0;i<=10;i++){M.push([]);for(let j=0;j<=10;j++){let p=pois(i,lh)*pois(j,la);
   if(i==0&&j==0)p*=1-lh*la*rho;else if(i==0&&j==1)p*=1+lh*rho;else if(i==1&&j==0)p*=1+la*rho;else if(i==1&&j==1)p*=1-rho;
   p=Math.max(p,0);M[i].push(p);tot+=p;}}
-  let h=0,d=0,a=0,o=0,b=0,best=[0,0,0];for(let i=0;i<=10;i++)for(let j=0;j<=10;j++){const p=M[i][j]/tot;
-  if(i>j)h+=p;else if(i==j)d+=p;else a+=p;if(i+j>2)o+=p;if(i>0&&j>0)b+=p;if(p>best[2])best=[i,j,p];}
+  let h=0,d=0,a=0,o=0,b=0,best=[0,0,0];const cells=[];for(let i=0;i<=10;i++)for(let j=0;j<=10;j++){const p=M[i][j]/tot;
+  cells.push([i,j,p]);if(i>j)h+=p;else if(i==j)d+=p;else a+=p;if(i+j>2)o+=p;if(i>0&&j>0)b+=p;if(p>best[2])best=[i,j,p];}
   const s=h+d+a,mh=[0,0,0,0],ma=[0,0,0,0];for(let i=0;i<=10;i++)for(let j=0;j<=10;j++){const p=M[i][j]/tot;mh[Math.min(i,3)]+=p;ma[Math.min(j,3)]+=p;}
-  return {p:[h/s,d/s,a/s],over25:o,btts:b,top:best,goals_h:mh,goals_a:ma};}
+  cells.sort((x,y)=>y[2]-x[2]);return {p:[h/s,d/s,a/s],over25:o,btts:b,top:best,goals_h:mh,goals_a:ma,scores:cells.slice(0,6)};}
 const STYLE={equilibrado:[1,1],ofensivo:[1.10,1.06],defensivo:[0.90,0.92]};
 function scenario(pr,sede,eh,ea){const q=pr.engines.B.params;let ah=q.att_h,dh=q.def_h,aa=q.att_a,da=q.def_a,home=q.neutral?0:1;
   if(sede==="neutral")home=0;
@@ -242,13 +242,13 @@ function viewSummary(){
   if(!P.length){$("#view").innerHTML=`<div class="empty">No hay partidos próximos en esta selección.</div>`;return;}
   const g=v=>v.map((x,i)=>`${["0","1","2","3+"][i]}: ${(100*x).toFixed(0)}%`).join(" · ");
   $("#view").innerHTML=`<p class="meta">Gana / empate / pierde: ensamble A + B + Elo. Goles: Dixon-Coles (λ = goles esperados; distribución de goles de cada equipo). El favorito acierta alrededor de la mitad de las veces: lee las probabilidades, no solo el nombre.</p>
-  <div class="tablewrap"><table><thead><tr><th>Fecha (Bogotá)</th>${S.league==="all"?"<th>Liga</th>":""}<th>Partido</th><th>Gana (prob.)</th><th>Pierde</th><th class="num">1 / X / 2</th><th class="num">Goles esperados</th><th>Goles a favor del local</th><th>Goles a favor del visitante</th><th>Marcador más probable</th><th class="num">+2.5</th><th class="num">Ambos marcan</th></tr></thead><tbody>${
+  <div class="tablewrap"><table><thead><tr><th>Fecha (Bogotá)</th>${S.league==="all"?"<th>Liga</th>":""}<th>Partido</th><th>Gana (prob.)</th><th>Pierde</th><th class="num">1 / X / 2</th><th class="num">Goles esperados</th><th>Goles a favor del local</th><th>Goles a favor del visitante</th><th>Marcadores más probables (exactos)</th><th class="num">+2.5</th><th class="num">Ambos marcan</th></tr></thead><tbody>${
   P.map(p=>{const q=(p.engines.ens||p.engines.B).p,k=q.indexOf(Math.max(...q)),B=p.engines.B,r=dc(B.lambda_h,B.lambda_a,B.params.rho),v=pct100(q);
    const win=k===0?p.home.name:k===2?p.away.name:"Empate",lose=k===0?p.away.name:k===2?p.home.name:"—";
    return `<tr><td>${esc(p.local_date.slice(5))} ${esc(p.local_time)}</td>${S.league==="all"?`<td>${esc(p._lg.league.name)}</td>`:""}<td>${esc(p.home.name)} – ${esc(p.away.name)}</td>
    <td><b>${esc(win)}</b> ${(100*q[k]).toFixed(0)} %${q[k]<0.5?' <span class="muted">(no es mayoría)</span>':""}</td><td>${esc(lose)}</td><td class="num">${v.join(" / ")}</td>
    <td class="num">${B.lambda_h.toFixed(2)} – ${B.lambda_a.toFixed(2)}</td><td>${g(r.goals_h)}</td><td>${g(r.goals_a)}</td>
-   <td>${esc(B.top_score)} (${pct(B.top_score_p,0)})</td><td class="num">${pct(B.over25,0)}</td><td class="num">${pct(B.btts,0)}</td></tr>`;}).join("")}</tbody></table></div>`;}
+   <td>${r.scores.map(([i,j,q])=>`<b>${i}-${j}</b> ${(100*q).toFixed(0)}%`).join(" · ")}<div class="muted">estos 6 suman ${(100*r.scores.reduce((t,x)=>t+x[2],0)).toFixed(0)} %</div></td><td class="num">${pct(B.over25,0)}</td><td class="num">${pct(B.btts,0)}</td></tr>`;}).join("")}</tbody></table></div>`;}
 
 function viewHistory(){
   let out="";const L=leagues();
