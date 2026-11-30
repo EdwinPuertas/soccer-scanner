@@ -71,7 +71,11 @@ Selector de liga y vista "Todas"; pronósticos del día y de los próximos 7 dí
 
 1. **Vercel**: Add New → Project → Import `EdwinPuertas/soccer-scanner`. Framework Preset **Other**. `vercel.json` ya fija `site/` como salida, sin build.
 2. (Opcional) **Secrets** en GitHub → Settings → Secrets and variables → Actions: `ODDS_API_KEY` (cuotas de The Odds API; por defecto solo `h2h`, 1 crédito por liga y corrida). Sin ella se usan las cuotas DraftKings que publica ESPN.
-3. **Actions → Agentes → Run workflow**. Después corre solo a las 01:05, 10:05 y 17:05 (Bogotá).
+3. **Actions → Agentes → Run workflow**. Después corre solo:
+   - **04:00 (Bogotá) — reentreno diario** (`mode=daily`): descarga los resultados de ayer, reentrena el motor A, el motor B y los pesos del ensamble con todo el historial, corre el walk-forward, guarda el modelo en la caché de Actions (`model-<liga>-<run>`) y registra en `data/<liga>/retrain_log.json` cuántos resultados nuevos hubo y cuántos acertó el ensamble.
+   - **01:05, 10:05 y 17:05 — intradía** (`mode=intraday`): actualizan calendario, resultados, Elo, features y cuotas, y predicen con el modelo del último reentreno (si tiene menos de 36 h; si no, reentrenan).
+
+   Los horarios de GitHub Actions pueden retrasarse algunos minutos en horas de alta demanda.
 
 ## Uso local
 

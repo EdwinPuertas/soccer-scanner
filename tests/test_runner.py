@@ -22,7 +22,9 @@ class TestRunner(unittest.TestCase):
             p.start()
         cls.codes = ["eng.1", "uefa.champions"]
         for c in cls.codes:
-            runner.main(["--league", c, "--source", "synthetic", "--today", TODAY])
+            runner.main(["--league", c, "--source", "synthetic", "--today", TODAY, "--mode", "daily"])
+        cls.daily = json.load(open(os.path.join(cls.tmp, "leagues", "eng.1.json"), encoding="utf-8"))
+        runner.main(["--league", "eng.1", "--source", "synthetic", "--today", TODAY, "--mode", "intraday"])
         consolidate.consolidate("https://example.org/run")
 
     @classmethod
@@ -67,6 +69,25 @@ class TestRunner(unittest.TestCase):
         oos = bt["ensemble"]["oos"]
         self.assertIn("ensamble", oos)
         self.assertAlmostEqual(sum(bt["ensemble"]["weights"].values()), 1.0, places=3)
+
+    def test_daily_retrain_then_intraday_reuses_snapshot(self):
+        d = self.daily
+        st = {a["name"]: a for a in d["agents"]}
+        self.assertEqual(st["reentreno"]["status"], "ok")
+        self.assertTrue(os.path.exists(os.path.join(self.tmp, "out", "data", "eng.1", "model", "meta.json")))
+        self.assertEqual(d["retrain_log"][-1]["date"], "2026-11-28")
+        i = self.load("eng.1")
+        sti = {a["name"]: a for a in i["agents"]}
+        self.assertIn("reentreno diario", sti["motor_b"]["detail"])
+        self.assertIn("reentreno diario", sti["motor_a"]["detail"])
+        self.assertEqual(sti["backtest"]["status"], "idle")
+        # mismas probabilidades del motor B con el modelo cargado
+        pb = {p["event_id"]: p["engines"]["B"]["p"] for p in d["predictions"]}
+        for p in i["predictions"]:
+            if p["event_id"] in pb:
+                for x, y in zip(p["engines"]["B"]["p"], pb[p["event_id"]]):
+                    self.assertAlmostEqual(x, y, places=3)
+                self.assertLess(abs(sum(p["engines"]["A"]["p"]) - 1), 1e-9)
 
     def test_cup_uses_pool(self):
         d = self.load("uefa.champions")

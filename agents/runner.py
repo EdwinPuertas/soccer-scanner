@@ -190,10 +190,37 @@ def agent_features(run: Run):
     return {"records": int(len(nxt)), "detail": "shift(1) antes de cada rolling; tabla por temporada"}
 
 
+def _base(run: Run) -> str:
+    """Datos simulados nunca escriben en data/: van a out/."""
+    return os.path.join(ROOT, "out") if run.state.get("data_source") == "synthetic" else ROOT
+
+
+def _snapshot(run: Run):
+    """En modo intradía carga el modelo del último reentreno diario (si tiene < 36 h)."""
+    if run.state.get("mode") != "intraday":
+        return None
+    if "snap" not in run.state:
+        from model.snapshot import load
+        try:
+            run.state["snap"] = load(_base(run), run.league["code"])
+        except Exception as exc:
+            run.log("motor_b", f"no se pudo cargar la instantánea: {exc}", "warn")
+            run.state["snap"] = None
+    return run.state["snap"]
+
+
 def agent_motor_b(run: Run):
     import pandas as pd
     from model.dixon_coles import DixonColes
     pool, now = run.state["pool"], pd.Timestamp(run.state["now"])
+    snap = _snapshot(run)
+    if snap:
+        dc = snap[0]
+        pb, extra = dc.predict(run.state["next"]) if len(run.state["next"]) else ([], [])
+        run.state.update(dc=dc, p_b=pb, b_extra=extra)
+        run.log("motor_b", f"instantánea del reentreno {snap[3]['saved_at']} (hace {snap[3]['age_h']} h)")
+        return {"records": len(extra), "detail": f"reentreno diario de hace {snap[3]['age_h']} h · "
+                                                 f"γ {dc.gamma:.2f} · ρ {dc.rho:.3f} · {dc.n_train} partidos"}
     train = pool[(pool["valid_90"] == 1) & (pool["date"] >= now - pd.Timedelta(days=730))]
     dc = DixonColes().fit(train, ref=now)
     pb, extra = dc.predict(run.state["next"]) if len(run.state["next"]) else ([], [])
@@ -205,6 +232,12 @@ def agent_motor_b(run: Run):
 def agent_motor_a(run: Run):
     from model.engine_a import EngineA
     feat = run.state["feat"]
+    snap = _snapshot(run)
+    if snap:
+        eng = snap[1]
+        pa = eng.predict(run.state["next"]) if len(run.state["next"]) else []
+        run.state.update(engine_a=eng, p_a=pa)
+        return {"records": len(pa), "detail": f"reentreno diario · {eng.backend} · {eng.n_train} partidos"}
     eng = EngineA().fit(feat[feat["res"] >= 0])
     pa = eng.predict(run.state["next"]) if len(run.state["next"]) else []
     run.state.update(engine_a=eng, p_a=pa)
@@ -342,6 +375,15 @@ def _last_formation(run: Run, team: str):
 def agent_backtest(run: Run):
     from backtest.walkforward import walk_forward
     import pandas as pd
+    if run.state.get("mode") == "intraday" and run.state.get("snap"):
+        prev = os.path.join(SITE_DATA, "leagues", f"{run.league['code']}.json")
+        try:
+            rep = json.load(open(prev, encoding="utf-8"))["backtest"]
+            if rep and rep.get("n"):
+                run.state["backtest"] = rep
+                return {"status": "idle", "records": rep["n"], "detail": "se conserva el del reentreno diario"}
+        except Exception:
+            pass
     if run.state.get("skip_backtest"):
         return {"status": "idle", "records": 0, "detail": "omitido (--skip-backtest)"}
     rep = walk_forward(run.state["feat"], run.league["code"], weeks=int(run.league["backtest_weeks"]),
@@ -361,6 +403,8 @@ def agent_ensamble(run: Run):
     from model.ensemble import DEFAULT
     ens = (run.state.get("backtest") or {}).get("ensemble") or {}
     w = ens.get("weights") or dict(DEFAULT)
+    if run.state.get("snap"):
+        w = run.state["snap"][2] or w
     run.state["ens_weights"] = w
     txt = " · ".join(f"{k} {v:.2f}" for k, v in w.items())
     oos = ens.get("oos")
@@ -372,6 +416,42 @@ def agent_ensamble(run: Run):
                         f"(mejor modelo: {best} {oos[best]['rps']})")
     return {"records": ens["n_oos"], "detail": f"{txt} · RPS 2.ª mitad {oos['ensamble']['rps']} "
                                                f"vs B {oos['motor_b']['rps']}"}
+
+
+def agent_reentreno(run: Run):
+    """Solo en el reentreno diario: guarda la instantánea y registra qué cambió con los resultados de ayer."""
+    import pandas as pd
+    from model.snapshot import save
+    if run.state.get("mode") != "daily":
+        snap = run.state.get("snap")
+        return {"status": "idle", "records": 0,
+                "detail": f"usa el reentreno de {snap[3]['saved_at']}" if snap else "reentrena en cada corrida"}
+    df = run.state["df"]
+    yday = (pd.Timestamp(run.state["now"]).tz_convert(TZ) - pd.Timedelta(days=1)).date()
+    local = df["date"].dt.tz_convert(TZ).dt.date
+    new = df[(local == yday) & (df["completed"] == 1)]
+    live = [r for r in (run.state.get("live") or {}).get("records", [])
+            if pd.Timestamp(r["kickoff"]).tz_convert(TZ).date() == yday]
+    hits = sum(int(max(range(3), key=lambda i: r["ensamble"][i]) == r["res"]) for r in live)
+    bt = run.state.get("backtest") or {}
+    oos = ((bt.get("ensemble") or {}).get("oos") or {})
+    entry = {"date": str(yday), "retrained_at": now_iso(), "new_results": int(len(new)),
+             "results": [f"{r.home} {int(r.hg)}-{int(r.ag)} {r.away}" for r in new.itertuples() if r.hg == r.hg][:20],
+             "predicted_yesterday": len(live), "hits_ensemble": hits,
+             "n_train_a": run.state["engine_a"].n_train, "n_train_b": run.state["dc"].n_train,
+             "weights": run.state.get("ens_weights"),
+             "rps_oos": {m: v["rps"] for m, v in oos.items()}}
+    save(_base(run), run.league["code"], run.state["dc"], run.state["engine_a"], run.state.get("ens_weights"), entry)
+    path = os.path.join(_base(run), "data", run.league["code"], "retrain_log.json")
+    log = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
+    log = [e for e in log if e["date"] != entry["date"]] + [entry]
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(log[-120:], f, ensure_ascii=False, indent=1)
+    run.state["retrain_log"] = log[-30:]
+    run.log("reentreno", f"{len(new)} resultados de ayer ({yday}); pronosticados {len(live)}, "
+                         f"acertados por el ensamble {hits}; modelo guardado")
+    return {"records": int(len(new)), "detail": f"ayer {yday}: {len(new)} resultados · "
+                                                f"{hits}/{len(live)} aciertos del ensamble · instantánea guardada"}
 
 
 PRED_FIELDS = ["event_id", "predicted_at", "kickoff", "home", "away", "a_h", "a_d", "a_a", "b_h", "b_d", "b_a",
@@ -442,6 +522,14 @@ def agent_historial(run: Run):
 
 # ---------------------------------------------------------------- salida
 
+def _read_retrain_log(code: str) -> list:
+    path = os.path.join(ROOT, "data", code, "retrain_log.json")
+    try:
+        return json.load(open(path, encoding="utf-8"))[-30:]
+    except Exception:
+        return []
+
+
 def write_output(run: Run) -> str:
     from model.features import team_profiles
     lg, st = run.league, run.state
@@ -471,7 +559,10 @@ def write_output(run: Run) -> str:
     out = {
         "league": {k: lg.get(k) for k in ("code", "name", "country", "stage", "odds_sport", "pool")},
         "generated_at": now_iso(), "started_at": run.started, "today_local": st["today_local"],
-        "timezone": str(TZ), "data_source": st.get("data_source"), "fallback": st.get("fallback", False),
+        "timezone": str(TZ), "mode": st.get("mode"), "data_source": st.get("data_source"),
+        "model_trained_at": (st["snap"][3]["saved_at"] if st.get("snap") else
+                             (now_iso() if st.get("mode") != "intraday" else None)),
+        "retrain_log": st.get("retrain_log") or _read_retrain_log(lg["code"]), "fallback": st.get("fallback", False),
         "status": "error" if errors else ("warn" if any(a["status"] == "warn" for a in run.agents) else "ok"),
         "agents": run.agents, "events": run.events[-150:], "warnings": run.warnings, "kpis": kpis,
         "fetch_stats": st.get("fetch_stats"), "predictions": preds, "teams": profiles,
@@ -493,6 +584,9 @@ def main(argv=None) -> int:
     ap.add_argument("--source", default=os.environ.get("MATCH_SOURCE", "espn"))
     ap.add_argument("--skip-backtest", action="store_true")
     ap.add_argument("--today", help="YYYY-MM-DD (solo tests)")
+    ap.add_argument("--mode", choices=["full", "daily", "intraday"], default=os.environ.get("RUN_MODE", "full"),
+                    help="daily = reentreno diario (guarda instantánea); intraday = usa la instantánea; "
+                         "full = reentrena sin guardar")
     a = ap.parse_args(argv)
     import pandas as pd
     leagues = load_leagues()
@@ -500,7 +594,8 @@ def main(argv=None) -> int:
         raise SystemExit(f"liga '{a.league}' no está en config/leagues.json")
     run = Run(leagues["leagues"][a.league])
     now = pd.Timestamp(a.today, tz="UTC") + pd.Timedelta(hours=12) if a.today else pd.Timestamp.now(tz="UTC")
-    run.state.update(source=a.source, leagues=leagues, skip_backtest=a.skip_backtest, now=now.isoformat(),
+    run.state.update(source=a.source, leagues=leagues, skip_backtest=a.skip_backtest and a.mode != "daily",
+                     mode=a.mode, now=now.isoformat(),
                      today=now.date(), today_local=now.tz_convert(TZ).date().isoformat())
     steps = [("ingesta", "Descarga calendario, resultados y estadísticas (caché incremental)", agent_ingesta, True),
              ("pool", "Une la liga con su pool y los demás cachés", agent_pool, True),
@@ -512,7 +607,8 @@ def main(argv=None) -> int:
              ("ensamble", "Pesos del ensamble A + B + Elo (log-loss walk-forward)", agent_ensamble, False),
              ("mercado", "Cuotas 1X2 y probabilidad sin margen", agent_mercado, False),
              ("reglas", "Chequeos, banderas y veredicto", agent_reglas, True),
-             ("historial", "Pronósticos en vivo frente a resultados", agent_historial, False)]
+             ("historial", "Pronósticos en vivo frente a resultados", agent_historial, False),
+             ("reentreno", "Reentreno diario con los resultados de ayer (4:00 a. m.)", agent_reentreno, False)]
     code = 0
     for name, role, fn, req in steps:
         try:
