@@ -1075,11 +1075,11 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401933722,usa.1,2026,2026-11-28T23:30Z,post,STATUS_FULL_TIME,1,1,18267,FC Cincinnati,CIN,18986,Nashville SC,NSH,1,0,TQL Stadium,"Cincinnati, Ohio",USA,0,9.0,13.0,2.0,4.0,42.1,57.9,,,3-4-3,4-2-3-1,3.5,3.75,1.9091,espn:DraftKings,1
 401933726,usa.1,2026,2026-11-29T01:30Z,post,STATUS_FULL_TIME,1,1,18966,LAFC,LAFC,21812,St. Louis CITY SC,STL,4,1,BMO Stadium,"Los Angeles, California",USA,0,13.0,11.0,9.0,2.0,33.5,66.5,,,4-2-3-1,3-5-2,1.5714,4.1,5.0,espn:DraftKings,1
 401933721,usa.1,2026,2026-11-29T04:00Z,post,STATUS_FINAL_PEN,1,0,9723,Portland Timbers,POR,185,FC Dallas,DAL,2,2,Providence Park,"Portland, Oregon",USA,0,15.0,14.0,5.0,6.0,60.5,39.5,,,4-2-3-1,3-4-2-1,2.25,3.65,2.75,espn:DraftKings,1
-401933719,usa.1,2026,2026-12-03T00:00Z,pre,STATUS_SCHEDULED,0,0,189,New England Revolution,NE,10739,Philadelphia Union,PHI,,,Gillette Stadium,"Foxborough, Massachusetts",USA,0,,,,,,,,,,,,,,,0
+401933719,usa.1,2026,2026-12-03T00:00Z,pre,STATUS_SCHEDULED,0,0,189,New England Revolution,NE,10739,Philadelphia Union,PHI,,,Gillette Stadium,"Foxborough, Massachusetts",USA,0,,,,,,,,,,,2.8,3.45,2.3,espn:DraftKings,0
 401933720,usa.1,2026,2026-12-03T00:30Z,post,STATUS_CANCELED,0,0,20232,Inter Miami CF,MIA,183,Columbus Crew,CLB,,,Nu Stadium,"Miami, Florida",USA,0,,,,,,,,,,,,,,,0
 401933716,usa.1,2026,2026-12-03T01:00Z,pre,STATUS_SCHEDULED,0,0,185,FC Dallas,DAL,9723,Portland Timbers,POR,,,Toyota Stadium,Toyota Stadium,USA,0,,,,,,,,,,,,,,,0
 401933718,usa.1,2026,2026-12-03T01:00Z,post,STATUS_CANCELED,0,0,182,Chicago Fire FC,CHI,21300,Charlotte FC,CLT,,,SeatGeek Stadium,"Bridgeview, Illinois",USA,0,,,,,,,,,,,,,,,0
-401933735,usa.1,2026,2026-12-03T01:00Z,pre,STATUS_SCHEDULED,0,0,21812,St. Louis CITY SC,STL,18966,LAFC,LAFC,,,Energizer Park,"St. Louis, Missouri",USA,0,,,,,,,,,,,,,,,0
+401933735,usa.1,2026,2026-12-03T01:00Z,pre,STATUS_SCHEDULED,0,0,21812,St. Louis CITY SC,STL,18966,LAFC,LAFC,,,Energizer Park,"St. Louis, Missouri",USA,0,,,,,,,,,,,2.5,3.45,2.55,espn:DraftKings,0
 401933736,usa.1,2026,2026-12-03T01:00Z,post,STATUS_CANCELED,0,0,18986,Nashville SC,NSH,18267,FC Cincinnati,CIN,,,GEODIS Park,"Nashville, Tennessee",USA,0,,,,,,,,,,,,,,,0
 401933717,usa.1,2026,2026-12-03T02:00Z,post,STATUS_CANCELED,0,0,9727,Vancouver Whitecaps,VAN,4771,Real Salt Lake,RSL,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,,,,,0
-401933715,usa.1,2026,2026-12-03T03:00Z,pre,STATUS_SCHEDULED,0,0,191,San Jose Earthquakes,SJ,6077,Houston Dynamo FC,HOU,,,PayPal Park,"San Jose, California",USA,0,,,,,,,,,,,2.05,3.45,3.15,espn:DraftKings,0
+401933715,usa.1,2026,2026-12-03T03:00Z,pre,STATUS_SCHEDULED,0,0,191,San Jose Earthquakes,SJ,6077,Houston Dynamo FC,HOU,,,PayPal Park,"San Jose, California",USA,0,,,,,,,,,,,2.05,3.5,3.25,espn:DraftKings,0
