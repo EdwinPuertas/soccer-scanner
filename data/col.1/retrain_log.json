@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-11-29",
+  "retrained_at": "2026-11-30T19:53:37+00:00",
+  "new_results": 1,
+  "results": [
+   "Independiente Medellín 1-0 Once Caldas"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 872,
+  "n_train_b": 870,
+  "weights": {
+   "motor_a": 0.2232,
+   "motor_b": 0.7102,
+   "elo": 0.0667
+  },
+  "rps_oos": {
+   "frecuencias": 0.2121,
+   "elo": 0.1955,
+   "motor_a": 0.1974,
+   "motor_b": 0.1952,
+   "ensamble": 0.1949
+  }
+ }
+]

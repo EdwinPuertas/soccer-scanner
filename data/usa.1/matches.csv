@@ -1079,7 +1079,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401933720,usa.1,2026,2026-12-03T00:30Z,post,STATUS_CANCELED,0,0,20232,Inter Miami CF,MIA,183,Columbus Crew,CLB,,,Nu Stadium,"Miami, Florida",USA,0,,,,,,,,,,,,,,,0
 401933716,usa.1,2026,2026-12-03T01:00Z,pre,STATUS_SCHEDULED,0,0,185,FC Dallas,DAL,9723,Portland Timbers,POR,,,Toyota Stadium,Toyota Stadium,USA,0,,,,,,,,,,,,,,,0
 401933718,usa.1,2026,2026-12-03T01:00Z,post,STATUS_CANCELED,0,0,182,Chicago Fire FC,CHI,21300,Charlotte FC,CLT,,,SeatGeek Stadium,"Bridgeview, Illinois",USA,0,,,,,,,,,,,,,,,0
-401933735,usa.1,2026,2026-12-03T01:00Z,pre,STATUS_SCHEDULED,0,0,21812,St. Louis CITY SC,STL,18966,LAFC,LAFC,,,Energizer Park,"St. Louis, Missouri",USA,0,,,,,,,,,,,2.5,3.45,2.55,espn:DraftKings,0
 401933736,usa.1,2026,2026-12-03T01:00Z,post,STATUS_CANCELED,0,0,18986,Nashville SC,NSH,18267,FC Cincinnati,CIN,,,GEODIS Park,"Nashville, Tennessee",USA,0,,,,,,,,,,,,,,,0
+401933735,usa.1,2026,2026-12-03T01:30Z,pre,STATUS_SCHEDULED,0,0,21812,St. Louis CITY SC,STL,18966,LAFC,LAFC,,,Energizer Park,"St. Louis, Missouri",USA,0,,,,,,,,,,,2.5,3.45,2.55,espn:DraftKings,0
 401933717,usa.1,2026,2026-12-03T02:00Z,post,STATUS_CANCELED,0,0,9727,Vancouver Whitecaps,VAN,4771,Real Salt Lake,RSL,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,,,,,0
 401933715,usa.1,2026,2026-12-03T03:00Z,pre,STATUS_SCHEDULED,0,0,191,San Jose Earthquakes,SJ,6077,Houston Dynamo FC,HOU,,,PayPal Park,"San Jose, California",USA,0,,,,,,,,,,,2.05,3.5,3.25,espn:DraftKings,0

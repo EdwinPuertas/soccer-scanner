@@ -1,0 +1,29 @@
+[
+ {
+  "date": "2026-11-29",
+  "retrained_at": "2026-11-30T19:53:32+00:00",
+  "new_results": 4,
+  "results": [
+   "Valencia 1-1 Osasuna",
+   "Deportivo 1-5 Barcelona",
+   "Celta Vigo 1-2 Villarreal",
+   "Real Sociedad 2-4 Sevilla"
+  ],
+  "predicted_yesterday": 0,
+  "hits_ensemble": 0,
+  "n_train_a": 761,
+  "n_train_b": 757,
+  "weights": {
+   "motor_a": 0.3905,
+   "motor_b": 0.3453,
+   "elo": 0.2642
+  },
+  "rps_oos": {
+   "frecuencias": 0.234,
+   "elo": 0.2035,
+   "motor_a": 0.2081,
+   "motor_b": 0.2041,
+   "ensamble": 0.2029
+  }
+ }
+]

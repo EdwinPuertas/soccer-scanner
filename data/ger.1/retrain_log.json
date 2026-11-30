@@ -1,0 +1,28 @@
+[
+ {
+  "date": "2026-11-29",
+  "retrained_at": "2026-11-30T19:53:35+00:00",
+  "new_results": 3,
+  "results": [
+   "SC Freiburg 2-2 RB Leipzig",
+   "TSG Hoffenheim 0-4 FC Augsburg",
+   "Borussia Dortmund 1-2 Bayer Leverkusen"
+  ],
+  "predicted_yesterday": 0,
+  "hits_ensemble": 0,
+  "n_train_a": 612,
+  "n_train_b": 605,
+  "weights": {
+   "motor_a": 0.3368,
+   "motor_b": 0.3487,
+   "elo": 0.3145
+  },
+  "rps_oos": {
+   "frecuencias": 0.2315,
+   "elo": 0.2137,
+   "motor_a": 0.2127,
+   "motor_b": 0.2146,
+   "ensamble": 0.2119
+  }
+ }
+]

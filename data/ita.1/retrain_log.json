@@ -1,0 +1,29 @@
+[
+ {
+  "date": "2026-11-29",
+  "retrained_at": "2026-11-30T19:53:40+00:00",
+  "new_results": 4,
+  "results": [
+   "Udinese 1-0 Fiorentina",
+   "Sassuolo 0-0 Napoli",
+   "AS Roma 4-0 Monza",
+   "Como 3-0 Juventus"
+  ],
+  "predicted_yesterday": 0,
+  "hits_ensemble": 0,
+  "n_train_a": 760,
+  "n_train_b": 756,
+  "weights": {
+   "motor_a": 0.0667,
+   "motor_b": 0.4931,
+   "elo": 0.4402
+  },
+  "rps_oos": {
+   "frecuencias": 0.2432,
+   "elo": 0.1882,
+   "motor_a": 0.1993,
+   "motor_b": 0.1921,
+   "ensamble": 0.1916
+  }
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-11-29",
+  "retrained_at": "2026-11-30T19:54:19+00:00",
+  "new_results": 0,
+  "results": [],
+  "predicted_yesterday": 0,
+  "hits_ensemble": 0,
+  "n_train_a": 1163,
+  "n_train_b": 1161,
+  "weights": {
+   "motor_a": 0.0667,
+   "motor_b": 0.1982,
+   "elo": 0.7352
+  },
+  "rps_oos": {
+   "frecuencias": 0.2219,
+   "elo": 0.2132,
+   "motor_a": 0.212,
+   "motor_b": 0.2163,
+   "ensamble": 0.2119
+  }
+ }
+]
