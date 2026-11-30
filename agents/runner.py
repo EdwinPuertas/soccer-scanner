@@ -530,6 +530,40 @@ def _read_retrain_log(code: str) -> list:
         return []
 
 
+def recent_results(run: Run, days: int = 60) -> list[dict]:
+    """Partidos terminados de los últimos `days` días con el pronóstico que tenían, si existe.
+
+    Prioridad del pronóstico: el guardado antes del partido (en vivo) y, si no hay,
+    el del walk-forward (también hecho solo con datos anteriores a esa jornada).
+    """
+    import pandas as pd
+    df = run.state.get("df")
+    if df is None or df.empty:
+        return []
+    now = pd.Timestamp(run.state["now"])
+    done = df[(df["completed"] == 1) & (df["date"] >= now - pd.Timedelta(days=days))].sort_values("date")
+    live = {r["event_id"]: r for r in (run.state.get("live") or {}).get("records", [])}
+    wf = {r["event_id"]: r for r in (run.state.get("backtest") or {}).get("records", [])}
+    out = []
+    for r in done.itertuples(index=False):
+        when = r.date.tz_convert(TZ)
+        rec = {"event_id": r.event_id, "kickoff": r.date.isoformat(), "local_date": when.date().isoformat(),
+               "local_time": when.strftime("%H:%M"), "home": r.home, "away": r.away,
+               "hg": None if r.hg != r.hg else int(r.hg), "ag": None if r.ag != r.ag else int(r.ag),
+               "status": r.status_name, "valid_90": int(r.valid_90), "res": int(r.res), "pred": None}
+        src = live.get(r.event_id) or wf.get(r.event_id)
+        if src:
+            kind = "en vivo" if r.event_id in live else "walk-forward"
+            p = src.get("ensamble") or src.get("motor_b")
+            if p:
+                k = max(range(3), key=lambda i: p[i])
+                rec["pred"] = {"type": kind, "p": round_probs(p), "pick": "1X2"[k],
+                               "model": "ensamble" if src.get("ensamble") else "motor B",
+                               "hit": None if r.res < 0 else int(k == r.res)}
+        out.append(rec)
+    return out
+
+
 def write_output(run: Run) -> str:
     from model.features import team_profiles
     lg, st = run.league, run.state
@@ -568,7 +602,7 @@ def write_output(run: Run) -> str:
         "fetch_stats": st.get("fetch_stats"), "predictions": preds, "teams": profiles,
         "engine_a": {"backend": getattr(st.get("engine_a"), "backend", None),
                      "importances": st["engine_a"].importances() if st.get("engine_a") else []},
-        "backtest": bt, "live": live,
+        "backtest": bt, "live": live, "results": recent_results(run),
         "disclaimer": "Proyecto académico. Los pronósticos son automáticos y tienen error. No es consejo de apuestas.",
     }
     os.makedirs(os.path.join(SITE_DATA, "leagues"), exist_ok=True)

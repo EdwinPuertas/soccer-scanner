@@ -107,6 +107,16 @@ select{font:inherit;font-size:12px;padding:3px 6px;background:var(--surface-1);c
 .pill{border:1px solid var(--line);border-radius:6px;padding:2px 7px;font-variant-numeric:tabular-nums}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px;font-size:13px}
 .summary-line{font-size:14px;margin:4px 0 0}
+
+.daygrp{margin:16px 0 6px;font-size:15px;font-weight:650;display:flex;gap:10px;align-items:baseline}
+.daygrp .muted{font-weight:400;font-size:12px}
+.fx td{vertical-align:middle}
+.st{font-size:11px;font-weight:700;border-radius:4px;padding:2px 6px;white-space:nowrap}
+.st.pre{background:var(--idle-bg);color:var(--text-secondary)}.st.in{background:var(--bad-bg);color:var(--bad)}.st.post{background:var(--surface-2);color:var(--text-primary)}
+.score{font-weight:700;font-variant-numeric:tabular-nums;font-size:14px}
+.mini{display:flex;gap:2px;height:10px;width:120px}.mini div:first-child{border-radius:3px 0 0 3px}.mini div:last-child{border-radius:0 3px 3px 0}
+.hit{font-weight:700}.hit.y{color:var(--good)}.hit.n{color:var(--bad)}
+input[type=search]{font:inherit;font-size:12px;padding:3px 8px;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--line);border-radius:6px}
 footer{max-width:1280px;margin:0 auto;padding:16px 24px 30px;color:var(--text-muted);font-size:12px}
 a{color:var(--series-1)}
 </style>
@@ -125,8 +135,8 @@ a{color:var(--series-1)}
 </main>
 <footer>Datos: API pública de ESPN (calendario, resultados, estadísticas) y The Odds API (cuotas, si hay key). Código: <a href="https://github.com/EdwinPuertas/soccer-scanner">EdwinPuertas/soccer-scanner</a>. Arquitectura basada en <a href="https://github.com/EdwinPuertas/nba-scanner">nba-scanner</a>.</footer>
 <script>
-const TABS=[["quien","¿Quién gana?"],["resumen","Tabla: goles y marcadores"],["hoy","Pronósticos del día"],["proximos","Próximos 7 días"],["historial","Historial vs resultados"],["backtest","Backtest walk-forward"],["agentes","Estado de agentes"],["avisos","Avisos de datos"]];
-const S={index:null,data:{},league:"all",tab:"quien"};
+const TABS=[["partidos","Partidos: hoy y próximos"],["historico","Histórico"],["quien","¿Quién gana?"],["resumen","Tabla: goles y marcadores"],["hoy","Pronósticos del día"],["proximos","Próximos 7 días"],["historial","Historial vs resultados"],["backtest","Backtest walk-forward"],["agentes","Estado de agentes"],["avisos","Avisos de datos"]];
+const S={index:null,data:{},league:"all",tab:"partidos",live:{},liveAt:null};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pct=(x,d=1)=>x==null?"–":(100*x).toFixed(d)+" %";
@@ -164,7 +174,7 @@ async function load(){
   const codes=S.index.leagues.filter(l=>l.status!=="missing").map(l=>l.code);
   await Promise.all(codes.map(async c=>{try{const x=await fetch(`data/leagues/${c}.json`,{cache:"no-store"});S.data[c]=await x.json();}catch(e){}}));
   const h=new URLSearchParams(location.hash.slice(1));if(h.get("liga"))S.league=h.get("liga");if(h.get("vista"))S.tab=h.get("vista");
-  render();}
+  render();refreshLive().then(n=>{if(n&&S.tab==="partidos")render();});}
 function setHash(){location.hash=`liga=${S.league}&vista=${S.tab}`;}
 function leagues(){return S.league==="all"?Object.values(S.data):(S.data[S.league]?[S.data[S.league]]:[]);}
 
@@ -176,7 +186,7 @@ function render(){
   $("#tabs").innerHTML=TABS.map(([k,t])=>`<button class="tab" role="tab" aria-selected="${S.tab===k}" data-t="${k}">${t}</button>`).join("");
   document.querySelectorAll("#tabs .tab").forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;setHash();render();});
   renderKpis();
-  ({quien:viewWho,resumen:viewSummary,hoy:()=>viewMatches(true),proximos:()=>viewMatches(false),historial:viewHistory,backtest:viewBacktest,agentes:viewAgents,avisos:viewWarnings})[S.tab]();}
+  ({partidos:viewFixtures,historico:viewArchive,quien:viewWho,resumen:viewSummary,hoy:()=>viewMatches(true),proximos:()=>viewMatches(false),historial:viewHistory,backtest:viewBacktest,agentes:viewAgents,avisos:viewWarnings})[S.tab]();}
 
 function renderKpis(){
   const L=leagues();const sum=f=>L.reduce((a,d)=>a+(f(d)||0),0);
@@ -256,6 +266,73 @@ function lineChart(series,xs,yLabel){
   ${series.map(s=>`<polyline fill="none" stroke="${s.c}" stroke-width="2" stroke-linejoin="round" points="${s.v.map((v,i)=>v==null?"":`${X(i)},${Y(v)}`).join(" ")}"/>`).join("")}
   <line class="cross" y1="${P.t}" y2="${H-P.b}" stroke="var(--text-muted)" stroke-dasharray="3 3" style="display:none"/></svg><div class="tip"></div></div>`;}
 
+
+
+const WD=["dom","lun","mar","mié","jue","vie","sáb"],MO=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+function dayLabel(iso,today){const d=new Date(iso+"T12:00:00");const diff=Math.round((d-new Date(today+"T12:00:00"))/864e5);
+  const base=`${WD[d.getDay()]} ${d.getDate()} ${MO[d.getMonth()]} ${d.getFullYear()}`;
+  return diff===0?`Hoy · ${base}`:diff===1?`Mañana · ${base}`:diff===-1?`Ayer · ${base}`:base;}
+function mini(p){const c=["var(--series-1)","var(--draw)","var(--series-2)"];return `<div class="mini" title="1 ${(100*p[0]).toFixed(0)} % · X ${(100*p[1]).toFixed(0)} % · 2 ${(100*p[2]).toFixed(0)} %">${p.map((x,i)=>`<div style="flex:${x};background:${c[i]}"></div>`).join("")}</div>`;}
+function favTxt(p,h,a){const k=p.indexOf(Math.max(...p));return `${k===0?esc(h):k===2?esc(a):"Empate"} <span class="muted">${(100*p[k]).toFixed(0)} %</span>`;}
+function todayLocal(){return new Intl.DateTimeFormat("en-CA",{timeZone:"America/Bogota"}).format(new Date());}
+
+// Marcadores en vivo desde la API pública de ESPN (si el navegador lo permite); si falla, se usan los datos de la última corrida.
+async function refreshLive(){
+  const t=todayLocal().replaceAll("-",""),y=new Date(Date.now()-864e5);const yd=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Bogota"}).format(y).replaceAll("-","");
+  let ok=0;
+  await Promise.all(Object.keys(S.data).flatMap(code=>[t,yd].map(async day=>{try{
+    const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${code}/scoreboard?dates=${day}&limit=200`);if(!r.ok)return;const j=await r.json();ok++;
+    (j.events||[]).forEach(ev=>{const c=ev.competitions[0],h=c.competitors.find(x=>x.homeAway==="home"),a=c.competitors.find(x=>x.homeAway==="away"),st=ev.status.type;
+      S.live[ev.id]={state:st.state,detail:st.shortDetail||st.detail,clock:ev.status.displayClock,hg:h.score,ag:a.score,league:code,kickoff:ev.date,home:h.team.displayName,away:a.team.displayName};});
+  }catch(e){}})));
+  S.liveAt=ok?new Date():null;return ok;}
+
+function viewFixtures(){
+  const today=todayLocal(),rows=[];
+  leagues().forEach(d=>{
+    (d.results||[]).filter(r=>r.local_date>=today).forEach(r=>rows.push({k:"post",d,r,date:r.local_date,time:r.local_time,id:r.event_id,home:r.home,away:r.away,p:r.pred?.p}));
+    d.predictions.forEach(p=>rows.push({k:"pre",d,pr:p,date:p.local_date,time:p.local_time,id:p.event_id,home:p.home.name,away:p.away.name,p:(p.engines.ens||p.engines.B).p}));});
+  const seen=new Set(),R=rows.filter(x=>!seen.has(x.id)&&seen.add(x.id)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  const days=[...new Set(R.map(x=>x.date))].sort();
+  const stamp=S.liveAt?`Marcadores en vivo de ESPN: ${S.liveAt.toLocaleTimeString("es-CO")}`:`Datos de la corrida ${new Date(S.index.generated_at).toLocaleString("es-CO")} · los marcadores en vivo no están disponibles desde este navegador`;
+  let out=`<div class="toolbar"><button class="chip" id="rl">↻ Actualizar marcadores</button><span class="muted">${stamp}</span></div>`;
+  if(!R.length)out+=`<div class="empty">No hay partidos hoy ni en los próximos días en esta selección.</div>`;
+  days.forEach(day=>{const D=R.filter(x=>x.date===day);
+    out+=`<div class="daygrp">${dayLabel(day,today)} <span class="muted">${D.length} partido${D.length>1?"s":""}</span></div><div class="tablewrap"><table class="fx"><thead><tr><th>Hora</th>${S.league==="all"?"<th>Liga</th>":""}<th>Local</th><th class="num">Marcador</th><th>Visitante</th><th>Estado</th><th>Favorito (ensamble)</th><th>1 · X · 2</th></tr></thead><tbody>${
+    D.map(x=>{const L=S.live[x.id];let st,sc="vs";
+      if(L&&L.state==="in"){st=`<span class="st in">● ${esc(L.clock||L.detail)}</span>`;sc=`<span class="score">${esc(L.hg)} – ${esc(L.ag)}</span>`;}
+      else if((L&&L.state==="post")||x.k==="post"){const hg=L?L.hg:x.r.hg,ag=L?L.ag:x.r.ag;st=`<span class="st post">Final</span>`;sc=`<span class="score">${esc(hg)} – ${esc(ag)}</span>`;
+        if(x.p){const res=+hg>+ag?0:+hg===+ag?1:2,k=x.p.indexOf(Math.max(...x.p));st+=` <span class="hit ${k===res?"y":"n"}">${k===res?"✓ acertó":"✗ falló"}</span>`;}}
+      else st=`<span class="st pre">Programado</span>`;
+      return `<tr><td>${esc(x.time)}</td>${S.league==="all"?`<td>${esc(x.d.league.name)}</td>`:""}<td><b>${esc(x.home)}</b></td><td class="num">${sc}</td><td><b>${esc(x.away)}</b></td><td>${st}</td><td>${x.p?favTxt(x.p,x.home,x.away):'<span class="muted">sin pronóstico</span>'}</td><td>${x.p?mini(x.p):""}</td></tr>`;}).join("")}</tbody></table></div>`;});
+  $("#view").innerHTML=out;
+  $("#rl").onclick=async()=>{$("#rl").textContent="Actualizando…";await refreshLive();viewFixtures();};}
+
+function viewArchive(){
+  const span=S.arcDays||30,q=(S.arcQ||"").toLowerCase(),only=S.arcOnly??true;
+  const today=todayLocal(),from=new Date(Date.now()-span*864e5).toISOString().slice(0,10);
+  let R=[];leagues().forEach(d=>(d.results||[]).forEach(r=>R.push({...r,_lg:d.league.name})));
+  R=R.filter(r=>r.local_date>=from&&r.local_date<=today&&(!q||(r.home+" "+r.away).toLowerCase().includes(q))&&(!only||r.pred));
+  R.sort((a,b)=>b.kickoff.localeCompare(a.kickoff));
+  const withP=R.filter(r=>r.pred&&r.pred.hit!=null),hits=withP.filter(r=>r.pred.hit).length;
+  const rps=withP.length?withP.reduce((t,r)=>{const p=r.pred.p,c=[p[0],p[0]+p[1]],o=[r.res==0?1:0,r.res<=1?1:0];return t+((c[0]-o[0])**2+(c[1]-o[1])**2)/2;},0)/withP.length:null;
+  const live=withP.filter(r=>r.pred.type==="en vivo");
+  let out=`<div class="toolbar"><label>Periodo <select id="ad">${[7,14,30,60].map(n=>`<option value="${n}" ${n===span?"selected":""}>últimos ${n} días</option>`).join("")}</select></label>
+   <label><input type="checkbox" id="ao" ${only?"checked":""}> solo con pronóstico</label><input type="search" id="aq" placeholder="Buscar equipo" value="${esc(S.arcQ||"")}"></div>
+   <div class="kpis" style="margin-bottom:10px"><div class="kpi"><div class="v">${R.length}</div><div class="l">Partidos terminados</div></div>
+   <div class="kpi"><div class="v">${withP.length?`${hits}/${withP.length}`:"–"}</div><div class="l">Aciertos del favorito${withP.length?` (${(100*hits/withP.length).toFixed(0)} %)`:""}</div></div>
+   <div class="kpi"><div class="v">${rps==null?"–":rps.toFixed(4)}</div><div class="l">RPS medio (menor es mejor)</div></div>
+   <div class="kpi"><div class="v">${live.length}</div><div class="l">Con pronóstico guardado antes del partido</div></div></div>
+   <p class="meta">"en vivo": pronóstico guardado antes del inicio. "walk-forward": pronóstico reconstruido con datos anteriores a esa jornada, sin usar el resultado. Prórroga y penales no se evalúan (resultado a 90' desconocido).</p>`;
+  if(!R.length)out+=`<div class="empty">No hay partidos en este periodo con estos filtros.</div>`;
+  [...new Set(R.map(r=>r.local_date))].forEach(day=>{const D=R.filter(r=>r.local_date===day);
+    out+=`<div class="daygrp">${dayLabel(day,today)} <span class="muted">${D.length} partido${D.length>1?"s":""}</span></div><div class="tablewrap"><table class="fx"><thead><tr><th>Hora</th>${S.league==="all"?"<th>Liga</th>":""}<th>Local</th><th class="num">Resultado</th><th>Visitante</th><th>Pronóstico</th><th>1 · X · 2</th><th>¿Acertó?</th><th>Tipo</th></tr></thead><tbody>${
+    D.map(r=>`<tr><td>${esc(r.local_time)}</td>${S.league==="all"?`<td>${esc(r._lg)}</td>`:""}<td><b>${esc(r.home)}</b></td><td class="num"><span class="score">${r.hg??"–"} – ${r.ag??"–"}</span>${r.valid_90?"":' <span class="muted">(pró./pen.)</span>'}</td><td><b>${esc(r.away)}</b></td>
+      <td>${r.pred?favTxt(r.pred.p,r.home,r.away):'<span class="muted">–</span>'}</td><td>${r.pred?mini(r.pred.p):""}</td>
+      <td>${r.pred&&r.pred.hit!=null?`<span class="hit ${r.pred.hit?"y":"n"}">${r.pred.hit?"✓":"✗"}</span>`:'<span class="muted">–</span>'}</td><td class="muted">${r.pred?esc(r.pred.type)+" · "+esc(r.pred.model):""}</td></tr>`).join("")}</tbody></table></div>`;});
+  $("#view").innerHTML=out;
+  $("#ad").onchange=e=>{S.arcDays=+e.target.value;viewArchive();};$("#ao").onchange=e=>{S.arcOnly=e.target.checked;viewArchive();};
+  $("#aq").oninput=e=>{S.arcQ=e.target.value;clearTimeout(S._t);S._t=setTimeout(()=>{viewArchive();const i=$("#aq");i.focus();i.setSelectionRange(i.value.length,i.value.length);},250);};}
 
 function viewWho(){
   let P=[];leagues().forEach(d=>d.predictions.forEach(p=>P.push({...p,_lg:d})));
