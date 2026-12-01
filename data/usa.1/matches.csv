@@ -1082,4 +1082,8 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401933736,usa.1,2026,2026-12-03T01:00Z,post,STATUS_CANCELED,0,0,18986,Nashville SC,NSH,18267,FC Cincinnati,CIN,,,GEODIS Park,"Nashville, Tennessee",USA,0,,,,,,,,,,,,,,,0
 401933735,usa.1,2026,2026-12-03T01:30Z,pre,STATUS_SCHEDULED,0,0,21812,St. Louis CITY SC,STL,18966,LAFC,LAFC,,,Energizer Park,"St. Louis, Missouri",USA,0,,,,,,,,,,,2.6,3.4,2.5,espn:DraftKings,0
 401933717,usa.1,2026,2026-12-03T02:00Z,post,STATUS_CANCELED,0,0,9727,Vancouver Whitecaps,VAN,4771,Real Salt Lake,RSL,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,,,,,0
-401933715,usa.1,2026,2026-12-03T03:00Z,pre,STATUS_SCHEDULED,0,0,191,San Jose Earthquakes,SJ,6077,Houston Dynamo FC,HOU,,,PayPal Park,"San Jose, California",USA,0,,,,,,,,,,,2.05,3.5,3.25,espn:DraftKings,0
+401933715,usa.1,2026,2026-12-03T03:00Z,pre,STATUS_SCHEDULED,0,0,191,San Jose Earthquakes,SJ,6077,Houston Dynamo FC,HOU,,,PayPal Park,"San Jose, California",USA,0,,,,,,,,,,,2.0,3.45,3.35,espn:DraftKings,0
+401937601,usa.1,2026,2026-12-06T00:30Z,pre,STATUS_SCHEDULED,0,0,131556,TBD Home,TBD Home,183,Columbus Crew,CLB,,,,,,0,,,,,,,,,,,,,,,0
+401937455,usa.1,2026,2026-12-06T17:00Z,pre,STATUS_SCHEDULED,0,0,21300,Charlotte FC,CLT,18267,FC Cincinnati,CIN,,,Bank of America Stadium,"Charlotte, North Carolina",USA,0,,,,,,,,,,,,,,,0
+401937600,usa.1,2026,2026-12-06T20:30Z,pre,STATUS_SCHEDULED,0,0,185,FC Dallas,DAL,131554,TBD Away,TBD Away,,,Toyota Stadium,Toyota Stadium,USA,0,,,,,,,,,,,,,,,0
+401937447,usa.1,2026,2026-12-06T23:30Z,pre,STATUS_SCHEDULED,0,0,9727,Vancouver Whitecaps,VAN,131554,TBD Away,TBD Away,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,,,,,0

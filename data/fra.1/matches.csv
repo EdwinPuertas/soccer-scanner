@@ -614,9 +614,9 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876378,fra.1,2026,2026-12-04T19:45Z,pre,STATUS_SCHEDULED,0,0,179,Toulouse,TOU,160,Paris Saint-Germain,PSG,,,Stadium Municipal de Toulouse,Toulouse,France,0,,,,,,,,,,,5.5,4.9,1.4878,espn:DraftKings,0
 401876384,fra.1,2026,2026-12-05T16:15Z,pre,STATUS_SCHEDULED,0,0,166,Lille,LILL,172,AJ Auxerre,AUX,,,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,0,,,,,,,,,,,1.5405,4.2,6.0,espn:DraftKings,0
 401876379,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,180,Strasbourg,STR,273,Lorient,LOR,,,Stade de la Meinau,Strasbourg,France,0,,,,,,,,,,,2.05,3.4,3.6,espn:DraftKings,0
-401876381,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,6851,Paris FC,PAR,2697,Le Mans,MNS,,,Stade Jean Bouin,Paris,France,0,,,,,,,,,,,1.4444,4.7,6.5,espn:DraftKings,0
+401876381,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,6851,Paris FC,PAR,2697,Le Mans,MNS,,,Stade Jean Bouin,Paris,France,0,,,,,,,,,,,1.4651,4.6,6.0,espn:DraftKings,0
 401876382,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,174,AS Monaco,MON,7868,Angers,ANG,,,Stade Louis II,Monaco,France,0,,,,,,,,,,,1.2632,6.0,10.0,espn:DraftKings,0
-401876385,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,175,Lens,RCL,3236,Le Havre AC,HAC,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,1.3571,5.25,7.5,espn:DraftKings,0
+401876385,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,175,Lens,RCL,3236,Le Havre AC,HAC,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,1.339,5.5,8.0,espn:DraftKings,0
 401876377,fra.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,170,Troyes,TRY,167,Lyon,LYON,,,Stade de l'Aube,Paris,France,0,,,,,,,,,,,3.85,3.65,1.8696,espn:DraftKings,0
 401876380,fra.1,2026,2026-12-06T16:15Z,pre,STATUS_SCHEDULED,0,0,169,Stade Rennais,REN,6997,Brest,BRE,,,Roazhon Park,Rennes,France,0,,,,,,,,,,,2.0,3.65,3.35,espn:DraftKings,0
-401876383,fra.1,2026,2026-12-06T19:45Z,pre,STATUS_SCHEDULED,0,0,176,Marseille,OLM,2502,Nice,NICE,,,Stade Vélodrome,Marseille,France,0,,,,,,,,,,,1.9091,3.8,3.55,espn:DraftKings,0
+401876383,fra.1,2026,2026-12-06T19:45Z,pre,STATUS_SCHEDULED,0,0,176,Marseille,OLM,2502,Nice,NICE,,,Stade Vélodrome,Marseille,France,0,,,,,,,,,,,1.9524,3.8,3.45,espn:DraftKings,0
