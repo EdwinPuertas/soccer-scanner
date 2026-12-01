@@ -874,6 +874,6 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401936045,col.1,2026,2026-11-29T00:30Z,post,STATUS_FULL_TIME,1,1,5488,Independiente Santa Fe,SFE,5264,Atlético Nacional,NAL,1,1,Estadio Nemesio Camacho El Campín,Bogota,Colombia,0,17.0,11.0,5.0,3.0,41.9,58.1,,,4-4-2,5-3-2,2.85,3.05,2.5,espn:DraftKings,1
 401936044,col.1,2026,2026-11-29T23:30Z,post,STATUS_FULL_TIME,1,1,2690,Independiente Medellín,DIM,2919,Once Caldas,CAL,1,0,Atanasio Girardot,Medellin,Colombia,0,8.0,19.0,2.0,5.0,39.5,60.5,,,4-4-2,4-1-4-1,2.2,3.1,3.25,espn:DraftKings,1
 401936053,col.1,2026,2026-12-01T23:20Z,pre,STATUS_SCHEDULED,0,0,6137,Atlético Bucaramanga,BUC,2672,Deportivo Cali,DCI,,,Estadio Alfonso López,Bucaramanga,Colombia,0,,,,,,,,,,,2.2,3.1,3.1,espn:DraftKings,0
-401936046,col.1,2026,2026-12-02T01:30Z,pre,STATUS_SCHEDULED,0,0,8109,América de Cali,AME,5484,Millonarios,MIL,,,Pascual Guerrero,Cali,Colombia,0,,,,,,,,,,,2.25,2.8,3.35,espn:DraftKings,0
+401936046,col.1,2026,2026-12-02T01:30Z,pre,STATUS_SCHEDULED,0,0,8109,América de Cali,AME,5484,Millonarios,MIL,,,Pascual Guerrero,Cali,Colombia,0,,,,,,,,,,,2.2,2.85,3.35,espn:DraftKings,0
 401936043,col.1,2026,2026-12-02T23:20Z,pre,STATUS_SCHEDULED,0,0,2919,Once Caldas,CAL,2690,Independiente Medellín,DIM,,,Palogrande,Manizales,Colombia,0,,,,,,,,,,,2.0,3.15,3.55,espn:DraftKings,0
-401936042,col.1,2026,2026-12-03T01:30Z,pre,STATUS_SCHEDULED,0,0,5264,Atlético Nacional,NAL,5488,Independiente Santa Fe,SFE,,,Atanasio Girardot,Medellin,Colombia,0,,,,,,,,,,,1.5128,3.9,5.5,espn:DraftKings,0
+401936042,col.1,2026,2026-12-03T01:30Z,pre,STATUS_SCHEDULED,0,0,5264,Atlético Nacional,NAL,5488,Independiente Santa Fe,SFE,,,Atanasio Girardot,Medellin,Colombia,0,,,,,,,,,,,1.5,4.0,5.5,espn:DraftKings,0
