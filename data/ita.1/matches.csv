@@ -761,8 +761,8 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401875095,ita.1,2026,2026-11-30T17:30Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,105,Atalanta,ATA,1,2,Via Del Mare,Lecce,Italy,0,20.0,8.0,8.0,4.0,41.3,58.7,,,4-4-2,4-2-3-1,4.2,3.95,1.7143,espn:DraftKings,1
 401875019,ita.1,2026,2026-11-30T19:45Z,post,STATUS_FULL_TIME,1,1,2925,Cagliari,CAG,103,AC Milan,MIL,0,1,Unipol Domus,Cagliari,Italy,0,13.0,14.0,3.0,4.0,52.3,47.7,,,4-3-3,3-4-2-1,4.7,3.65,1.6897,espn:DraftKings,1
 401874984,ita.1,2026,2026-12-04T19:45Z,pre,STATUS_SCHEDULED,0,0,107,Bologna,BOL,104,AS Roma,ROMA,,,Renato Dall'Ara,Bologna,Italy,0,,,,,,,,,,,4.5,3.95,1.6667,espn:DraftKings,0
-401874975,ita.1,2026,2026-12-05T14:00Z,pre,STATUS_SCHEDULED,0,0,4007,Monza,MON,2572,Como,COMO,,,U-Power Stadium,Monza,Italy,0,,,,,,,,,,,6.5,4.4,1.3922,espn:DraftKings,0
-401875023,ita.1,2026,2026-12-05T17:00Z,pre,STATUS_SCHEDULED,0,0,4057,Frosinone,FRO,110,Internazionale,INT,,,Stadio Benito Stirpe,Frosinone,Italy,0,,,,,,,,,,,4.8,5.0,1.4651,espn:DraftKings,0
+401874975,ita.1,2026,2026-12-05T14:00Z,pre,STATUS_SCHEDULED,0,0,4007,Monza,MON,2572,Como,COMO,,,U-Power Stadium,Monza,Italy,0,,,,,,,,,,,7.0,4.5,1.4,espn:DraftKings,0
+401875023,ita.1,2026,2026-12-05T17:00Z,pre,STATUS_SCHEDULED,0,0,4057,Frosinone,FRO,110,Internazionale,INT,,,Stadio Benito Stirpe,Frosinone,Italy,0,,,,,,,,,,,4.9,5.0,1.4762,espn:DraftKings,0
 401874788,ita.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,114,Napoli,NAP,113,Lecce,LEC,,,Stadio Diego Armando Maradona,Napoli,Italy,0,,,,,,,,,,,1.303,5.0,7.5,espn:DraftKings,0
 401875017,ita.1,2026,2026-12-06T11:30Z,pre,STATUS_SCHEDULED,0,0,3263,Genoa,GEN,239,Torino,TOR,,,Stadio Luigi Ferraris,Genova,Italy,0,,,,,,,,,,,2.15,3.05,3.3,espn:DraftKings,0
 401875029,ita.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,112,Lazio,LAZ,105,Atalanta,ATA,,,Olimpico,Roma,Italy,0,,,,,,,,,,,1.9524,3.75,3.15,espn:DraftKings,0
