@@ -759,16 +759,16 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401879230,eng.1,2026,2026-11-29T14:05Z,post,STATUS_FULL_TIME,1,1,384,Crystal Palace,CRY,306,Hull City,HUL,2,3,Selhurst Park,London,England,0,9.0,11.0,4.0,5.0,67.0,33.0,,,4-2-3-1,5-4-1,1.9091,3.65,4.0,espn:DraftKings,1
 401879231,eng.1,2026,2026-11-29T14:05Z,post,STATUS_FULL_TIME,1,1,331,Brighton & Hove Albion,BHA,361,Newcastle United,NEW,0,1,American Express Stadium,Falmer,England,0,25.0,6.0,8.0,2.0,64.5,35.5,,,4-2-3-1,4-2-3-1,1.6061,4.3,5.25,espn:DraftKings,1
 401878753,eng.1,2026,2026-11-29T16:30Z,post,STATUS_FULL_TIME,1,1,359,Arsenal,ARS,382,Manchester City,MNC,2,2,Emirates Stadium,London,England,0,13.0,15.0,5.0,5.0,55.8,44.2,,,4-2-3-1,4-2-3-1,2.05,3.7,3.4,espn:DraftKings,1
-401879221,eng.1,2026,2026-12-01T20:00Z,pre,STATUS_SCHEDULED,0,0,388,Coventry City,COV,373,Ipswich Town,IPS,,,Coventry Building Society Arena,Coventry,England,0,,,,,,,,,,,2.45,3.45,2.85,espn:DraftKings,0
-401879218,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,382,Manchester City,MNC,357,Leeds United,LEE,,,Etihad Stadium,Manchester,England,0,,,,,,,,,,,1.6452,4.3,4.9,espn:DraftKings,0
-401879219,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,366,Sunderland,SUN,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.303,5.75,9.5,espn:DraftKings,0
-401879220,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,306,Hull City,HUL,393,Nottingham Forest,NFO,,,The MKM Stadium,Hull,England,0,,,,,,,,,,,3.95,3.6,1.9524,espn:DraftKings,0
+401879221,eng.1,2026,2026-12-01T20:00Z,post,STATUS_FULL_TIME,1,1,388,Coventry City,COV,373,Ipswich Town,IPS,2,0,Coventry Building Society Arena,Coventry,England,0,21.0,13.0,8.0,2.0,46.2,53.8,,,4-2-3-1,4-2-3-1,2.45,3.45,2.85,espn:DraftKings,1
+401879218,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,382,Manchester City,MNC,357,Leeds United,LEE,,,Etihad Stadium,Manchester,England,0,,,,,,,,,,,1.6452,4.2,4.9,espn:DraftKings,0
+401879219,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,366,Sunderland,SUN,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.2941,5.75,10.0,espn:DraftKings,0
+401879220,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,306,Hull City,HUL,393,Nottingham Forest,NFO,,,The MKM Stadium,Hull,England,0,,,,,,,,,,,3.9,3.6,1.9524,espn:DraftKings,0
 401879222,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,363,Chelsea,CHE,384,Crystal Palace,CRY,,,Stamford Bridge,London,England,0,,,,,,,,,,,1.5882,4.5,5.25,espn:DraftKings,0
-401878750,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,337,Brentford,BRE,359,Arsenal,ARS,,,Gtech Community Stadium,Brentford,England,0,,,,,,,,,,,3.85,3.7,1.9524,espn:DraftKings,0
-401878751,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,362,Aston Villa,AVL,368,Everton,EVE,,,Villa Park,Birmingham,England,0,,,,,,,,,,,1.9524,3.7,3.7,espn:DraftKings,0
+401878750,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,337,Brentford,BRE,359,Arsenal,ARS,,,Gtech Community Stadium,Brentford,England,0,,,,,,,,,,,3.75,3.6,2.0,espn:DraftKings,0
+401878751,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,362,Aston Villa,AVL,368,Everton,EVE,,,Villa Park,Birmingham,England,0,,,,,,,,,,,1.9524,3.7,3.8,espn:DraftKings,0
 401879217,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,361,Newcastle United,NEW,360,Manchester United,MAN,,,St. James' Park,Newcastle-upon-Tyne,England,0,,,,,,,,,,,2.35,3.85,2.8,espn:DraftKings,0
-401879223,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,349,AFC Bournemouth,BOU,331,Brighton & Hove Albion,BHA,,,Vitality Stadium,Bournemouth,England,0,,,,,,,,,,,2.2,3.65,3.15,espn:DraftKings,0
-401878749,eng.1,2026,2026-12-03T20:00Z,pre,STATUS_SCHEDULED,0,0,367,Tottenham Hotspur,TOT,370,Fulham,FUL,,,Tottenham Hotspur Stadium,London,England,0,,,,,,,,,,,1.7407,3.95,4.6,espn:DraftKings,0
+401879223,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,349,AFC Bournemouth,BOU,331,Brighton & Hove Albion,BHA,,,Vitality Stadium,Bournemouth,England,0,,,,,,,,,,,2.15,3.6,3.3,espn:DraftKings,0
+401878749,eng.1,2026,2026-12-03T20:00Z,pre,STATUS_SCHEDULED,0,0,367,Tottenham Hotspur,TOT,370,Fulham,FUL,,,Tottenham Hotspur Stadium,London,England,0,,,,,,,,,,,1.7692,3.8,4.6,espn:DraftKings,0
 401879213,eng.1,2026,2026-12-05T12:30Z,pre,STATUS_SCHEDULED,0,0,363,Chelsea,CHE,364,Liverpool,LIV,,,Stamford Bridge,London,England,0,,,,,,,,,,,3.1,3.8,2.1,espn:DraftKings,0
 401879210,eng.1,2026,2026-12-05T15:00Z,pre,STATUS_SCHEDULED,0,0,360,Manchester United,MAN,388,Coventry City,COV,,,Old Trafford,Manchester,England,0,,,,,,,,,,,1.4762,4.8,5.75,espn:DraftKings,0
 401879211,eng.1,2026,2026-12-05T15:00Z,pre,STATUS_SCHEDULED,0,0,357,Leeds United,LEE,373,Ipswich Town,IPS,,,Elland Road,Leeds,England,0,,,,,,,,,,,1.4878,4.4,6.0,espn:DraftKings,0
@@ -776,6 +776,6 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401879216,eng.1,2026,2026-12-05T15:00Z,pre,STATUS_SCHEDULED,0,0,349,AFC Bournemouth,BOU,306,Hull City,HUL,,,Vitality Stadium,Bournemouth,England,0,,,,,,,,,,,1.3774,5.0,7.5,espn:DraftKings,0
 401878747,eng.1,2026,2026-12-05T17:30Z,pre,STATUS_SCHEDULED,0,0,393,Nottingham Forest,NFO,331,Brighton & Hove Albion,BHA,,,The City Ground,Nottingham,England,0,,,,,,,,,,,2.8,3.45,2.45,espn:DraftKings,0
 401879214,eng.1,2026,2026-12-05T20:00Z,pre,STATUS_SCHEDULED,0,0,337,Brentford,BRE,382,Manchester City,MNC,,,Gtech Community Stadium,Brentford,England,0,,,,,,,,,,,3.5,3.85,1.9524,espn:DraftKings,0
-401878748,eng.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,361,Newcastle United,NEW,366,Sunderland,SUN,,,St. James' Park,Newcastle-upon-Tyne,England,0,,,,,,,,,,,1.8696,3.65,4.0,espn:DraftKings,0
+401878748,eng.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,361,Newcastle United,NEW,366,Sunderland,SUN,,,St. James' Park,Newcastle-upon-Tyne,England,0,,,,,,,,,,,1.8333,3.7,4.1,espn:DraftKings,0
 401879212,eng.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,368,Everton,EVE,370,Fulham,FUL,,,Hill Dickinson Stadium,Liverpool,England,0,,,,,,,,,,,2.4,3.4,2.9,espn:DraftKings,0
 401879209,eng.1,2026,2026-12-06T16:30Z,pre,STATUS_SCHEDULED,0,0,367,Tottenham Hotspur,TOT,359,Arsenal,ARS,,,Tottenham Hotspur Stadium,London,England,0,,,,,,,,,,,3.55,3.5,2.0,espn:DraftKings,0
