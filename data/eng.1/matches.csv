@@ -763,10 +763,10 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401879218,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,382,Manchester City,MNC,357,Leeds United,LEE,,,Etihad Stadium,Manchester,England,0,,,,,,,,,,,1.6452,4.2,4.9,espn:DraftKings,0
 401879219,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,366,Sunderland,SUN,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.2941,5.75,10.0,espn:DraftKings,0
 401879220,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,306,Hull City,HUL,393,Nottingham Forest,NFO,,,The MKM Stadium,Hull,England,0,,,,,,,,,,,3.9,3.6,1.9524,espn:DraftKings,0
-401879222,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,363,Chelsea,CHE,384,Crystal Palace,CRY,,,Stamford Bridge,London,England,0,,,,,,,,,,,1.5882,4.5,5.25,espn:DraftKings,0
+401879222,eng.1,2026,2026-12-02T19:30Z,pre,STATUS_SCHEDULED,0,0,363,Chelsea,CHE,384,Crystal Palace,CRY,,,Stamford Bridge,London,England,0,,,,,,,,,,,1.6061,4.4,5.0,espn:DraftKings,0
 401878750,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,337,Brentford,BRE,359,Arsenal,ARS,,,Gtech Community Stadium,Brentford,England,0,,,,,,,,,,,3.75,3.6,2.0,espn:DraftKings,0
 401878751,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,362,Aston Villa,AVL,368,Everton,EVE,,,Villa Park,Birmingham,England,0,,,,,,,,,,,1.9524,3.7,3.8,espn:DraftKings,0
-401879217,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,361,Newcastle United,NEW,360,Manchester United,MAN,,,St. James' Park,Newcastle-upon-Tyne,England,0,,,,,,,,,,,2.35,3.85,2.8,espn:DraftKings,0
+401879217,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,361,Newcastle United,NEW,360,Manchester United,MAN,,,St. James' Park,Newcastle-upon-Tyne,England,0,,,,,,,,,,,2.4,3.85,2.65,espn:DraftKings,0
 401879223,eng.1,2026,2026-12-02T20:15Z,pre,STATUS_SCHEDULED,0,0,349,AFC Bournemouth,BOU,331,Brighton & Hove Albion,BHA,,,Vitality Stadium,Bournemouth,England,0,,,,,,,,,,,2.15,3.6,3.3,espn:DraftKings,0
 401878749,eng.1,2026,2026-12-03T20:00Z,pre,STATUS_SCHEDULED,0,0,367,Tottenham Hotspur,TOT,370,Fulham,FUL,,,Tottenham Hotspur Stadium,London,England,0,,,,,,,,,,,1.7692,3.8,4.6,espn:DraftKings,0
 401879213,eng.1,2026,2026-12-05T12:30Z,pre,STATUS_SCHEDULED,0,0,363,Chelsea,CHE,364,Liverpool,LIV,,,Stamford Bridge,London,England,0,,,,,,,,,,,3.1,3.8,2.1,espn:DraftKings,0

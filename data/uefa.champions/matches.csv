@@ -384,7 +384,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401915286,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,362,Aston Villa,AVL,160,Paris Saint-Germain,PSG,,,Villa Park,Birmingham,England,0,,,,,,,,,,,3.6,4.0,1.8696,espn:DraftKings,0
 401915287,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,114,Napoli,NAP,570,Club Brugge,BRU,,,Stadio Diego Armando Maradona,Napoli,Italy,0,,,,,,,,,,,1.7692,4.3,3.9,espn:DraftKings,0
 401915288,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,104,AS Roma,ROMA,2250,Sporting CP,SCP,,,Olimpico,Roma,Italy,0,,,,,,,,,,,1.5882,4.5,5.0,espn:DraftKings,0
-401915289,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,887,AEK Athens,AEK,432,Galatasaray,GAL,,,OPAP Arena,Athens,Greece,0,,,,,,,,,,,2.45,3.65,2.65,espn:DraftKings,0
+401915289,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,887,AEK Athens,AEK,432,Galatasaray,GAL,,,OPAP Arena,Athens,Greece,0,,,,,,,,,,,2.55,3.6,2.6,espn:DraftKings,0
 401915371,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,360,Manchester United,MAN,11420,RB Leipzig,RBL,,,Old Trafford,Manchester,England,0,,,,,,,,,,,1.9524,4.2,3.25,espn:DraftKings,0
 401915282,uefa.champions,2026,2026-12-09T17:45Z,pre,STATUS_SCHEDULED,0,0,521,Slovan Bratislava,SLB,493,Shakhtar Donetsk,SHK,,,Národny Futbalovy Stadión,Bratislava,Slovakia,0,,,,,,,,,,,4.7,4.1,1.6667,espn:DraftKings,0
 401915283,uefa.champions,2026,2026-12-09T17:45Z,pre,STATUS_SCHEDULED,0,0,244,Real Betis,BET,2572,Como,COMO,,,Estadio La Cartuja,Sevilla,Spain,0,,,,,,,,,,,2.65,3.75,2.4,espn:DraftKings,0
