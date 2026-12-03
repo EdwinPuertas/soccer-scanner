@@ -42,5 +42,31 @@
    "motor_b": 0.2229,
    "ensamble": 0.222
   }
+ },
+ {
+  "date": "2026-12-02",
+  "retrained_at": "2026-12-03T11:06:02+00:00",
+  "new_results": 3,
+  "results": [
+   "New England Revolution 2-1 Philadelphia Union",
+   "St. Louis CITY SC 1-0 LAFC",
+   "San Jose Earthquakes 3-1 Houston Dynamo FC"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 3,
+  "n_train_a": 1067,
+  "n_train_b": 1065,
+  "weights": {
+   "motor_a": 0.2104,
+   "motor_b": 0.2869,
+   "elo": 0.5028
+  },
+  "rps_oos": {
+   "frecuencias": 0.2287,
+   "elo": 0.2216,
+   "motor_a": 0.2262,
+   "motor_b": 0.2229,
+   "ensamble": 0.222
+  }
  }
 ]

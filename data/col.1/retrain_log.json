@@ -47,5 +47,30 @@
    "motor_b": 0.1952,
    "ensamble": 0.1949
   }
+ },
+ {
+  "date": "2026-12-02",
+  "retrained_at": "2026-12-03T11:06:03+00:00",
+  "new_results": 2,
+  "results": [
+   "Once Caldas 2-1 Independiente Medellín",
+   "Atlético Nacional 1-1 Independiente Santa Fe"
+  ],
+  "predicted_yesterday": 2,
+  "hits_ensemble": 1,
+  "n_train_a": 876,
+  "n_train_b": 870,
+  "weights": {
+   "motor_a": 0.2317,
+   "motor_b": 0.7016,
+   "elo": 0.0667
+  },
+  "rps_oos": {
+   "frecuencias": 0.2121,
+   "elo": 0.1955,
+   "motor_a": 0.1976,
+   "motor_b": 0.1952,
+   "ensamble": 0.1949
+  }
  }
 ]
