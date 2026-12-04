@@ -611,7 +611,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876393,fra.1,2026,2026-11-29T14:00Z,post,STATUS_FULL_TIME,1,1,172,AJ Auxerre,AUX,176,Marseille,OLM,0,2,Stade de l'Abbé-Deschamps,Auxerre,France,0,17.0,13.0,4.0,5.0,30.4,69.6,,,3-4-2-1,4-2-3-1,4.2,3.8,1.8333,espn:DraftKings,1
 401876386,fra.1,2026,2026-11-29T16:15Z,post,STATUS_FULL_TIME,1,1,179,Toulouse,TOU,169,Stade Rennais,REN,3,2,Stadium Municipal de Toulouse,Toulouse,France,0,9.0,22.0,4.0,7.0,38.4,61.6,,,4-4-2,4-2-3-1,2.2,3.75,3.1,espn:DraftKings,1
 401876389,fra.1,2026,2026-11-29T19:45Z,post,STATUS_FULL_TIME,1,1,167,Lyon,LYON,174,AS Monaco,MON,1,3,Groupama Stadium,Lyon,France,0,13.0,15.0,2.0,6.0,60.3,39.7,,,4-3-3,3-4-2-1,2.3,3.4,3.15,espn:DraftKings,1
-401876378,fra.1,2026,2026-12-04T19:45Z,pre,STATUS_SCHEDULED,0,0,179,Toulouse,TOU,160,Paris Saint-Germain,PSG,,,Stadium Municipal de Toulouse,Toulouse,France,0,,,,,,,,,,,6.0,5.0,1.4545,espn:DraftKings,0
+401876378,fra.1,2026,2026-12-04T19:45Z,pre,STATUS_SCHEDULED,0,0,179,Toulouse,TOU,160,Paris Saint-Germain,PSG,,,Stadium Municipal de Toulouse,Toulouse,France,0,,,,,,,,,,,6.5,5.25,1.4167,espn:DraftKings,0
 401876384,fra.1,2026,2026-12-05T16:15Z,pre,STATUS_SCHEDULED,0,0,166,Lille,LILL,172,AJ Auxerre,AUX,,,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,0,,,,,,,,,,,1.4762,4.5,6.5,espn:DraftKings,0
 401876379,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,180,Strasbourg,STR,273,Lorient,LOR,,,Stade de la Meinau,Strasbourg,France,0,,,,,,,,,,,2.1,3.4,3.65,espn:DraftKings,0
 401876381,fra.1,2026,2026-12-05T19:45Z,pre,STATUS_SCHEDULED,0,0,6851,Paris FC,PAR,2697,Le Mans,MNS,,,Stade Jean Bouin,Paris,France,0,,,,,,,,,,,1.4762,4.7,6.5,espn:DraftKings,0
@@ -620,3 +620,4 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876377,fra.1,2026,2026-12-06T14:00Z,pre,STATUS_SCHEDULED,0,0,170,Troyes,TRY,167,Lyon,LYON,,,Stade de l'Aube,Paris,France,0,,,,,,,,,,,3.75,3.65,1.9524,espn:DraftKings,0
 401876380,fra.1,2026,2026-12-06T16:15Z,pre,STATUS_SCHEDULED,0,0,169,Stade Rennais,REN,6997,Brest,BRE,,,Roazhon Park,Rennes,France,0,,,,,,,,,,,2.05,3.7,3.4,espn:DraftKings,0
 401876383,fra.1,2026,2026-12-06T19:45Z,pre,STATUS_SCHEDULED,0,0,176,Marseille,OLM,2502,Nice,NICE,,,Stade Vélodrome,Marseille,France,0,,,,,,,,,,,2.0,3.9,3.45,espn:DraftKings,0
+401876375,fra.1,2026,2026-12-11T19:45Z,pre,STATUS_SCHEDULED,0,0,172,AJ Auxerre,AUX,179,Toulouse,TOU,,,Stade de l'Abbé-Deschamps,Auxerre,France,0,,,,,,,,,,,3.5,3.55,2.0,espn:DraftKings,0
