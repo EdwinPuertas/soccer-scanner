@@ -1084,6 +1084,6 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401933717,usa.1,2026,2026-12-03T02:00Z,post,STATUS_CANCELED,0,0,9727,Vancouver Whitecaps,VAN,4771,Real Salt Lake,RSL,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,,,,,0
 401933715,usa.1,2026,2026-12-03T03:00Z,post,STATUS_FULL_TIME,1,1,191,San Jose Earthquakes,SJ,6077,Houston Dynamo FC,HOU,3,1,PayPal Park,"San Jose, California",USA,0,6.0,14.0,6.0,5.0,49.4,50.6,,,4-2-3-1,4-4-2,2.0,3.3,3.55,espn:DraftKings,1
 401937601,usa.1,2026,2026-12-06T00:30Z,pre,STATUS_SCHEDULED,0,0,189,New England Revolution,NE,183,Columbus Crew,CLB,,,Gillette Stadium,"Foxborough, Massachusetts",USA,0,,,,,,,,,,,2.4,3.35,2.75,espn:DraftKings,0
-401937455,usa.1,2026,2026-12-06T17:00Z,pre,STATUS_SCHEDULED,0,0,21300,Charlotte FC,CLT,18267,FC Cincinnati,CIN,,,Bank of America Stadium,"Charlotte, North Carolina",USA,0,,,,,,,,,,,2.1,3.8,2.9,espn:DraftKings,0
+401937455,usa.1,2026,2026-12-06T17:00Z,pre,STATUS_SCHEDULED,0,0,21300,Charlotte FC,CLT,18267,FC Cincinnati,CIN,,,Bank of America Stadium,"Charlotte, North Carolina",USA,0,,,,,,,,,,,2.15,3.7,2.9,espn:DraftKings,0
 401937600,usa.1,2026,2026-12-06T20:30Z,pre,STATUS_SCHEDULED,0,0,185,FC Dallas,DAL,21812,St. Louis CITY SC,STL,,,Toyota Stadium,Toyota Stadium,USA,0,,,,,,,,,,,1.8696,3.65,3.65,espn:DraftKings,0
 401937447,usa.1,2026,2026-12-06T23:30Z,pre,STATUS_SCHEDULED,0,0,9727,Vancouver Whitecaps,VAN,191,San Jose Earthquakes,SJ,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,1.3774,5.0,6.5,espn:DraftKings,0
