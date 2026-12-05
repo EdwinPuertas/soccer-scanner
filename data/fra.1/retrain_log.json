@@ -90,5 +90,29 @@
    "motor_b": 0.2166,
    "ensamble": 0.2196
   }
+ },
+ {
+  "date": "2026-12-04",
+  "retrained_at": "2026-12-05T17:50:45+00:00",
+  "new_results": 1,
+  "results": [
+   "Toulouse 0-2 Paris Saint-Germain"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 612,
+  "n_train_b": 603,
+  "weights": {
+   "motor_a": 0.3981,
+   "motor_b": 0.2852,
+   "elo": 0.3167
+  },
+  "rps_oos": {
+   "frecuencias": 0.2369,
+   "elo": 0.2199,
+   "motor_a": 0.2259,
+   "motor_b": 0.2166,
+   "ensamble": 0.2196
+  }
  }
 ]

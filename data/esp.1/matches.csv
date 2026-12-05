@@ -765,13 +765,13 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882700,esp.1,2026,2026-12-02T20:30Z,post,STATUS_FULL_TIME,1,1,83,Barcelona,BAR,1068,Atlético Madrid,ATM,2,1,Spotify Camp Nou,Barcelona,Spain,0,13.0,10.0,7.0,5.0,56.9,43.1,,,4-2-3-1,4-4-2,1.4082,5.5,6.5,espn:DraftKings,1
 401882786,esp.1,2026,2026-12-04T20:00Z,post,STATUS_FULL_TIME,1,1,96,Alavés,ALA,88,Espanyol,ESP,2,2,Mendizorrotza,Vitoria-Gasteiz,Spain,0,19.0,15.0,5.0,4.0,44.0,56.0,,,3-5-2,3-5-2,2.0,3.35,4.0,espn:DraftKings,1
 401882780,esp.1,2026,2026-12-05T13:00Z,post,STATUS_FULL_TIME,1,1,87,Racing Santander,RAC,90,Deportivo,DEP,1,2,El Sardineros,Santander,Spain,0,21.0,13.0,6.0,5.0,55.6,44.4,,,4-2-3-1,4-4-2,2.35,3.7,2.8,espn:DraftKings,1
-401882779,esp.1,2026,2026-12-05T15:15Z,in,STATUS_FIRST_HALF,0,0,101,Rayo Vallecano,RAY,1538,Levante,LEV,,,Estadio de Vallecas,Madrid,Spain,0,,,,,,,,,,,1.8696,3.8,4.1,espn:DraftKings,0
-401882777,esp.1,2026,2026-12-05T17:30Z,pre,STATUS_SCHEDULED,0,0,102,Villarreal,VIL,89,Real Sociedad,RSO,,,Estadio de la Cerámica,Villarreal,Spain,0,,,,,,,,,,,2.05,4.0,3.25,espn:DraftKings,0
-401882783,esp.1,2026,2026-12-05T20:00Z,pre,STATUS_SCHEDULED,0,0,83,Barcelona,BAR,85,Celta Vigo,CEL,,,Spotify Camp Nou,Barcelona,Spain,0,,,,,,,,,,,1.1818,8.0,14.0,espn:DraftKings,0
+401882779,esp.1,2026,2026-12-05T15:15Z,post,STATUS_FULL_TIME,1,1,101,Rayo Vallecano,RAY,1538,Levante,LEV,2,1,Estadio de Vallecas,Madrid,Spain,0,24.0,14.0,7.0,4.0,44.8,55.2,,,4-2-3-1,4-4-2,1.8696,3.8,4.1,espn:DraftKings,1
+401882777,esp.1,2026,2026-12-05T17:30Z,in,STATUS_FIRST_HALF,0,0,102,Villarreal,VIL,89,Real Sociedad,RSO,,,Estadio de la Cerámica,Villarreal,Spain,0,,,,,,,,,,,2.0,4.0,3.4,espn:DraftKings,0
+401882783,esp.1,2026,2026-12-05T20:00Z,pre,STATUS_SCHEDULED,0,0,83,Barcelona,BAR,85,Celta Vigo,CEL,,,Spotify Camp Nou,Barcelona,Spain,0,,,,,,,,,,,1.1739,8.0,14.0,espn:DraftKings,0
 401882781,esp.1,2026,2026-12-06T13:00Z,pre,STATUS_SCHEDULED,0,0,97,Osasuna,OSA,3751,Elche,ELC,,,El Sadar,Pamplona,Spain,0,,,,,,,,,,,2.0,3.5,3.75,espn:DraftKings,0
-401882785,esp.1,2026,2026-12-06T15:15Z,pre,STATUS_SCHEDULED,0,0,93,Athletic Club,ATH,86,Real Madrid,RMA,,,San Mamés,Bilbao,Spain,0,,,,,,,,,,,5.25,4.7,1.5556,espn:DraftKings,0
+401882785,esp.1,2026,2026-12-06T15:15Z,pre,STATUS_SCHEDULED,0,0,93,Athletic Club,ATH,86,Real Madrid,RMA,,,San Mamés,Bilbao,Spain,0,,,,,,,,,,,5.25,4.8,1.5263,espn:DraftKings,0
 401882782,esp.1,2026,2026-12-06T17:30Z,pre,STATUS_SCHEDULED,0,0,2922,Getafe,GET,94,Valencia,VAL,,,Estadio Coliseum,Getafe,Spain,0,,,,,,,,,,,2.6,2.9,3.1,espn:DraftKings,0
-401882784,esp.1,2026,2026-12-06T20:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,244,Real Betis,BET,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.6061,4.4,5.0,espn:DraftKings,0
+401882784,esp.1,2026,2026-12-06T20:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,244,Real Betis,BET,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.5882,4.5,5.0,espn:DraftKings,0
 401882778,esp.1,2026,2026-12-07T20:00Z,pre,STATUS_SCHEDULED,0,0,243,Sevilla,SEV,99,Málaga,MCF,,,Ramón Sánchez Pizjuán Stadium,Sevilla,Spain,0,,,,,,,,,,,1.4444,4.6,7.0,espn:DraftKings,0
 401882849,esp.1,2026,2026-12-09T19:00Z,pre,STATUS_SCHEDULED,0,0,101,Rayo Vallecano,RAY,93,Athletic Club,ATH,,,Estadio de Vallecas,Madrid,Spain,0,,,,,,,,,,,3.05,3.25,2.4,espn:DraftKings,0
 401882773,esp.1,2026,2026-12-11T20:00Z,pre,STATUS_SCHEDULED,0,0,3751,Elche,ELC,243,Sevilla,SEV,,,Estadio Martínez Valero,Elche,Spain,0,,,,,,,,,,,3.3,3.35,2.2,espn:DraftKings,0

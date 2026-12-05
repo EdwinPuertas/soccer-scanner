@@ -94,5 +94,29 @@
    "motor_b": 0.2041,
    "ensamble": 0.203
   }
+ },
+ {
+  "date": "2026-12-04",
+  "retrained_at": "2026-12-05T17:50:43+00:00",
+  "new_results": 1,
+  "results": [
+   "Alavés 2-2 Espanyol"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 0,
+  "n_train_a": 767,
+  "n_train_b": 755,
+  "weights": {
+   "motor_a": 0.3828,
+   "motor_b": 0.3588,
+   "elo": 0.2584
+  },
+  "rps_oos": {
+   "frecuencias": 0.234,
+   "elo": 0.2035,
+   "motor_a": 0.2086,
+   "motor_b": 0.2041,
+   "ensamble": 0.203
+  }
  }
 ]

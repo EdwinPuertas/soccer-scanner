@@ -90,5 +90,29 @@
    "motor_b": 0.2146,
    "ensamble": 0.2119
   }
+ },
+ {
+  "date": "2026-12-04",
+  "retrained_at": "2026-12-05T17:50:45+00:00",
+  "new_results": 1,
+  "results": [
+   "Bayern Munich 1-0 SC Paderborn 07"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 618,
+  "n_train_b": 609,
+  "weights": {
+   "motor_a": 0.3352,
+   "motor_b": 0.3527,
+   "elo": 0.3121
+  },
+  "rps_oos": {
+   "frecuencias": 0.2315,
+   "elo": 0.2137,
+   "motor_a": 0.2129,
+   "motor_b": 0.2146,
+   "ensamble": 0.2119
+  }
  }
 ]
