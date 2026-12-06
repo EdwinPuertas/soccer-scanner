@@ -118,5 +118,32 @@
    "motor_b": 0.2041,
    "ensamble": 0.203
   }
+ },
+ {
+  "date": "2026-12-05",
+  "retrained_at": "2026-12-06T17:43:37+00:00",
+  "new_results": 4,
+  "results": [
+   "Racing Santander 1-2 Deportivo",
+   "Rayo Vallecano 2-1 Levante",
+   "Villarreal 3-1 Real Sociedad",
+   "Barcelona 4-1 Celta Vigo"
+  ],
+  "predicted_yesterday": 4,
+  "hits_ensemble": 3,
+  "n_train_a": 771,
+  "n_train_b": 759,
+  "weights": {
+   "motor_a": 0.3828,
+   "motor_b": 0.3588,
+   "elo": 0.2584
+  },
+  "rps_oos": {
+   "frecuencias": 0.234,
+   "elo": 0.2035,
+   "motor_a": 0.2086,
+   "motor_b": 0.2041,
+   "ensamble": 0.203
+  }
  }
 ]

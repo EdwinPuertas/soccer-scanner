@@ -114,5 +114,33 @@
    "motor_b": 0.2166,
    "ensamble": 0.2196
   }
+ },
+ {
+  "date": "2026-12-05",
+  "retrained_at": "2026-12-06T17:43:43+00:00",
+  "new_results": 5,
+  "results": [
+   "Lille 1-1 AJ Auxerre",
+   "Strasbourg 0-2 Lorient",
+   "Paris FC 0-0 Le Mans",
+   "AS Monaco 2-1 Angers",
+   "Lens 0-1 Le Havre AC"
+  ],
+  "predicted_yesterday": 5,
+  "hits_ensemble": 1,
+  "n_train_a": 618,
+  "n_train_b": 609,
+  "weights": {
+   "motor_a": 0.3981,
+   "motor_b": 0.2852,
+   "elo": 0.3167
+  },
+  "rps_oos": {
+   "frecuencias": 0.2369,
+   "elo": 0.2199,
+   "motor_a": 0.2259,
+   "motor_b": 0.2166,
+   "ensamble": 0.2196
+  }
  }
 ]

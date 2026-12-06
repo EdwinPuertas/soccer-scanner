@@ -115,5 +115,31 @@
    "motor_b": 0.1921,
    "ensamble": 0.1916
   }
+ },
+ {
+  "date": "2026-12-05",
+  "retrained_at": "2026-12-06T17:43:45+00:00",
+  "new_results": 3,
+  "results": [
+   "Monza 2-0 Como",
+   "Frosinone 4-4 Internazionale",
+   "Napoli 0-1 Lecce"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 0,
+  "n_train_a": 767,
+  "n_train_b": 757,
+  "weights": {
+   "motor_a": 0.0667,
+   "motor_b": 0.4931,
+   "elo": 0.4402
+  },
+  "rps_oos": {
+   "frecuencias": 0.2432,
+   "elo": 0.1882,
+   "motor_a": 0.199,
+   "motor_b": 0.1921,
+   "ensamble": 0.1916
+  }
  }
 ]

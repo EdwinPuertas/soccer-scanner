@@ -769,8 +769,8 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882777,esp.1,2026,2026-12-05T17:30Z,post,STATUS_FULL_TIME,1,1,102,Villarreal,VIL,89,Real Sociedad,RSO,3,1,Estadio de la Cerámica,Villarreal,Spain,0,19.0,12.0,7.0,2.0,51.1,48.9,,,4-4-2,4-1-4-1,2.0,4.0,3.4,espn:DraftKings,1
 401882783,esp.1,2026,2026-12-05T20:00Z,post,STATUS_FULL_TIME,1,1,83,Barcelona,BAR,85,Celta Vigo,CEL,4,1,Spotify Camp Nou,Barcelona,Spain,0,21.0,8.0,6.0,5.0,63.9,36.1,,,4-3-3,3-4-3,1.1739,8.0,14.0,espn:DraftKings,1
 401882781,esp.1,2026,2026-12-06T13:00Z,post,STATUS_FULL_TIME,1,1,97,Osasuna,OSA,3751,Elche,ELC,2,0,El Sadar,Pamplona,Spain,0,11.0,15.0,4.0,4.0,28.6,71.4,,,4-2-3-1,4-3-3,2.0,3.45,3.85,espn:DraftKings,1
-401882785,esp.1,2026,2026-12-06T15:15Z,in,STATUS_FIRST_HALF,0,0,93,Athletic Club,ATH,86,Real Madrid,RMA,,,San Mamés,Bilbao,Spain,0,,,,,,,,,,,5.75,4.6,1.5263,espn:DraftKings,0
-401882782,esp.1,2026,2026-12-06T17:30Z,pre,STATUS_SCHEDULED,0,0,2922,Getafe,GET,94,Valencia,VAL,,,Estadio Coliseum,Getafe,Spain,0,,,,,,,,,,,2.75,2.9,3.0,espn:DraftKings,0
+401882785,esp.1,2026,2026-12-06T15:15Z,post,STATUS_FULL_TIME,1,1,93,Athletic Club,ATH,86,Real Madrid,RMA,1,1,San Mamés,Bilbao,Spain,0,18.0,9.0,5.0,3.0,59.3,40.7,,,4-2-3-1,4-2-3-1,5.75,4.6,1.5263,espn:DraftKings,1
+401882782,esp.1,2026,2026-12-06T17:30Z,in,STATUS_FIRST_HALF,0,0,2922,Getafe,GET,94,Valencia,VAL,,,Estadio Coliseum,Getafe,Spain,0,,,,,,,,,,,2.7,2.85,3.1,espn:DraftKings,0
 401882784,esp.1,2026,2026-12-06T20:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,244,Real Betis,BET,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.5128,4.5,6.0,espn:DraftKings,0
 401882778,esp.1,2026,2026-12-07T20:00Z,pre,STATUS_SCHEDULED,0,0,243,Sevilla,SEV,99,Málaga,MCF,,,Ramón Sánchez Pizjuán Stadium,Sevilla,Spain,0,,,,,,,,,,,1.4444,4.6,7.0,espn:DraftKings,0
 401882849,esp.1,2026,2026-12-09T19:00Z,pre,STATUS_SCHEDULED,0,0,101,Rayo Vallecano,RAY,93,Athletic Club,ATH,,,Estadio de Vallecas,Madrid,Spain,0,,,,,,,,,,,3.05,3.25,2.4,espn:DraftKings,0

@@ -128,5 +128,35 @@
    "motor_b": 0.2091,
    "ensamble": 0.2084
   }
+ },
+ {
+  "date": "2026-12-05",
+  "retrained_at": "2026-12-06T17:43:43+00:00",
+  "new_results": 7,
+  "results": [
+   "Chelsea 3-0 Liverpool",
+   "Leeds United 2-1 Ipswich Town",
+   "Aston Villa 3-3 Crystal Palace",
+   "AFC Bournemouth 0-2 Hull City",
+   "Manchester United 3-1 Coventry City",
+   "Nottingham Forest 0-0 Brighton & Hove Albion",
+   "Brentford 1-1 Manchester City"
+  ],
+  "predicted_yesterday": 7,
+  "hits_ensemble": 2,
+  "n_train_a": 779,
+  "n_train_b": 759,
+  "weights": {
+   "motor_a": 0.2403,
+   "motor_b": 0.693,
+   "elo": 0.0667
+  },
+  "rps_oos": {
+   "frecuencias": 0.2248,
+   "elo": 0.2067,
+   "motor_a": 0.2154,
+   "motor_b": 0.2091,
+   "ensamble": 0.2084
+  }
  }
 ]

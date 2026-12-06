@@ -116,5 +116,30 @@
    "motor_b": 0.1952,
    "ensamble": 0.1949
   }
+ },
+ {
+  "date": "2026-12-05",
+  "retrained_at": "2026-12-06T17:43:46+00:00",
+  "new_results": 2,
+  "results": [
+   "Deportivo Cali 2-2 América de Cali",
+   "Atlético Bucaramanga 1-0 Millonarios"
+  ],
+  "predicted_yesterday": 2,
+  "hits_ensemble": 1,
+  "n_train_a": 878,
+  "n_train_b": 868,
+  "weights": {
+   "motor_a": 0.2317,
+   "motor_b": 0.7016,
+   "elo": 0.0667
+  },
+  "rps_oos": {
+   "frecuencias": 0.2121,
+   "elo": 0.1955,
+   "motor_a": 0.1976,
+   "motor_b": 0.1952,
+   "ensamble": 0.1949
+  }
  }
 ]

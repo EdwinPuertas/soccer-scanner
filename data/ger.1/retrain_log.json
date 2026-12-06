@@ -114,5 +114,34 @@
    "motor_b": 0.2146,
    "ensamble": 0.2119
   }
+ },
+ {
+  "date": "2026-12-05",
+  "retrained_at": "2026-12-06T17:43:42+00:00",
+  "new_results": 6,
+  "results": [
+   "1. FC Union Berlin 1-2 Hamburg SV",
+   "FC Augsburg 2-0 FC Cologne",
+   "SC Freiburg 1-1 TSG Hoffenheim",
+   "Bayer Leverkusen 3-1 Borussia Mönchengladbach",
+   "RB Leipzig 1-3 Mainz",
+   "Eintracht Frankfurt 2-1 Werder Bremen"
+  ],
+  "predicted_yesterday": 6,
+  "hits_ensemble": 3,
+  "n_train_a": 620,
+  "n_train_b": 611,
+  "weights": {
+   "motor_a": 0.3352,
+   "motor_b": 0.3527,
+   "elo": 0.3121
+  },
+  "rps_oos": {
+   "frecuencias": 0.2315,
+   "elo": 0.2137,
+   "motor_a": 0.2129,
+   "motor_b": 0.2146,
+   "ensamble": 0.2119
+  }
  }
 ]
