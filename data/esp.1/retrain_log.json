@@ -145,5 +145,32 @@
    "motor_b": 0.2041,
    "ensamble": 0.203
   }
+ },
+ {
+  "date": "2026-12-06",
+  "retrained_at": "2026-12-07T22:38:11+00:00",
+  "new_results": 4,
+  "results": [
+   "Osasuna 2-0 Elche",
+   "Athletic Club 1-1 Real Madrid",
+   "Getafe 0-3 Valencia",
+   "Atlético Madrid 5-6 Real Betis"
+  ],
+  "predicted_yesterday": 4,
+  "hits_ensemble": 1,
+  "n_train_a": 774,
+  "n_train_b": 757,
+  "weights": {
+   "motor_a": 0.3454,
+   "motor_b": 0.3983,
+   "elo": 0.2563
+  },
+  "rps_oos": {
+   "frecuencias": 0.2336,
+   "elo": 0.197,
+   "motor_a": 0.2059,
+   "motor_b": 0.1973,
+   "ensamble": 0.1981
+  }
  }
 ]

@@ -136,5 +136,31 @@
    "motor_b": 0.2229,
    "ensamble": 0.222
   }
+ },
+ {
+  "date": "2026-12-06",
+  "retrained_at": "2026-12-07T22:38:06+00:00",
+  "new_results": 3,
+  "results": [
+   "Charlotte FC 3-1 FC Cincinnati",
+   "FC Dallas 0-2 St. Louis CITY SC",
+   "Vancouver Whitecaps 4-2 San Jose Earthquakes"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 2,
+  "n_train_a": 1071,
+  "n_train_b": 1068,
+  "weights": {
+   "motor_a": 0.1811,
+   "motor_b": 0.2977,
+   "elo": 0.5211
+  },
+  "rps_oos": {
+   "frecuencias": 0.2288,
+   "elo": 0.221,
+   "motor_a": 0.2271,
+   "motor_b": 0.2224,
+   "ensamble": 0.222
+  }
  }
 ]

@@ -141,5 +141,32 @@
    "motor_b": 0.1921,
    "ensamble": 0.1916
   }
+ },
+ {
+  "date": "2026-12-06",
+  "retrained_at": "2026-12-07T22:38:02+00:00",
+  "new_results": 4,
+  "results": [
+   "Genoa 2-2 Torino",
+   "Lazio 2-2 Atalanta",
+   "Juventus 4-0 Udinese",
+   "AC Milan 1-0 Parma"
+  ],
+  "predicted_yesterday": 4,
+  "hits_ensemble": 2,
+  "n_train_a": 771,
+  "n_train_b": 757,
+  "weights": {
+   "motor_a": 0.1331,
+   "motor_b": 0.4356,
+   "elo": 0.4313
+  },
+  "rps_oos": {
+   "frecuencias": 0.2403,
+   "elo": 0.1976,
+   "motor_a": 0.2029,
+   "motor_b": 0.1987,
+   "ensamble": 0.1978
+  }
  }
 ]

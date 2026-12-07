@@ -142,5 +142,31 @@
    "motor_b": 0.2166,
    "ensamble": 0.2196
   }
+ },
+ {
+  "date": "2026-12-06",
+  "retrained_at": "2026-12-07T22:38:00+00:00",
+  "new_results": 3,
+  "results": [
+   "Troyes 1-2 Lyon",
+   "Stade Rennais 4-3 Brest",
+   "Marseille 1-0 Nice"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 3,
+  "n_train_a": 620,
+  "n_train_b": 606,
+  "weights": {
+   "motor_a": 0.3803,
+   "motor_b": 0.3664,
+   "elo": 0.2533
+  },
+  "rps_oos": {
+   "frecuencias": 0.2393,
+   "elo": 0.2167,
+   "motor_a": 0.226,
+   "motor_b": 0.2149,
+   "ensamble": 0.2183
+  }
  }
 ]

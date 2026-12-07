@@ -158,5 +158,31 @@
    "motor_b": 0.2091,
    "ensamble": 0.2084
   }
+ },
+ {
+  "date": "2026-12-06",
+  "retrained_at": "2026-12-07T22:38:06+00:00",
+  "new_results": 3,
+  "results": [
+   "Newcastle United 0-1 Sunderland",
+   "Everton 2-2 Fulham",
+   "Tottenham Hotspur 1-1 Arsenal"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 0,
+  "n_train_a": 780,
+  "n_train_b": 756,
+  "weights": {
+   "motor_a": 0.2559,
+   "motor_b": 0.6774,
+   "elo": 0.0667
+  },
+  "rps_oos": {
+   "frecuencias": 0.2224,
+   "elo": 0.2082,
+   "motor_a": 0.2141,
+   "motor_b": 0.2078,
+   "ensamble": 0.2073
+  }
  }
 ]

@@ -143,5 +143,30 @@
    "motor_b": 0.2146,
    "ensamble": 0.2119
   }
+ },
+ {
+  "date": "2026-12-06",
+  "retrained_at": "2026-12-07T22:38:06+00:00",
+  "new_results": 2,
+  "results": [
+   "Schalke 04 0-1 Borussia Dortmund",
+   "SV Elversberg 5-2 VfB Stuttgart"
+  ],
+  "predicted_yesterday": 2,
+  "hits_ensemble": 1,
+  "n_train_a": 621,
+  "n_train_b": 605,
+  "weights": {
+   "motor_a": 0.3568,
+   "motor_b": 0.3637,
+   "elo": 0.2795
+  },
+  "rps_oos": {
+   "frecuencias": 0.2328,
+   "elo": 0.2182,
+   "motor_a": 0.2188,
+   "motor_b": 0.2189,
+   "ensamble": 0.2161
+  }
  }
 ]
