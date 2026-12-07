@@ -772,7 +772,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882785,esp.1,2026,2026-12-06T15:15Z,post,STATUS_FULL_TIME,1,1,93,Athletic Club,ATH,86,Real Madrid,RMA,1,1,San Mamés,Bilbao,Spain,0,18.0,9.0,5.0,3.0,59.3,40.7,,,4-2-3-1,4-2-3-1,5.75,4.6,1.5263,espn:DraftKings,1
 401882782,esp.1,2026,2026-12-06T17:30Z,post,STATUS_FULL_TIME,1,1,2922,Getafe,GET,94,Valencia,VAL,0,3,Estadio Coliseum,Getafe,Spain,0,19.0,5.0,4.0,3.0,59.5,40.5,,,3-5-2,4-4-2,2.7,2.85,3.1,espn:DraftKings,1
 401882784,esp.1,2026,2026-12-06T20:00Z,post,STATUS_FULL_TIME,1,1,1068,Atlético Madrid,ATM,244,Real Betis,BET,5,6,Riyadh Air Metropolitano,Madrid,Spain,0,15.0,13.0,7.0,9.0,60.6,39.4,,,4-4-2,4-2-3-1,1.5128,4.5,6.0,espn:DraftKings,1
-401882778,esp.1,2026,2026-12-07T20:00Z,pre,STATUS_SCHEDULED,0,0,243,Sevilla,SEV,99,Málaga,MCF,,,Ramón Sánchez Pizjuán Stadium,Sevilla,Spain,0,,,,,,,,,,,1.4545,4.6,7.0,espn:DraftKings,0
+401882778,esp.1,2026,2026-12-07T20:00Z,pre,STATUS_SCHEDULED,0,0,243,Sevilla,SEV,99,Málaga,MCF,,,Ramón Sánchez Pizjuán Stadium,Sevilla,Spain,0,,,,,,,,,,,1.4167,4.7,8.0,espn:DraftKings,0
 401882849,esp.1,2026,2026-12-09T19:00Z,pre,STATUS_SCHEDULED,0,0,101,Rayo Vallecano,RAY,93,Athletic Club,ATH,,,Estadio de Vallecas,Madrid,Spain,0,,,,,,,,,,,3.05,3.25,2.4,espn:DraftKings,0
 401882773,esp.1,2026,2026-12-11T20:00Z,pre,STATUS_SCHEDULED,0,0,3751,Elche,ELC,243,Sevilla,SEV,,,Estadio Martínez Valero,Elche,Spain,0,,,,,,,,,,,3.3,3.35,2.2,espn:DraftKings,0
 401882771,esp.1,2026,2026-12-12T13:00Z,pre,STATUS_SCHEDULED,0,0,1538,Levante,LEV,96,Alavés,ALA,,,Estadi Ciutat de València,Manises,Spain,0,,,,,,,,,,,2.55,3.35,2.7,espn:DraftKings,0
