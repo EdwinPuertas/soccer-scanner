@@ -388,10 +388,10 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401915371,uefa.champions,2026,2026-12-08T20:00Z,pre,STATUS_SCHEDULED,0,0,360,Manchester United,MAN,11420,RB Leipzig,RBL,,,Old Trafford,Manchester,England,0,,,,,,,,,,,2.0,4.2,3.2,espn:DraftKings,0
 401915282,uefa.champions,2026,2026-12-09T17:45Z,pre,STATUS_SCHEDULED,0,0,521,Slovan Bratislava,SLB,493,Shakhtar Donetsk,SHK,,,Národny Futbalovy Stadión,Bratislava,Slovakia,0,,,,,,,,,,,5.0,4.2,1.6452,espn:DraftKings,0
 401915283,uefa.champions,2026,2026-12-09T17:45Z,pre,STATUS_SCHEDULED,0,0,244,Real Betis,BET,2572,Como,COMO,,,Estadio La Cartuja,Sevilla,Spain,0,,,,,,,,,,,2.7,3.8,2.45,espn:DraftKings,0
-401915281,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,4411,LASK Linz,LAS,436,Fenerbahce,FEN,,,Raiffeisen Arena (Linz),Linz,Austria,0,,,,,,,,,,,2.75,3.8,2.35,espn:DraftKings,0
+401915281,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,4411,LASK Linz,LAS,436,Fenerbahce,FEN,,,Raiffeisen Arena (Linz),Linz,Austria,0,,,,,,,,,,,2.85,3.75,2.35,espn:DraftKings,0
 401915365,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,134,VfB Stuttgart,VFB,166,Lille,LILL,,,MHPArena,Stuttgart,Germany,0,,,,,,,,,,,1.8,4.2,4.0,espn:DraftKings,0
 401915366,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,148,PSV Eindhoven,PSV,1068,Atlético Madrid,ATM,,,Philips Stadion,Eindhoven,Netherlands,0,,,,,,,,,,,3.35,4.2,1.9524,espn:DraftKings,0
 401915367,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,359,Arsenal,ARS,86,Real Madrid,RMA,,,Emirates Stadium,London,England,0,,,,,,,,,,,2.25,3.95,2.9,espn:DraftKings,0
 401915368,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,124,Borussia Dortmund,DOR,110,Internazionale,INT,,,Signal Iduna Park,Aue,Germany,0,,,,,,,,,,,2.5,3.9,2.6,espn:DraftKings,0
-401915369,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,437,FC Porto,FCP,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.5128,4.8,5.75,espn:DraftKings,0
+401915369,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,437,FC Porto,FCP,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.4878,4.8,6.0,espn:DraftKings,0
 401915370,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,175,Lens,RCL,2980,Bodo/Glimt,BODO,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,2.3,3.95,2.75,espn:DraftKings,0

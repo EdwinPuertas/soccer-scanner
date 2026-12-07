@@ -783,3 +783,4 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882774,esp.1,2026,2026-12-13T15:15Z,pre,STATUS_SCHEDULED,0,0,90,Deportivo,DEP,93,Athletic Club,ATH,,,Riazor,La Coruña,Spain,0,,,,,,,,,,,3.15,3.4,2.25,espn:DraftKings,0
 401882768,esp.1,2026,2026-12-13T17:30Z,pre,STATUS_SCHEDULED,0,0,89,Real Sociedad,RSO,2922,Getafe,GET,,,Reale Arena,San Sebastian,Spain,0,,,,,,,,,,,1.5882,4.1,5.5,espn:DraftKings,0
 401882769,esp.1,2026,2026-12-13T20:00Z,pre,STATUS_SCHEDULED,0,0,86,Real Madrid,RMA,97,Osasuna,OSA,,,Santiago Bernabéu,Madrid,Spain,0,,,,,,,,,,,1.1429,9.0,14.0,espn:DraftKings,0
+401882772,esp.1,2026,2026-12-14T20:00Z,pre,STATUS_SCHEDULED,0,0,88,Espanyol,ESP,85,Celta Vigo,CEL,,,RCDE Stadium,Barcelona,Spain,0,,,,,,,,,,,2.6,3.2,2.8,espn:DraftKings,0
