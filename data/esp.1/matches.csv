@@ -777,7 +777,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882773,esp.1,2026,2026-12-11T20:00Z,pre,STATUS_SCHEDULED,0,0,3751,Elche,ELC,243,Sevilla,SEV,,,Estadio Martínez Valero,Elche,Spain,0,,,,,,,,,,,3.45,3.35,2.1,espn:DraftKings,0
 401882771,esp.1,2026,2026-12-12T13:00Z,pre,STATUS_SCHEDULED,0,0,1538,Levante,LEV,96,Alavés,ALA,,,Estadi Ciutat de València,Manises,Spain,0,,,,,,,,,,,2.55,3.35,2.7,espn:DraftKings,0
 401882767,esp.1,2026,2026-12-12T15:15Z,pre,STATUS_SCHEDULED,0,0,102,Villarreal,VIL,101,Rayo Vallecano,RAY,,,Estadio de la Cerámica,Villarreal,Spain,0,,,,,,,,,,,1.6452,4.2,4.7,espn:DraftKings,0
-401882770,esp.1,2026,2026-12-12T17:30Z,pre,STATUS_SCHEDULED,0,0,99,Málaga,MCF,83,Barcelona,BAR,,,La Rosaleda,Malaga,Spain,0,,,,,,,,,,,12.0,9.0,1.1538,espn:DraftKings,0
+401882770,esp.1,2026,2026-12-12T17:30Z,pre,STATUS_SCHEDULED,0,0,99,Málaga,MCF,83,Barcelona,BAR,,,La Rosaleda,Malaga,Spain,0,,,,,,,,,,,13.0,9.5,1.1429,espn:DraftKings,0
 401882775,esp.1,2026,2026-12-12T20:00Z,pre,STATUS_SCHEDULED,0,0,244,Real Betis,BET,87,Racing Santander,RAC,,,Estadio La Cartuja,Sevilla,Spain,0,,,,,,,,,,,1.3922,5.5,6.5,espn:DraftKings,0
 401882776,esp.1,2026,2026-12-13T13:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,94,Valencia,VAL,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.3226,5.5,8.5,espn:DraftKings,0
 401882774,esp.1,2026,2026-12-13T15:15Z,pre,STATUS_SCHEDULED,0,0,90,Deportivo,DEP,93,Athletic Club,ATH,,,Riazor,La Coruña,Spain,0,,,,,,,,,,,3.15,3.4,2.25,espn:DraftKings,0
