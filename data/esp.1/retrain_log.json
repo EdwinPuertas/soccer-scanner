@@ -172,5 +172,29 @@
    "motor_b": 0.1973,
    "ensamble": 0.1981
   }
+ },
+ {
+  "date": "2026-12-07",
+  "retrained_at": "2026-12-08T21:14:20+00:00",
+  "new_results": 1,
+  "results": [
+   "Sevilla 6-1 Málaga"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 774,
+  "n_train_b": 753,
+  "weights": {
+   "motor_a": 0.3414,
+   "motor_b": 0.4006,
+   "elo": 0.258
+  },
+  "rps_oos": {
+   "frecuencias": 0.2336,
+   "elo": 0.197,
+   "motor_a": 0.2061,
+   "motor_b": 0.1973,
+   "ensamble": 0.1982
+  }
  }
 ]

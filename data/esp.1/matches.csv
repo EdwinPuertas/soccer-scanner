@@ -774,7 +774,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882784,esp.1,2026,2026-12-06T20:00Z,post,STATUS_FULL_TIME,1,1,1068,Atlético Madrid,ATM,244,Real Betis,BET,5,6,Riyadh Air Metropolitano,Madrid,Spain,0,15.0,13.0,7.0,9.0,60.6,39.4,,,4-4-2,4-2-3-1,1.5128,4.5,6.0,espn:DraftKings,1
 401882778,esp.1,2026,2026-12-07T20:00Z,post,STATUS_FULL_TIME,1,1,243,Sevilla,SEV,99,Málaga,MCF,6,1,Ramón Sánchez Pizjuán Stadium,Sevilla,Spain,0,17.0,9.0,9.0,1.0,50.9,49.1,,,4-2-3-1,3-5-2,1.4167,4.7,8.0,espn:DraftKings,1
 401882849,esp.1,2026,2026-12-09T19:00Z,pre,STATUS_SCHEDULED,0,0,101,Rayo Vallecano,RAY,93,Athletic Club,ATH,,,Estadio de Vallecas,Madrid,Spain,0,,,,,,,,,,,3.05,3.25,2.4,espn:DraftKings,0
-401882773,esp.1,2026,2026-12-11T20:00Z,pre,STATUS_SCHEDULED,0,0,3751,Elche,ELC,243,Sevilla,SEV,,,Estadio Martínez Valero,Elche,Spain,0,,,,,,,,,,,3.55,3.45,2.05,espn:DraftKings,0
+401882773,esp.1,2026,2026-12-11T20:00Z,pre,STATUS_SCHEDULED,0,0,3751,Elche,ELC,243,Sevilla,SEV,,,Estadio Martínez Valero,Elche,Spain,0,,,,,,,,,,,3.6,3.45,2.1,espn:DraftKings,0
 401882771,esp.1,2026,2026-12-12T13:00Z,pre,STATUS_SCHEDULED,0,0,1538,Levante,LEV,96,Alavés,ALA,,,Estadi Ciutat de València,Manises,Spain,0,,,,,,,,,,,2.65,3.35,2.65,espn:DraftKings,0
 401882767,esp.1,2026,2026-12-12T15:15Z,pre,STATUS_SCHEDULED,0,0,102,Villarreal,VIL,101,Rayo Vallecano,RAY,,,Estadio de la Cerámica,Villarreal,Spain,0,,,,,,,,,,,1.6452,4.2,4.7,espn:DraftKings,0
 401882770,esp.1,2026,2026-12-12T17:30Z,pre,STATUS_SCHEDULED,0,0,99,Málaga,MCF,83,Barcelona,BAR,,,La Rosaleda,Malaga,Spain,0,,,,,,,,,,,13.0,9.5,1.1429,espn:DraftKings,0

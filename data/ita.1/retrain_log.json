@@ -168,5 +168,30 @@
    "motor_b": 0.1987,
    "ensamble": 0.1978
   }
+ },
+ {
+  "date": "2026-12-07",
+  "retrained_at": "2026-12-08T21:14:32+00:00",
+  "new_results": 2,
+  "results": [
+   "Venezia 2-1 Sassuolo",
+   "Fiorentina 3-1 Cagliari"
+  ],
+  "predicted_yesterday": 2,
+  "hits_ensemble": 1,
+  "n_train_a": 771,
+  "n_train_b": 753,
+  "weights": {
+   "motor_a": 0.1131,
+   "motor_b": 0.459,
+   "elo": 0.4279
+  },
+  "rps_oos": {
+   "frecuencias": 0.2403,
+   "elo": 0.1976,
+   "motor_a": 0.2034,
+   "motor_b": 0.1987,
+   "ensamble": 0.1978
+  }
  }
 ]
