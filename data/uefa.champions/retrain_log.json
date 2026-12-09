@@ -174,5 +174,37 @@
    "motor_b": 0.2025,
    "ensamble": 0.208
   }
+ },
+ {
+  "date": "2026-12-08",
+  "retrained_at": "2026-12-09T23:58:36+00:00",
+  "new_results": 9,
+  "results": [
+   "Viking FK 3-2 Feyenoord Rotterdam",
+   "Villarreal 4-2 Sabah FK",
+   "Bayern Munich 3-5 Slavia Prague",
+   "Barcelona 2-1 Manchester City",
+   "Aston Villa 1-1 Paris Saint-Germain",
+   "Napoli 2-1 Club Brugge",
+   "AS Roma 0-0 Sporting CP",
+   "AEK Athens 3-3 Galatasaray",
+   "Manchester United 1-1 RB Leipzig"
+  ],
+  "predicted_yesterday": 9,
+  "hits_ensemble": 4,
+  "n_train_a": 3956,
+  "n_train_b": 3850,
+  "weights": {
+   "motor_a": 0.4037,
+   "motor_b": 0.5138,
+   "elo": 0.0825
+  },
+  "rps_oos": {
+   "frecuencias": 0.2409,
+   "elo": 0.2112,
+   "motor_a": 0.2092,
+   "motor_b": 0.2025,
+   "ensamble": 0.208
+  }
  }
 ]
