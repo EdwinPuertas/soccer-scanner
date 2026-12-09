@@ -386,12 +386,12 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401915288,uefa.champions,2026,2026-12-08T20:00Z,post,STATUS_FULL_TIME,1,1,104,AS Roma,ROMA,2250,Sporting CP,SCP,0,0,Olimpico,Roma,Italy,0,13.0,13.0,3.0,4.0,57.2,42.8,,,3-4-2-1,3-4-2-1,1.4348,5.0,6.5,espn:DraftKings,1
 401915289,uefa.champions,2026,2026-12-08T20:00Z,post,STATUS_FULL_TIME,1,1,887,AEK Athens,AEK,432,Galatasaray,GAL,3,3,OPAP Arena,Athens,Greece,0,14.0,23.0,5.0,6.0,48.4,51.6,,,4-4-1-1,4-2-3-1,2.55,3.45,2.75,espn:DraftKings,1
 401915371,uefa.champions,2026,2026-12-08T20:00Z,post,STATUS_FULL_TIME,1,1,360,Manchester United,MAN,11420,RB Leipzig,RBL,1,1,Old Trafford,Manchester,England,0,8.0,28.0,5.0,7.0,51.4,48.6,,,4-2-3-1,4-2-3-1,2.05,4.1,3.2,espn:DraftKings,1
-401915282,uefa.champions,2026,2026-12-09T17:45Z,pre,STATUS_SCHEDULED,0,0,521,Slovan Bratislava,SLB,493,Shakhtar Donetsk,SHK,,,Národny Futbalovy Stadión,Bratislava,Slovakia,0,,,,,,,,,,,4.9,4.1,1.6667,espn:DraftKings,0
-401915283,uefa.champions,2026,2026-12-09T17:45Z,pre,STATUS_SCHEDULED,0,0,244,Real Betis,BET,2572,Como,COMO,,,Estadio La Cartuja,Sevilla,Spain,0,,,,,,,,,,,2.5,3.85,2.55,espn:DraftKings,0
-401915281,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,4411,LASK Linz,LAS,436,Fenerbahce,FEN,,,Raiffeisen Arena (Linz),Linz,Austria,0,,,,,,,,,,,2.85,3.75,2.35,espn:DraftKings,0
-401915365,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,134,VfB Stuttgart,VFB,166,Lille,LILL,,,MHPArena,Stuttgart,Germany,0,,,,,,,,,,,1.9524,3.95,3.55,espn:DraftKings,0
-401915366,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,148,PSV Eindhoven,PSV,1068,Atlético Madrid,ATM,,,Philips Stadion,Eindhoven,Netherlands,0,,,,,,,,,,,3.6,4.1,1.9091,espn:DraftKings,0
-401915367,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,359,Arsenal,ARS,86,Real Madrid,RMA,,,Emirates Stadium,London,England,0,,,,,,,,,,,2.3,3.7,2.9,espn:DraftKings,0
-401915368,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,124,Borussia Dortmund,DOR,110,Internazionale,INT,,,Signal Iduna Park,Aue,Germany,0,,,,,,,,,,,2.5,3.85,2.6,espn:DraftKings,0
-401915369,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,437,FC Porto,FCP,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.4878,4.6,6.0,espn:DraftKings,0
-401915370,uefa.champions,2026,2026-12-09T20:00Z,pre,STATUS_SCHEDULED,0,0,175,Lens,RCL,2980,Bodo/Glimt,BODO,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,2.4,3.9,2.65,espn:DraftKings,0
+401915282,uefa.champions,2026,2026-12-09T17:45Z,post,STATUS_FULL_TIME,1,1,521,Slovan Bratislava,SLB,493,Shakhtar Donetsk,SHK,0,3,Národny Futbalovy Stadión,Bratislava,Slovakia,0,8.0,20.0,1.0,7.0,30.6,69.4,,,4-2-3-1,4-1-4-1,4.9,4.1,1.6667,espn:DraftKings,1
+401915283,uefa.champions,2026,2026-12-09T17:45Z,post,STATUS_FULL_TIME,1,1,244,Real Betis,BET,2572,Como,COMO,0,0,Estadio La Cartuja,Sevilla,Spain,0,10.0,14.0,0.0,3.0,43.5,56.5,,,4-2-3-1,4-2-3-1,2.5,3.85,2.55,espn:DraftKings,1
+401915281,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,4411,LASK Linz,LAS,436,Fenerbahce,FEN,,,Raiffeisen Arena (Linz),Linz,Austria,0,,,,,,,,,,,3.1,3.75,2.2,espn:DraftKings,0
+401915365,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,134,VfB Stuttgart,VFB,166,Lille,LILL,,,MHPArena,Stuttgart,Germany,0,,,,,,,,,,,2.0,3.8,3.55,espn:DraftKings,0
+401915366,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,148,PSV Eindhoven,PSV,1068,Atlético Madrid,ATM,,,Philips Stadion,Eindhoven,Netherlands,0,,,,,,,,,,,3.9,3.8,1.8696,espn:DraftKings,0
+401915367,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,359,Arsenal,ARS,86,Real Madrid,RMA,,,Emirates Stadium,London,England,0,,,,,,,,,,,2.3,3.95,2.8,espn:DraftKings,0
+401915368,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,124,Borussia Dortmund,DOR,110,Internazionale,INT,,,Signal Iduna Park,Aue,Germany,0,,,,,,,,,,,2.95,3.75,2.25,espn:DraftKings,0
+401915369,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,364,Liverpool,LIV,437,FC Porto,FCP,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.6667,4.1,5.0,espn:DraftKings,0
+401915370,uefa.champions,2026,2026-12-09T20:00Z,in,STATUS_FIRST_HALF,0,0,175,Lens,RCL,2980,Bodo/Glimt,BODO,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,2.35,3.75,2.8,espn:DraftKings,0
