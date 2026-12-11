@@ -206,5 +206,37 @@
    "motor_b": 0.2025,
    "ensamble": 0.208
   }
+ },
+ {
+  "date": "2026-12-09",
+  "retrained_at": "2026-12-11T02:27:48+00:00",
+  "new_results": 9,
+  "results": [
+   "Slovan Bratislava 0-3 Shakhtar Donetsk",
+   "Real Betis 0-0 Como",
+   "LASK Linz 2-2 Fenerbahce",
+   "VfB Stuttgart 0-1 Lille",
+   "PSV Eindhoven 1-1 Atlético Madrid",
+   "Arsenal 2-4 Real Madrid",
+   "Borussia Dortmund 2-1 Internazionale",
+   "Liverpool 1-2 FC Porto",
+   "Lens 4-0 Bodo/Glimt"
+  ],
+  "predicted_yesterday": 9,
+  "hits_ensemble": 3,
+  "n_train_a": 3956,
+  "n_train_b": 3841,
+  "weights": {
+   "motor_a": 0.4037,
+   "motor_b": 0.5138,
+   "elo": 0.0825
+  },
+  "rps_oos": {
+   "frecuencias": 0.2409,
+   "elo": 0.2112,
+   "motor_a": 0.2092,
+   "motor_b": 0.2025,
+   "ensamble": 0.208
+  }
  }
 ]

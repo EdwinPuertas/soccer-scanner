@@ -780,3 +780,5 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401875028,ita.1,2026,2026-12-13T19:45Z,pre,STATUS_SCHEDULED,0,0,114,Napoli,NAP,103,AC Milan,MIL,,,Stadio Diego Armando Maradona,Napoli,Italy,0,,,,,,,,,,,2.25,3.35,2.95,espn:DraftKings,0
 401875032,ita.1,2026,2026-12-14T17:30Z,pre,STATUS_SCHEDULED,0,0,105,Atalanta,ATA,3263,Genoa,GEN,,,New Balance Arena,Bergamo,Italy,0,,,,,,,,,,,1.7692,3.7,3.9,espn:DraftKings,0
 401874783,ita.1,2026,2026-12-14T19:45Z,pre,STATUS_SCHEDULED,0,0,111,Juventus,JUV,4007,Monza,MON,,,Allianz Stadium,Torino,Italy,0,,,,,,,,,,,1.3774,4.6,6.5,espn:DraftKings,0
+401875016,ita.1,2026,2026-12-18T17:30Z,pre,STATUS_SCHEDULED,0,0,4057,Frosinone,FRO,112,Lazio,LAZ,,,Stadio Benito Stirpe,Frosinone,Italy,0,,,,,,,,,,,2.6,3.65,2.3,espn:DraftKings,0
+401874996,ita.1,2026,2026-12-18T19:45Z,pre,STATUS_SCHEDULED,0,0,113,Lecce,LEC,110,Internazionale,INT,,,Via Del Mare,Lecce,Italy,0,,,,,,,,,,,7.5,5.5,1.2941,espn:DraftKings,0

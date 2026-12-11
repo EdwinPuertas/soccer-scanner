@@ -218,5 +218,29 @@
    "motor_b": 0.1973,
    "ensamble": 0.1985
   }
+ },
+ {
+  "date": "2026-12-09",
+  "retrained_at": "2026-12-11T02:26:29+00:00",
+  "new_results": 1,
+  "results": [
+   "Rayo Vallecano 0-5 Athletic Club"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 0,
+  "n_train_a": 775,
+  "n_train_b": 753,
+  "weights": {
+   "motor_a": 0.3305,
+   "motor_b": 0.4094,
+   "elo": 0.2601
+  },
+  "rps_oos": {
+   "frecuencias": 0.2336,
+   "elo": 0.197,
+   "motor_a": 0.2067,
+   "motor_b": 0.1973,
+   "ensamble": 0.1985
+  }
  }
 ]

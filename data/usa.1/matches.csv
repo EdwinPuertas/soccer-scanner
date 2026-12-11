@@ -1089,3 +1089,4 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401937447,usa.1,2026,2026-12-06T23:30Z,post,STATUS_FULL_TIME,1,1,9727,Vancouver Whitecaps,VAN,191,San Jose Earthquakes,SJ,4,2,BC Place,Vancouver,Canada,0,15.0,9.0,7.0,4.0,60.8,39.2,,,4-2-3-1,4-3-3,1.3571,5.0,7.0,espn:DraftKings,1
 401938766,usa.1,2026,2026-12-12T23:30Z,pre,STATUS_SCHEDULED,0,0,189,New England Revolution,NE,21300,Charlotte FC,CLT,,,Gillette Stadium,"Foxborough, Massachusetts",USA,0,,,,,,,,,,,2.05,3.45,3.35,espn:DraftKings,0
 401938810,usa.1,2026,2026-12-13T02:00Z,pre,STATUS_SCHEDULED,0,0,9727,Vancouver Whitecaps,VAN,21812,St. Louis CITY SC,STL,,,BC Place,Vancouver,Canada,0,,,,,,,,,,,1.5405,4.3,5.0,espn:DraftKings,0
+401938809,usa.1,2026,2026-12-18T20:00Z,pre,STATUS_SCHEDULED,0,0,131556,TBD Home,TBD Home,131554,TBD Away,TBD Away,,,,,,0,,,,,,,,,,,,,,,0
