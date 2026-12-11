@@ -770,15 +770,15 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401874995,ita.1,2026,2026-12-06T19:45Z,post,STATUS_FULL_TIME,1,1,103,AC Milan,MIL,115,Parma,PAR,1,0,San Siro,Milano,Italy,0,19.0,4.0,4.0,0.0,64.7,35.3,,,3-4-2-1,3-5-2,1.2632,5.5,9.5,espn:DraftKings,1
 401875011,ita.1,2026,2026-12-07T17:30Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,3997,Sassuolo,SAS,2,1,Stadio Pier Luigi Penzo,Venezia,Italy,0,30.0,10.0,8.0,3.0,65.5,34.5,,,3-5-2,4-3-3,2.2,3.3,3.1,espn:DraftKings,1
 401875107,ita.1,2026,2026-12-07T19:45Z,post,STATUS_FULL_TIME,1,1,109,Fiorentina,FIO,2925,Cagliari,CAG,3,1,Stadio Artemio Franchi,Firenze,Italy,0,27.0,5.0,11.0,3.0,56.4,43.6,,,4-3-3,4-3-2-1,1.6452,3.8,4.8,espn:DraftKings,1
-401874775,ita.1,2026,2026-12-11T19:45Z,pre,STATUS_SCHEDULED,0,0,118,Udinese,UDI,4057,Frosinone,FRO,,,Stadio Friuli,Udine,Italy,0,,,,,,,,,,,2.85,3.55,2.25,espn:DraftKings,0
-401874820,ita.1,2026,2026-12-12T14:00Z,pre,STATUS_SCHEDULED,0,0,2925,Cagliari,CAG,17530,Venezia,VEN,,,Unipol Domus,Cagliari,Italy,0,,,,,,,,,,,2.6,3.1,2.7,espn:DraftKings,0
-401874982,ita.1,2026,2026-12-12T17:00Z,pre,STATUS_SCHEDULED,0,0,113,Lecce,LEC,3997,Sassuolo,SAS,,,Via Del Mare,Lecce,Italy,0,,,,,,,,,,,2.5,3.35,2.6,espn:DraftKings,0
+401874775,ita.1,2026,2026-12-11T19:45Z,post,STATUS_FULL_TIME,1,1,118,Udinese,UDI,4057,Frosinone,FRO,2,3,Stadio Friuli,Udine,Italy,0,19.0,19.0,5.0,11.0,53.2,46.8,,,3-5-2,4-2-3-1,2.85,3.55,2.25,espn:DraftKings,1
+401874820,ita.1,2026,2026-12-12T14:00Z,pre,STATUS_SCHEDULED,0,0,2925,Cagliari,CAG,17530,Venezia,VEN,,,Unipol Domus,Cagliari,Italy,0,,,,,,,,,,,2.8,3.15,2.5,espn:DraftKings,0
+401874982,ita.1,2026,2026-12-12T17:00Z,pre,STATUS_SCHEDULED,0,0,113,Lecce,LEC,3997,Sassuolo,SAS,,,Via Del Mare,Lecce,Italy,0,,,,,,,,,,,2.6,3.3,2.55,espn:DraftKings,0
 401874821,ita.1,2026,2026-12-12T19:45Z,pre,STATUS_SCHEDULED,0,0,2572,Como,COMO,107,Bologna,BOL,,,Giuseppe Sinigaglia,Como,Italy,0,,,,,,,,,,,1.5556,3.9,5.5,espn:DraftKings,0
 401875007,ita.1,2026,2026-12-13T11:30Z,pre,STATUS_SCHEDULED,0,0,112,Lazio,LAZ,104,AS Roma,ROMA,,,Olimpico,Roma,Italy,0,,,,,,,,,,,3.4,3.5,2.0,espn:DraftKings,0
-401874766,ita.1,2026,2026-12-13T14:00Z,pre,STATUS_SCHEDULED,0,0,110,Internazionale,INT,239,Torino,TOR,,,San Siro,Milano,Italy,0,,,,,,,,,,,1.2222,6.5,9.5,espn:DraftKings,0
+401874766,ita.1,2026,2026-12-13T14:00Z,pre,STATUS_SCHEDULED,0,0,110,Internazionale,INT,239,Torino,TOR,,,San Siro,Milano,Italy,0,,,,,,,,,,,1.2222,6.0,9.5,espn:DraftKings,0
 401874761,ita.1,2026,2026-12-13T17:00Z,pre,STATUS_SCHEDULED,0,0,115,Parma,PAR,109,Fiorentina,FIO,,,Ennio Tardini,Parma,Italy,0,,,,,,,,,,,5.25,4.1,1.5556,espn:DraftKings,0
-401875028,ita.1,2026,2026-12-13T19:45Z,pre,STATUS_SCHEDULED,0,0,114,Napoli,NAP,103,AC Milan,MIL,,,Stadio Diego Armando Maradona,Napoli,Italy,0,,,,,,,,,,,2.2,3.3,3.05,espn:DraftKings,0
-401875032,ita.1,2026,2026-12-14T17:30Z,pre,STATUS_SCHEDULED,0,0,105,Atalanta,ATA,3263,Genoa,GEN,,,New Balance Arena,Bergamo,Italy,0,,,,,,,,,,,1.7692,3.7,3.9,espn:DraftKings,0
-401874783,ita.1,2026,2026-12-14T19:45Z,pre,STATUS_SCHEDULED,0,0,111,Juventus,JUV,4007,Monza,MON,,,Allianz Stadium,Torino,Italy,0,,,,,,,,,,,1.3774,4.6,6.5,espn:DraftKings,0
+401875028,ita.1,2026,2026-12-13T19:45Z,pre,STATUS_SCHEDULED,0,0,114,Napoli,NAP,103,AC Milan,MIL,,,Stadio Diego Armando Maradona,Napoli,Italy,0,,,,,,,,,,,2.25,3.3,3.0,espn:DraftKings,0
+401875032,ita.1,2026,2026-12-14T17:30Z,pre,STATUS_SCHEDULED,0,0,105,Atalanta,ATA,3263,Genoa,GEN,,,New Balance Arena,Bergamo,Italy,0,,,,,,,,,,,1.8,3.7,3.85,espn:DraftKings,0
+401874783,ita.1,2026,2026-12-14T19:45Z,pre,STATUS_SCHEDULED,0,0,111,Juventus,JUV,4007,Monza,MON,,,Allianz Stadium,Torino,Italy,0,,,,,,,,,,,1.3846,4.7,7.0,espn:DraftKings,0
 401875016,ita.1,2026,2026-12-18T17:30Z,pre,STATUS_SCHEDULED,0,0,4057,Frosinone,FRO,112,Lazio,LAZ,,,Stadio Benito Stirpe,Frosinone,Italy,0,,,,,,,,,,,2.6,3.65,2.3,espn:DraftKings,0
 401874996,ita.1,2026,2026-12-18T19:45Z,pre,STATUS_SCHEDULED,0,0,113,Lecce,LEC,110,Internazionale,INT,,,Via Del Mare,Lecce,Italy,0,,,,,,,,,,,7.5,5.5,1.2778,espn:DraftKings,0
