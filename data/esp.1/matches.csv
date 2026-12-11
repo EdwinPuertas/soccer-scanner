@@ -782,5 +782,5 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882776,esp.1,2026,2026-12-13T13:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,94,Valencia,VAL,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.3226,5.5,9.0,espn:DraftKings,0
 401882774,esp.1,2026,2026-12-13T15:15Z,pre,STATUS_SCHEDULED,0,0,90,Deportivo,DEP,93,Athletic Club,ATH,,,Riazor,La Coruña,Spain,0,,,,,,,,,,,3.3,3.45,2.2,espn:DraftKings,0
 401882768,esp.1,2026,2026-12-13T17:30Z,pre,STATUS_SCHEDULED,0,0,89,Real Sociedad,RSO,2922,Getafe,GET,,,Reale Arena,San Sebastian,Spain,0,,,,,,,,,,,1.5556,4.3,5.75,espn:DraftKings,0
-401882769,esp.1,2026,2026-12-13T20:00Z,pre,STATUS_SCHEDULED,0,0,86,Real Madrid,RMA,97,Osasuna,OSA,,,Santiago Bernabéu,Madrid,Spain,0,,,,,,,,,,,1.1429,9.5,16.0,espn:DraftKings,0
+401882769,esp.1,2026,2026-12-13T20:00Z,pre,STATUS_SCHEDULED,0,0,86,Real Madrid,RMA,97,Osasuna,OSA,,,Santiago Bernabéu,Madrid,Spain,0,,,,,,,,,,,1.1333,9.5,16.0,espn:DraftKings,0
 401882772,esp.1,2026,2026-12-14T20:00Z,pre,STATUS_SCHEDULED,0,0,88,Espanyol,ESP,85,Celta Vigo,CEL,,,RCDE Stadium,Barcelona,Spain,0,,,,,,,,,,,2.6,3.15,2.8,espn:DraftKings,0
