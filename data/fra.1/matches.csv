@@ -624,7 +624,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876370,fra.1,2026,2026-12-12T16:15Z,pre,STATUS_SCHEDULED,0,0,160,Paris Saint-Germain,PSG,6851,Paris FC,PAR,,,Parc des Princes,Paris,France,0,,,,,,,,,,,1.4545,5.0,6.0,espn:DraftKings,0
 401876371,fra.1,2026,2026-12-12T19:45Z,pre,STATUS_SCHEDULED,0,0,2502,Nice,NICE,175,Lens,RCL,,,Allianz Riviera,Nice,France,0,,,,,,,,,,,2.35,3.65,2.9,espn:DraftKings,0
 401876373,fra.1,2026,2026-12-12T19:45Z,pre,STATUS_SCHEDULED,0,0,3236,Le Havre AC,HAC,2697,Le Mans,MNS,,,Stade Océane,Le Havre,France,0,,,,,,,,,,,2.8,3.3,2.6,espn:DraftKings,0
-401876374,fra.1,2026,2026-12-12T19:45Z,pre,STATUS_SCHEDULED,0,0,6997,Brest,BRE,170,Troyes,TRY,,,Stade Francis-Le Blé,Brest,France,0,,,,,,,,,,,1.7692,3.85,4.4,espn:DraftKings,0
+401876374,fra.1,2026,2026-12-12T19:45Z,pre,STATUS_SCHEDULED,0,0,6997,Brest,BRE,170,Troyes,TRY,,,Stade Francis-Le Blé,Brest,France,0,,,,,,,,,,,1.7407,3.9,4.6,espn:DraftKings,0
 401876376,fra.1,2026,2026-12-12T19:45Z,pre,STATUS_SCHEDULED,0,0,7868,Angers,ANG,180,Strasbourg,STR,,,Stade Raymond Kopa,Angers,France,0,,,,,,,,,,,3.8,3.75,1.9524,espn:DraftKings,0
 401876372,fra.1,2026,2026-12-13T14:00Z,pre,STATUS_SCHEDULED,0,0,273,Lorient,LOR,166,Lille,LILL,,,Stade du Moustoir - Yves Allainmat,Lorient,France,0,,,,,,,,,,,3.0,3.15,2.5,espn:DraftKings,0
 401876369,fra.1,2026,2026-12-13T16:15Z,pre,STATUS_SCHEDULED,0,0,169,Stade Rennais,REN,174,AS Monaco,MON,,,Roazhon Park,Rennes,France,0,,,,,,,,,,,2.4,3.7,2.8,espn:DraftKings,0

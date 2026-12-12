@@ -627,6 +627,11 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401884709,ger.1,2026,2026-12-12T14:30Z,pre,STATUS_SCHEDULED,0,0,124,Borussia Dortmund,DOR,3841,FC Augsburg,FCA,,,Signal Iduna Park,Aue,Germany,0,,,,,,,,,,,1.5128,4.6,5.0,espn:DraftKings,0
 401884705,ger.1,2026,2026-12-12T17:30Z,pre,STATUS_SCHEDULED,0,0,268,Borussia Mönchengladbach,BMG,125,Eintracht Frankfurt,SGE,,,BORUSSIA-PARK,Mönchengladbach,Germany,0,,,,,,,,,,,2.8,3.8,2.15,espn:DraftKings,0
 401884706,ger.1,2026,2026-12-13T14:30Z,pre,STATUS_SCHEDULED,0,0,2950,Mainz,M05,126,SC Freiburg,SCF,,,MEWA ARENA,Mainz,Germany,0,,,,,,,,,,,2.3,3.5,2.75,espn:DraftKings,0
-401884707,ger.1,2026,2026-12-13T16:30Z,pre,STATUS_SCHEDULED,0,0,7911,TSG Hoffenheim,TSG,132,Bayern Munich,MUN,,,PreZero Arena,Sinsheim,Germany,0,,,,,,,,,,,3.7,4.2,1.7407,espn:DraftKings,0
+401884707,ger.1,2026,2026-12-13T16:30Z,pre,STATUS_SCHEDULED,0,0,7911,TSG Hoffenheim,TSG,132,Bayern Munich,MUN,,,PreZero Arena,Sinsheim,Germany,0,,,,,,,,,,,3.6,4.2,1.7692,espn:DraftKings,0
 401884702,ger.1,2026,2026-12-13T18:30Z,pre,STATUS_SCHEDULED,0,0,137,Werder Bremen,SVW,131,Bayer Leverkusen,B04,,,Weserstadion,Bremen,Germany,0,,,,,,,,,,,3.5,4.0,1.8333,espn:DraftKings,0
 401884700,ger.1,2026,2026-12-18T19:30Z,pre,STATUS_SCHEDULED,0,0,132,Bayern Munich,MUN,137,Werder Bremen,SVW,,,Allianz Arena,München,Germany,0,,,,,,,,,,,1.2632,6.0,7.5,espn:DraftKings,0
+401884692,ger.1,2026,2026-12-19T14:30Z,pre,STATUS_SCHEDULED,0,0,10388,SV Elversberg,ELV,127,Hamburg SV,HSV,,,URSAPHARM-Arena an der Kaiserlinde,Spiesen-Elversberg,Germany,0,,,,,,,,,,,1.9091,3.65,3.45,espn:DraftKings,0
+401884695,ger.1,2026,2026-12-19T14:30Z,pre,STATUS_SCHEDULED,0,0,2950,Mainz,M05,122,FC Cologne,KOE,,,MEWA ARENA,Mainz,Germany,0,,,,,,,,,,,1.7692,3.8,3.8,espn:DraftKings,0
+401884696,ger.1,2026,2026-12-19T14:30Z,pre,STATUS_SCHEDULED,0,0,3841,FC Augsburg,FCA,3307,SC Paderborn 07,SCP,,,WWK Arena,Augsburg,Germany,0,,,,,,,,,,,1.7407,4.0,3.75,espn:DraftKings,0
+401884698,ger.1,2026,2026-12-19T14:30Z,pre,STATUS_SCHEDULED,0,0,131,Bayer Leverkusen,B04,125,Eintracht Frankfurt,SGE,,,BayArena,Leverkusen,Germany,0,,,,,,,,,,,1.4651,4.8,5.0,espn:DraftKings,0
+401884699,ger.1,2026,2026-12-19T17:30Z,pre,STATUS_SCHEDULED,0,0,11420,RB Leipzig,RBL,124,Borussia Dortmund,DOR,,,Red Bull Arena,Leipzig,Germany,0,,,,,,,,,,,2.05,3.8,2.9,espn:DraftKings,0

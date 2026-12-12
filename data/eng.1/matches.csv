@@ -788,4 +788,9 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401878746,eng.1,2026,2026-12-13T14:00Z,pre,STATUS_SCHEDULED,0,0,359,Arsenal,ARS,349,AFC Bournemouth,BOU,,,Emirates Stadium,London,England,0,,,,,,,,,,,1.625,4.1,5.5,espn:DraftKings,0
 401879208,eng.1,2026,2026-12-13T16:30Z,pre,STATUS_SCHEDULED,0,0,388,Coventry City,COV,362,Aston Villa,AVL,,,Coventry Building Society Arena,Coventry,England,0,,,,,,,,,,,3.8,3.5,2.0,espn:DraftKings,0
 401879207,eng.1,2026,2026-12-13T19:00Z,pre,STATUS_SCHEDULED,0,0,384,Crystal Palace,CRY,360,Manchester United,MAN,,,Selhurst Park,London,England,0,,,,,,,,,,,3.15,3.85,2.15,espn:DraftKings,0
-401879205,eng.1,2026,2026-12-14T20:00Z,pre,STATUS_SCHEDULED,0,0,306,Hull City,HUL,367,Tottenham Hotspur,TOT,,,The MKM Stadium,Hull,England,0,,,,,,,,,,,4.6,3.85,1.7407,espn:DraftKings,0
+401879205,eng.1,2026,2026-12-14T20:00Z,pre,STATUS_SCHEDULED,0,0,306,Hull City,HUL,367,Tottenham Hotspur,TOT,,,The MKM Stadium,Hull,England,0,,,,,,,,,,,4.5,3.7,1.8,espn:DraftKings,0
+401879203,eng.1,2026,2026-12-19T12:30Z,pre,STATUS_SCHEDULED,0,0,337,Brentford,BRE,361,Newcastle United,NEW,,,Gtech Community Stadium,Brentford,England,0,,,,,,,,,,,1.8,4.1,3.85,espn:DraftKings,0
+401878740,eng.1,2026,2026-12-19T15:00Z,pre,STATUS_SCHEDULED,0,0,349,AFC Bournemouth,BOU,388,Coventry City,COV,,,Vitality Stadium,Bournemouth,England,0,,,,,,,,,,,1.4444,4.6,6.5,espn:DraftKings,0
+401879199,eng.1,2026,2026-12-19T15:00Z,pre,STATUS_SCHEDULED,0,0,382,Manchester City,MNC,306,Hull City,HUL,,,Etihad Stadium,Manchester,England,0,,,,,,,,,,,1.1818,7.5,12.0,espn:DraftKings,0
+401879201,eng.1,2026,2026-12-19T15:00Z,pre,STATUS_SCHEDULED,0,0,357,Leeds United,LEE,370,Fulham,FUL,,,Elland Road,Leeds,England,0,,,,,,,,,,,1.8696,3.65,4.0,espn:DraftKings,0
+401879200,eng.1,2026,2026-12-19T17:30Z,pre,STATUS_SCHEDULED,0,0,364,Liverpool,LIV,367,Tottenham Hotspur,TOT,,,Anfield,Liverpool,England,0,,,,,,,,,,,1.7692,4.1,3.95,espn:DraftKings,0

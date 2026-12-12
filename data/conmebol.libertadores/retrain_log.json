@@ -218,5 +218,27 @@
    "motor_b": 0.2163,
    "ensamble": 0.2119
   }
+ },
+ {
+  "date": "2026-12-10",
+  "retrained_at": "2026-12-12T02:18:34+00:00",
+  "new_results": 0,
+  "results": [],
+  "predicted_yesterday": 0,
+  "hits_ensemble": 0,
+  "n_train_a": 1175,
+  "n_train_b": 1160,
+  "weights": {
+   "motor_a": 0.0667,
+   "motor_b": 0.1982,
+   "elo": 0.7352
+  },
+  "rps_oos": {
+   "frecuencias": 0.2219,
+   "elo": 0.2132,
+   "motor_a": 0.2121,
+   "motor_b": 0.2163,
+   "ensamble": 0.2119
+  }
  }
 ]
