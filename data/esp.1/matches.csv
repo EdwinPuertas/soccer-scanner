@@ -779,7 +779,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882767,esp.1,2026,2026-12-12T15:15Z,post,STATUS_FULL_TIME,1,1,102,Villarreal,VIL,101,Rayo Vallecano,RAY,2,0,Estadio de la Cerámica,Villarreal,Spain,0,23.0,13.0,7.0,2.0,65.9,34.1,,,4-4-2,4-2-3-1,1.6667,4.4,4.5,espn:DraftKings,1
 401882770,esp.1,2026,2026-12-12T17:30Z,post,STATUS_FULL_TIME,1,1,99,Málaga,MCF,83,Barcelona,BAR,0,6,La Rosaleda,Malaga,Spain,0,7.0,21.0,2.0,12.0,19.8,80.2,,,4-4-2,4-3-3,14.0,9.0,1.1538,espn:DraftKings,1
 401882775,esp.1,2026,2026-12-12T20:00Z,post,STATUS_FULL_TIME,1,1,244,Real Betis,BET,87,Racing Santander,RAC,1,1,Estadio La Cartuja,Sevilla,Spain,0,23.0,8.0,6.0,4.0,59.5,40.5,,,4-2-3-1,4-2-3-1,1.4348,5.25,6.0,espn:DraftKings,1
-401882776,esp.1,2026,2026-12-13T13:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,94,Valencia,VAL,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.3571,5.25,8.5,espn:DraftKings,0
+401882776,esp.1,2026,2026-12-13T13:00Z,pre,STATUS_SCHEDULED,0,0,1068,Atlético Madrid,ATM,94,Valencia,VAL,,,Riyadh Air Metropolitano,Madrid,Spain,0,,,,,,,,,,,1.3846,5.0,8.0,espn:DraftKings,0
 401882774,esp.1,2026,2026-12-13T15:15Z,pre,STATUS_SCHEDULED,0,0,90,Deportivo,DEP,93,Athletic Club,ATH,,,Riazor,La Coruña,Spain,0,,,,,,,,,,,3.3,3.5,2.2,espn:DraftKings,0
 401882768,esp.1,2026,2026-12-13T17:30Z,pre,STATUS_SCHEDULED,0,0,89,Real Sociedad,RSO,2922,Getafe,GET,,,Reale Arena,San Sebastian,Spain,0,,,,,,,,,,,1.5556,4.3,5.75,espn:DraftKings,0
 401882769,esp.1,2026,2026-12-13T20:00Z,pre,STATUS_SCHEDULED,0,0,86,Real Madrid,RMA,97,Osasuna,OSA,,,Santiago Bernabéu,Madrid,Spain,0,,,,,,,,,,,1.1111,10.5,19.0,espn:DraftKings,0
