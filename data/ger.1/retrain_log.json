@@ -256,5 +256,29 @@
    "motor_b": 0.2189,
    "ensamble": 0.2162
   }
+ },
+ {
+  "date": "2026-12-11",
+  "retrained_at": "2026-12-13T01:00:22+00:00",
+  "new_results": 1,
+  "results": [
+   "Hamburg SV 1-3 Schalke 04"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 0,
+  "n_train_a": 627,
+  "n_train_b": 609,
+  "weights": {
+   "motor_a": 0.3531,
+   "motor_b": 0.3667,
+   "elo": 0.2801
+  },
+  "rps_oos": {
+   "frecuencias": 0.2328,
+   "elo": 0.2182,
+   "motor_a": 0.219,
+   "motor_b": 0.2189,
+   "ensamble": 0.2162
+  }
  }
 ]

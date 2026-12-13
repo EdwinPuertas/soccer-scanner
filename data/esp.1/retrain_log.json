@@ -264,5 +264,29 @@
    "motor_b": 0.1973,
    "ensamble": 0.1985
   }
+ },
+ {
+  "date": "2026-12-11",
+  "retrained_at": "2026-12-13T01:00:29+00:00",
+  "new_results": 1,
+  "results": [
+   "Elche 0-0 Sevilla"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 0,
+  "n_train_a": 780,
+  "n_train_b": 758,
+  "weights": {
+   "motor_a": 0.3305,
+   "motor_b": 0.4094,
+   "elo": 0.2601
+  },
+  "rps_oos": {
+   "frecuencias": 0.2336,
+   "elo": 0.197,
+   "motor_a": 0.2067,
+   "motor_b": 0.1973,
+   "ensamble": 0.1985
+  }
  }
 ]

@@ -256,5 +256,29 @@
    "motor_b": 0.2149,
    "ensamble": 0.2187
   }
+ },
+ {
+  "date": "2026-12-11",
+  "retrained_at": "2026-12-13T01:00:30+00:00",
+  "new_results": 1,
+  "results": [
+   "AJ Auxerre 1-1 Toulouse"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 0,
+  "n_train_a": 626,
+  "n_train_b": 608,
+  "weights": {
+   "motor_a": 0.3694,
+   "motor_b": 0.377,
+   "elo": 0.2536
+  },
+  "rps_oos": {
+   "frecuencias": 0.2393,
+   "elo": 0.2167,
+   "motor_a": 0.2266,
+   "motor_b": 0.2149,
+   "ensamble": 0.2187
+  }
  }
 ]

@@ -259,5 +259,29 @@
    "motor_b": 0.1987,
    "ensamble": 0.1978
   }
+ },
+ {
+  "date": "2026-12-11",
+  "retrained_at": "2026-12-13T01:00:31+00:00",
+  "new_results": 1,
+  "results": [
+   "Udinese 2-3 Frosinone"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 775,
+  "n_train_b": 756,
+  "weights": {
+   "motor_a": 0.1173,
+   "motor_b": 0.4545,
+   "elo": 0.4282
+  },
+  "rps_oos": {
+   "frecuencias": 0.2403,
+   "elo": 0.1976,
+   "motor_a": 0.2033,
+   "motor_b": 0.1987,
+   "ensamble": 0.1978
+  }
  }
 ]
