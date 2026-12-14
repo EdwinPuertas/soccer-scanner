@@ -288,5 +288,32 @@
    "motor_b": 0.1973,
    "ensamble": 0.1985
   }
+ },
+ {
+  "date": "2026-12-12",
+  "retrained_at": "2026-12-14T00:40:40+00:00",
+  "new_results": 4,
+  "results": [
+   "Levante 3-3 Alavés",
+   "Villarreal 2-0 Rayo Vallecano",
+   "Málaga 0-6 Barcelona",
+   "Real Betis 1-1 Racing Santander"
+  ],
+  "predicted_yesterday": 4,
+  "hits_ensemble": 2,
+  "n_train_a": 784,
+  "n_train_b": 761,
+  "weights": {
+   "motor_a": 0.3179,
+   "motor_b": 0.4134,
+   "elo": 0.2686
+  },
+  "rps_oos": {
+   "frecuencias": 0.2337,
+   "elo": 0.1933,
+   "motor_a": 0.2029,
+   "motor_b": 0.1934,
+   "ensamble": 0.1952
+  }
  }
 ]

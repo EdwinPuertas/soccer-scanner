@@ -294,5 +294,32 @@
    "motor_b": 0.2078,
    "ensamble": 0.2074
   }
+ },
+ {
+  "date": "2026-12-12",
+  "retrained_at": "2026-12-14T00:40:30+00:00",
+  "new_results": 4,
+  "results": [
+   "Liverpool 0-0 Leeds United",
+   "Ipswich Town 0-3 Newcastle United",
+   "Fulham 0-2 Brentford",
+   "Manchester City 3-3 Chelsea"
+  ],
+  "predicted_yesterday": 4,
+  "hits_ensemble": 2,
+  "n_train_a": 789,
+  "n_train_b": 760,
+  "weights": {
+   "motor_a": 0.1837,
+   "motor_b": 0.6421,
+   "elo": 0.1742
+  },
+  "rps_oos": {
+   "frecuencias": 0.2235,
+   "elo": 0.2067,
+   "motor_a": 0.2174,
+   "motor_b": 0.2062,
+   "ensamble": 0.2062
+  }
  }
 ]

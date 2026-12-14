@@ -272,5 +272,30 @@
    "motor_b": 0.2224,
    "ensamble": 0.2221
   }
+ },
+ {
+  "date": "2026-12-12",
+  "retrained_at": "2026-12-14T00:40:42+00:00",
+  "new_results": 2,
+  "results": [
+   "New England Revolution 2-0 Charlotte FC",
+   "Vancouver Whitecaps 2-0 St. Louis CITY SC"
+  ],
+  "predicted_yesterday": 2,
+  "hits_ensemble": 2,
+  "n_train_a": 1073,
+  "n_train_b": 1070,
+  "weights": {
+   "motor_a": 0.155,
+   "motor_b": 0.3393,
+   "elo": 0.5057
+  },
+  "rps_oos": {
+   "frecuencias": 0.2268,
+   "elo": 0.2172,
+   "motor_a": 0.2245,
+   "motor_b": 0.2181,
+   "ensamble": 0.2182
+  }
  }
 ]

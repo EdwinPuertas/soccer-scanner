@@ -280,5 +280,33 @@
    "motor_b": 0.2149,
    "ensamble": 0.2187
   }
+ },
+ {
+  "date": "2026-12-12",
+  "retrained_at": "2026-12-14T00:40:37+00:00",
+  "new_results": 5,
+  "results": [
+   "Paris Saint-Germain 2-0 Paris FC",
+   "Nice 1-2 Lens",
+   "Le Havre AC 2-0 Le Mans",
+   "Brest 0-1 Troyes",
+   "Angers 1-0 Strasbourg"
+  ],
+  "predicted_yesterday": 5,
+  "hits_ensemble": 2,
+  "n_train_a": 629,
+  "n_train_b": 610,
+  "weights": {
+   "motor_a": 0.3782,
+   "motor_b": 0.3764,
+   "elo": 0.2454
+  },
+  "rps_oos": {
+   "frecuencias": 0.2394,
+   "elo": 0.2242,
+   "motor_a": 0.2348,
+   "motor_b": 0.2229,
+   "ensamble": 0.2264
+  }
  }
 ]

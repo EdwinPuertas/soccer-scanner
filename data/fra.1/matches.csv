@@ -628,4 +628,4 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876376,fra.1,2026,2026-12-12T19:45Z,post,STATUS_FULL_TIME,1,1,7868,Angers,ANG,180,Strasbourg,STR,1,0,Stade Raymond Kopa,Angers,France,0,2.0,15.0,2.0,5.0,28.8,71.2,,,5-3-2,4-2-3-1,4.2,3.65,1.8696,espn:DraftKings,1
 401876372,fra.1,2026,2026-12-13T14:00Z,post,STATUS_FULL_TIME,1,1,273,Lorient,LOR,166,Lille,LILL,2,0,Stade du Moustoir - Yves Allainmat,Lorient,France,0,34.0,7.0,10.0,2.0,53.4,46.6,,,3-4-2-1,4-1-4-1,3.0,3.15,2.5,espn:DraftKings,1
 401876369,fra.1,2026,2026-12-13T16:15Z,post,STATUS_FULL_TIME,1,1,169,Stade Rennais,REN,174,AS Monaco,MON,4,2,Roazhon Park,Rennes,France,0,30.0,8.0,11.0,5.0,56.8,43.2,,,4-3-3,4-4-2,2.3,3.7,2.95,espn:DraftKings,1
-401876368,fra.1,2026,2026-12-13T19:45Z,in,STATUS_SECOND_HALF,0,0,167,Lyon,LYON,176,Marseille,OLM,,,Groupama Stadium,Lyon,France,0,,,,,,,,,,,2.3,3.4,3.15,espn:DraftKings,0
+401876368,fra.1,2026,2026-12-13T19:45Z,post,STATUS_FULL_TIME,1,1,167,Lyon,LYON,176,Marseille,OLM,1,2,Groupama Stadium,Lyon,France,0,27.0,6.0,7.0,3.0,60.9,39.1,,,3-4-2-1,4-2-3-1,2.3,3.4,3.15,espn:DraftKings,1
