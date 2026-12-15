@@ -321,5 +321,29 @@
    "motor_b": 0.2062,
    "ensamble": 0.2062
   }
+ },
+ {
+  "date": "2026-12-14",
+  "retrained_at": "2026-12-15T06:20:36+00:00",
+  "new_results": 1,
+  "results": [
+   "Hull City 2-0 Tottenham Hotspur"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 790,
+  "n_train_b": 756,
+  "weights": {
+   "motor_a": 0.1941,
+   "motor_b": 0.6342,
+   "elo": 0.1717
+  },
+  "rps_oos": {
+   "frecuencias": 0.2235,
+   "elo": 0.2067,
+   "motor_a": 0.216,
+   "motor_b": 0.2062,
+   "ensamble": 0.2061
+  }
  }
 ]

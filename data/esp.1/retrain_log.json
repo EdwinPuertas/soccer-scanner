@@ -315,5 +315,29 @@
    "motor_b": 0.1934,
    "ensamble": 0.1952
   }
+ },
+ {
+  "date": "2026-12-14",
+  "retrained_at": "2026-12-15T06:20:44+00:00",
+  "new_results": 1,
+  "results": [
+   "Espanyol 1-1 Celta Vigo"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 0,
+  "n_train_a": 785,
+  "n_train_b": 758,
+  "weights": {
+   "motor_a": 0.3134,
+   "motor_b": 0.4164,
+   "elo": 0.2703
+  },
+  "rps_oos": {
+   "frecuencias": 0.2337,
+   "elo": 0.1933,
+   "motor_a": 0.203,
+   "motor_b": 0.1934,
+   "ensamble": 0.1953
+  }
  }
 ]
