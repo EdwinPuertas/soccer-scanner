@@ -786,7 +786,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401875044,ita.1,2026,2026-12-19T17:00Z,pre,STATUS_SCHEDULED,0,0,103,AC Milan,MIL,2572,Como,COMO,,,San Siro,Milano,Italy,0,,,,,,,,,,,2.5,3.4,2.5,espn:DraftKings,0
 401874813,ita.1,2026,2026-12-19T19:45Z,pre,STATUS_SCHEDULED,0,0,104,AS Roma,ROMA,111,Juventus,JUV,,,Olimpico,Roma,Italy,0,,,,,,,,,,,1.8696,3.4,3.75,espn:DraftKings,0
 401874836,ita.1,2026,2026-12-20T11:30Z,pre,STATUS_SCHEDULED,0,0,109,Fiorentina,FIO,107,Bologna,BOL,,,Stadio Artemio Franchi,Firenze,Italy,0,,,,,,,,,,,2.2,3.2,3.1,espn:DraftKings,0
-401874785,ita.1,2026,2026-12-20T14:00Z,pre,STATUS_SCHEDULED,0,0,239,Torino,TOR,2925,Cagliari,CAG,,,Stadio Olimpico Grande Torino,Torino,Italy,0,,,,,,,,,,,1.9524,3.1,3.9,espn:DraftKings,0
+401874785,ita.1,2026,2026-12-20T14:00Z,pre,STATUS_SCHEDULED,0,0,239,Torino,TOR,2925,Cagliari,CAG,,,Stadio Olimpico Grande Torino,Torino,Italy,0,,,,,,,,,,,2.0,3.05,3.8,espn:DraftKings,0
 401875118,ita.1,2026,2026-12-20T14:00Z,pre,STATUS_SCHEDULED,0,0,17530,Venezia,VEN,4007,Monza,MON,,,Stadio Pier Luigi Penzo,Venezia,Italy,0,,,,,,,,,,,2.2,3.25,3.0,espn:DraftKings,0
 401875045,ita.1,2026,2026-12-20T17:00Z,pre,STATUS_SCHEDULED,0,0,3263,Genoa,GEN,118,Udinese,UDI,,,Stadio Luigi Ferraris,Genova,Italy,0,,,,,,,,,,,2.15,3.1,3.25,espn:DraftKings,0
 401874777,ita.1,2026,2026-12-20T19:45Z,pre,STATUS_SCHEDULED,0,0,105,Atalanta,ATA,114,Napoli,NAP,,,New Balance Arena,Bergamo,Italy,0,,,,,,,,,,,2.6,3.7,2.3,espn:DraftKings,0
