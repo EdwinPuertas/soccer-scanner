@@ -307,13 +307,13 @@
  },
  {
   "date": "2026-12-14",
-  "retrained_at": "2026-12-15T06:21:40+00:00",
+  "retrained_at": "2026-12-16T04:14:17+00:00",
   "new_results": 0,
   "results": [],
   "predicted_yesterday": 0,
   "hits_ensemble": 0,
   "n_train_a": 4004,
-  "n_train_b": 3856,
+  "n_train_b": 3834,
   "weights": {
    "motor_a": 0.5333,
    "motor_b": 0.4,
