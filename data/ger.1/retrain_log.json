@@ -396,5 +396,29 @@
    "motor_b": 0.2197,
    "ensamble": 0.2152
   }
+ },
+ {
+  "date": "2026-12-18",
+  "retrained_at": "2026-12-19T14:55:00+00:00",
+  "new_results": 1,
+  "results": [
+   "Bayern Munich 2-0 Werder Bremen"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 631,
+  "n_train_b": 604,
+  "weights": {
+   "motor_a": 0.3706,
+   "motor_b": 0.2318,
+   "elo": 0.3976
+  },
+  "rps_oos": {
+   "frecuencias": 0.2354,
+   "elo": 0.2171,
+   "motor_a": 0.218,
+   "motor_b": 0.2197,
+   "ensamble": 0.2152
+  }
  }
 ]

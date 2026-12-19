@@ -385,5 +385,29 @@
    "motor_b": 0.2181,
    "ensamble": 0.2183
   }
+ },
+ {
+  "date": "2026-12-18",
+  "retrained_at": "2026-12-19T14:55:08+00:00",
+  "new_results": 1,
+  "results": [
+   "Vancouver Whitecaps 1-0 New England Revolution"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 1074,
+  "n_train_b": 1071,
+  "weights": {
+   "motor_a": 0.1497,
+   "motor_b": 0.3383,
+   "elo": 0.512
+  },
+  "rps_oos": {
+   "frecuencias": 0.2268,
+   "elo": 0.2172,
+   "motor_a": 0.2247,
+   "motor_b": 0.2181,
+   "ensamble": 0.2183
+  }
  }
 ]

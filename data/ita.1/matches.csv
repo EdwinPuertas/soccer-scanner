@@ -782,8 +782,8 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401874783,ita.1,2026,2026-12-14T19:45Z,post,STATUS_FULL_TIME,1,1,111,Juventus,JUV,4007,Monza,MON,1,2,Allianz Stadium,Torino,Italy,0,13.0,5.0,3.0,2.0,55.2,44.8,,,3-4-2-1,3-4-2-1,1.3509,4.8,7.5,espn:DraftKings,1
 401875016,ita.1,2026,2026-12-18T17:30Z,post,STATUS_FULL_TIME,1,1,4057,Frosinone,FRO,112,Lazio,LAZ,2,6,Stadio Benito Stirpe,Frosinone,Italy,0,21.0,17.0,8.0,10.0,48.9,51.1,,,4-2-3-1,4-3-3,3.05,3.75,2.05,espn:DraftKings,1
 401874996,ita.1,2026,2026-12-18T19:45Z,post,STATUS_FULL_TIME,1,1,113,Lecce,LEC,110,Internazionale,INT,1,5,Via Del Mare,Lecce,Italy,0,18.0,8.0,8.0,7.0,31.9,68.1,,,5-3-2,3-5-2,9.5,5.75,1.25,espn:DraftKings,1
-401874973,ita.1,2026,2026-12-19T14:00Z,pre,STATUS_SCHEDULED,0,0,3997,Sassuolo,SAS,115,Parma,PAR,,,Mapei Stadium,Reggio Emilia,Italy,0,,,,,,,,,,,1.7692,3.5,4.3,espn:DraftKings,0
-401875044,ita.1,2026,2026-12-19T17:00Z,pre,STATUS_SCHEDULED,0,0,103,AC Milan,MIL,2572,Como,COMO,,,San Siro,Milano,Italy,0,,,,,,,,,,,2.6,3.35,2.5,espn:DraftKings,0
+401874973,ita.1,2026,2026-12-19T14:00Z,in,STATUS_HALFTIME,0,0,3997,Sassuolo,SAS,115,Parma,PAR,,,Mapei Stadium,Reggio Emilia,Italy,0,,,,,,,,,,,1.6897,3.6,4.6,espn:DraftKings,0
+401875044,ita.1,2026,2026-12-19T17:00Z,pre,STATUS_SCHEDULED,0,0,103,AC Milan,MIL,2572,Como,COMO,,,San Siro,Milano,Italy,0,,,,,,,,,,,2.6,3.4,2.5,espn:DraftKings,0
 401874813,ita.1,2026,2026-12-19T19:45Z,pre,STATUS_SCHEDULED,0,0,104,AS Roma,ROMA,111,Juventus,JUV,,,Olimpico,Roma,Italy,0,,,,,,,,,,,2.05,3.4,3.3,espn:DraftKings,0
 401874836,ita.1,2026,2026-12-20T11:30Z,pre,STATUS_SCHEDULED,0,0,109,Fiorentina,FIO,107,Bologna,BOL,,,Stadio Artemio Franchi,Firenze,Italy,0,,,,,,,,,,,2.15,3.25,3.25,espn:DraftKings,0
 401874785,ita.1,2026,2026-12-20T14:00Z,pre,STATUS_SCHEDULED,0,0,239,Torino,TOR,2925,Cagliari,CAG,,,Stadio Olimpico Grande Torino,Torino,Italy,0,,,,,,,,,,,1.9524,3.15,3.95,espn:DraftKings,0
