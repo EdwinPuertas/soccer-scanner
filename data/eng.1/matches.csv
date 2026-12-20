@@ -794,13 +794,13 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401879199,eng.1,2026,2026-12-19T15:00Z,post,STATUS_FULL_TIME,1,1,382,Manchester City,MNC,306,Hull City,HUL,2,1,Etihad Stadium,Manchester,England,0,25.0,6.0,5.0,4.0,78.3,21.7,,,4-2-3-1,5-3-2,1.2,7.5,12.0,espn:DraftKings,1
 401879201,eng.1,2026,2026-12-19T15:00Z,post,STATUS_FULL_TIME,1,1,357,Leeds United,LEE,370,Fulham,FUL,3,0,Elland Road,Leeds,England,0,15.0,5.0,7.0,2.0,54.2,45.8,,,4-2-3-1,3-4-2-1,1.9091,3.3,4.5,espn:DraftKings,1
 401879200,eng.1,2026,2026-12-19T17:30Z,post,STATUS_FULL_TIME,1,1,364,Liverpool,LIV,367,Tottenham Hotspur,TOT,2,1,Anfield,Liverpool,England,0,21.0,18.0,7.0,7.0,47.0,53.0,,,4-2-3-1,4-2-3-1,1.8333,3.95,4.1,espn:DraftKings,1
-401878738,eng.1,2026,2026-12-20T14:00Z,in,STATUS_SECOND_HALF,0,0,366,Sunderland,SUN,384,Crystal Palace,CRY,,,Stadium of Light,Sunderland,England,0,,,,,,,,,,,2.65,3.1,2.9,espn:DraftKings,0
-401878739,eng.1,2026,2026-12-20T14:00Z,in,STATUS_SECOND_HALF,0,0,331,Brighton & Hove Albion,BHA,373,Ipswich Town,IPS,,,American Express Stadium,Falmer,England,0,,,,,,,,,,,1.2778,6.0,10.0,espn:DraftKings,0
-401879198,eng.1,2026,2026-12-20T14:00Z,in,STATUS_HALFTIME,0,0,393,Nottingham Forest,NFO,368,Everton,EVE,,,The City Ground,Nottingham,England,0,,,,,,,,,,,2.45,3.15,3.15,espn:DraftKings,0
-401879204,eng.1,2026,2026-12-20T16:30Z,pre,STATUS_SCHEDULED,0,0,359,Arsenal,ARS,360,Manchester United,MAN,,,Emirates Stadium,London,England,0,,,,,,,,,,,1.3922,5.25,7.0,espn:DraftKings,0
+401878738,eng.1,2026,2026-12-20T14:00Z,post,STATUS_FULL_TIME,1,1,366,Sunderland,SUN,384,Crystal Palace,CRY,2,2,Stadium of Light,Sunderland,England,0,16.0,7.0,5.0,4.0,52.9,47.1,,,3-1-4-2,3-4-2-1,2.65,3.1,2.9,espn:DraftKings,1
+401878739,eng.1,2026,2026-12-20T14:00Z,post,STATUS_FULL_TIME,1,1,331,Brighton & Hove Albion,BHA,373,Ipswich Town,IPS,4,0,American Express Stadium,Falmer,England,0,26.0,6.0,9.0,4.0,66.2,33.8,,,4-2-3-1,3-4-2-1,1.2778,6.0,10.0,espn:DraftKings,1
+401879198,eng.1,2026,2026-12-20T14:00Z,post,STATUS_FULL_TIME,1,1,393,Nottingham Forest,NFO,368,Everton,EVE,2,1,The City Ground,Nottingham,England,0,18.0,8.0,5.0,3.0,47.0,53.0,,,3-4-2-1,4-2-3-1,2.45,3.15,3.15,espn:DraftKings,1
+401879204,eng.1,2026,2026-12-20T16:30Z,post,STATUS_FULL_TIME,1,1,359,Arsenal,ARS,360,Manchester United,MAN,3,2,Emirates Stadium,London,England,0,11.0,16.0,6.0,6.0,49.1,50.9,,,4-2-3-1,4-2-3-1,1.3922,5.25,7.0,espn:DraftKings,1
 401879202,eng.1,2026,2026-12-21T20:00Z,pre,STATUS_SCHEDULED,0,0,363,Chelsea,CHE,362,Aston Villa,AVL,,,Stamford Bridge,London,England,0,,,,,,,,,,,2.05,3.9,3.3,espn:DraftKings,0
 401878737,eng.1,2026,2026-12-26T12:30Z,pre,STATUS_SCHEDULED,0,0,362,Aston Villa,AVL,357,Leeds United,LEE,,,Villa Park,Birmingham,England,0,,,,,,,,,,,2.25,3.45,3.05,espn:DraftKings,0
-401878731,eng.1,2026,2026-12-26T15:00Z,pre,STATUS_SCHEDULED,0,0,367,Tottenham Hotspur,TOT,349,AFC Bournemouth,BOU,,,Tottenham Hotspur Stadium,London,England,0,,,,,,,,,,,2.05,3.6,3.35,espn:DraftKings,0
+401878731,eng.1,2026,2026-12-26T15:00Z,pre,STATUS_SCHEDULED,0,0,367,Tottenham Hotspur,TOT,349,AFC Bournemouth,BOU,,,Tottenham Hotspur Stadium,London,England,0,,,,,,,,,,,2.1,3.6,3.25,espn:DraftKings,0
 401878734,eng.1,2026,2026-12-26T15:00Z,pre,STATUS_SCHEDULED,0,0,370,Fulham,FUL,331,Brighton & Hove Albion,BHA,,,Craven Cottage,London,England,0,,,,,,,,,,,3.6,3.55,2.0,espn:DraftKings,0
 401879196,eng.1,2026,2026-12-26T15:00Z,pre,STATUS_SCHEDULED,0,0,373,Ipswich Town,IPS,337,Brentford,BRE,,,Portman Road,Ipswich,England,0,,,,,,,,,,,3.95,4.0,1.8,espn:DraftKings,0
 401879197,eng.1,2026,2026-12-26T15:00Z,pre,STATUS_SCHEDULED,0,0,368,Everton,EVE,366,Sunderland,SUN,,,Hill Dickinson Stadium,Liverpool,England,0,,,,,,,,,,,1.8,3.55,4.5,espn:DraftKings,0
