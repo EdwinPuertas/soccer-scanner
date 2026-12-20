@@ -425,5 +425,31 @@
    "motor_b": 0.1933,
    "ensamble": 0.1924
   }
+ },
+ {
+  "date": "2026-12-19",
+  "retrained_at": "2026-12-20T15:08:44+00:00",
+  "new_results": 3,
+  "results": [
+   "Sassuolo 4-1 Parma",
+   "AC Milan 1-1 Como",
+   "AS Roma 0-3 Juventus"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 1,
+  "n_train_a": 787,
+  "n_train_b": 758,
+  "weights": {
+   "motor_a": 0.1592,
+   "motor_b": 0.431,
+   "elo": 0.4098
+  },
+  "rps_oos": {
+   "frecuencias": 0.2371,
+   "elo": 0.1896,
+   "motor_a": 0.195,
+   "motor_b": 0.1933,
+   "ensamble": 0.1924
+  }
  }
 ]

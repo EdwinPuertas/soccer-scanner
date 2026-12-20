@@ -420,5 +420,33 @@
    "motor_b": 0.2197,
    "ensamble": 0.2152
   }
+ },
+ {
+  "date": "2026-12-19",
+  "retrained_at": "2026-12-20T15:08:33+00:00",
+  "new_results": 5,
+  "results": [
+   "SV Elversberg 1-1 Hamburg SV",
+   "Mainz 2-2 FC Cologne",
+   "FC Augsburg 3-2 SC Paderborn 07",
+   "Bayer Leverkusen 4-1 Eintracht Frankfurt",
+   "RB Leipzig 2-0 Borussia Dortmund"
+  ],
+  "predicted_yesterday": 5,
+  "hits_ensemble": 2,
+  "n_train_a": 636,
+  "n_train_b": 609,
+  "weights": {
+   "motor_a": 0.3706,
+   "motor_b": 0.2318,
+   "elo": 0.3976
+  },
+  "rps_oos": {
+   "frecuencias": 0.2354,
+   "elo": 0.2171,
+   "motor_a": 0.218,
+   "motor_b": 0.2197,
+   "ensamble": 0.2152
+  }
  }
 ]

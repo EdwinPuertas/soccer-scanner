@@ -433,5 +433,33 @@
    "motor_b": 0.2062,
    "ensamble": 0.2061
   }
+ },
+ {
+  "date": "2026-12-19",
+  "retrained_at": "2026-12-20T15:08:44+00:00",
+  "new_results": 5,
+  "results": [
+   "Brentford 1-4 Newcastle United",
+   "AFC Bournemouth 1-1 Coventry City",
+   "Manchester City 2-1 Hull City",
+   "Leeds United 3-0 Fulham",
+   "Liverpool 2-1 Tottenham Hotspur"
+  ],
+  "predicted_yesterday": 5,
+  "hits_ensemble": 3,
+  "n_train_a": 795,
+  "n_train_b": 756,
+  "weights": {
+   "motor_a": 0.1894,
+   "motor_b": 0.6382,
+   "elo": 0.1724
+  },
+  "rps_oos": {
+   "frecuencias": 0.2235,
+   "elo": 0.2067,
+   "motor_a": 0.2163,
+   "motor_b": 0.2062,
+   "ensamble": 0.2061
+  }
  }
 ]
