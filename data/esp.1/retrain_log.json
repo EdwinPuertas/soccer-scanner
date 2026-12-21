@@ -454,5 +454,33 @@
    "motor_b": 0.1934,
    "ensamble": 0.1955
   }
+ },
+ {
+  "date": "2026-12-20",
+  "retrained_at": "2026-12-21T18:44:47+00:00",
+  "new_results": 5,
+  "results": [
+   "Rayo Vallecano 3-2 Málaga",
+   "Celta Vigo 0-2 Atlético Madrid",
+   "Getafe 1-0 Levante",
+   "Alavés 2-0 Elche",
+   "Deportivo 0-3 Real Madrid"
+  ],
+  "predicted_yesterday": 5,
+  "hits_ensemble": 5,
+  "n_train_a": 794,
+  "n_train_b": 756,
+  "weights": {
+   "motor_a": 0.3292,
+   "motor_b": 0.4157,
+   "elo": 0.2551
+  },
+  "rps_oos": {
+   "frecuencias": 0.2362,
+   "elo": 0.1899,
+   "motor_a": 0.2003,
+   "motor_b": 0.1908,
+   "ensamble": 0.1936
+  }
  }
 ]

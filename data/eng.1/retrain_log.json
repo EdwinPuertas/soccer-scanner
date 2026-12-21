@@ -461,5 +461,32 @@
    "motor_b": 0.2062,
    "ensamble": 0.2061
   }
+ },
+ {
+  "date": "2026-12-20",
+  "retrained_at": "2026-12-21T18:45:00+00:00",
+  "new_results": 4,
+  "results": [
+   "Sunderland 2-2 Crystal Palace",
+   "Brighton & Hove Albion 4-0 Ipswich Town",
+   "Nottingham Forest 2-1 Everton",
+   "Arsenal 3-2 Manchester United"
+  ],
+  "predicted_yesterday": 4,
+  "hits_ensemble": 3,
+  "n_train_a": 799,
+  "n_train_b": 755,
+  "weights": {
+   "motor_a": 0.2001,
+   "motor_b": 0.5475,
+   "elo": 0.2525
+  },
+  "rps_oos": {
+   "frecuencias": 0.2233,
+   "elo": 0.2027,
+   "motor_a": 0.2104,
+   "motor_b": 0.2022,
+   "ensamble": 0.2019
+  }
  }
 ]

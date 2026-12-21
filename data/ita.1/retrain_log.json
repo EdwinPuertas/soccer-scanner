@@ -451,5 +451,33 @@
    "motor_b": 0.1933,
    "ensamble": 0.1924
   }
+ },
+ {
+  "date": "2026-12-20",
+  "retrained_at": "2026-12-21T18:44:54+00:00",
+  "new_results": 5,
+  "results": [
+   "Fiorentina 1-3 Bologna",
+   "Torino 1-0 Cagliari",
+   "Venezia 1-2 Monza",
+   "Genoa 0-2 Udinese",
+   "Atalanta 2-2 Napoli"
+  ],
+  "predicted_yesterday": 5,
+  "hits_ensemble": 2,
+  "n_train_a": 791,
+  "n_train_b": 759,
+  "weights": {
+   "motor_a": 0.1586,
+   "motor_b": 0.523,
+   "elo": 0.3184
+  },
+  "rps_oos": {
+   "frecuencias": 0.2394,
+   "elo": 0.193,
+   "motor_a": 0.1994,
+   "motor_b": 0.197,
+   "ensamble": 0.1961
+  }
  }
 ]
