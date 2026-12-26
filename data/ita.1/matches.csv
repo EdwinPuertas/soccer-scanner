@@ -790,3 +790,8 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401875118,ita.1,2026,2026-12-20T14:00Z,post,STATUS_FULL_TIME,1,1,17530,Venezia,VEN,4007,Monza,MON,1,2,Stadio Pier Luigi Penzo,Venezia,Italy,0,6.0,17.0,3.0,4.0,52.8,47.2,,,3-4-2-1,3-5-1-1,2.45,3.15,2.8,espn:DraftKings,1
 401875045,ita.1,2026,2026-12-20T17:00Z,post,STATUS_FULL_TIME,1,1,3263,Genoa,GEN,118,Udinese,UDI,0,2,Stadio Luigi Ferraris,Genova,Italy,0,9.0,13.0,2.0,8.0,56.8,43.2,,,3-4-2-1,3-5-2,2.15,3.0,3.55,espn:DraftKings,1
 401874777,ita.1,2026,2026-12-20T19:45Z,post,STATUS_FULL_TIME,1,1,105,Atalanta,ATA,114,Napoli,NAP,2,2,New Balance Arena,Bergamo,Italy,0,11.0,18.0,4.0,5.0,54.3,45.7,,,4-2-3-1,3-4-2-1,2.45,3.6,2.55,espn:DraftKings,1
+401875057,ita.1,2026,2027-01-02T11:30Z,pre,STATUS_SCHEDULED,0,0,2925,Cagliari,CAG,3263,Genoa,GEN,,,Unipol Domus,Cagliari,Italy,0,,,,,,,,,,,2.65,2.85,2.75,espn:DraftKings,0
+401875014,ita.1,2026,2027-01-02T14:00Z,pre,STATUS_SCHEDULED,0,0,109,Fiorentina,FIO,112,Lazio,LAZ,,,Stadio Artemio Franchi,Firenze,Italy,0,,,,,,,,,,,3.2,3.65,1.9524,espn:DraftKings,0
+401875042,ita.1,2026,2027-01-02T14:00Z,pre,STATUS_SCHEDULED,0,0,239,Torino,TOR,17530,Venezia,VEN,,,Stadio Olimpico Grande Torino,Torino,Italy,0,,,,,,,,,,,2.2,3.15,3.1,espn:DraftKings,0
+401875076,ita.1,2026,2027-01-02T17:00Z,pre,STATUS_SCHEDULED,0,0,104,AS Roma,ROMA,4057,Frosinone,FRO,,,Olimpico,Roma,Italy,0,,,,,,,,,,,1.4082,5.25,5.25,espn:DraftKings,0
+401874986,ita.1,2026,2027-01-02T19:45Z,pre,STATUS_SCHEDULED,0,0,4007,Monza,MON,103,AC Milan,MIL,,,U-Power Stadium,Monza,Italy,0,,,,,,,,,,,4.3,3.7,1.6897,espn:DraftKings,0

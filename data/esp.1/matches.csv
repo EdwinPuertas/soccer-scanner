@@ -794,3 +794,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401882766,esp.1,2026,2026-12-20T17:30Z,post,STATUS_FULL_TIME,1,1,96,Alavés,ALA,3751,Elche,ELC,2,0,Mendizorrotza,Vitoria-Gasteiz,Spain,0,18.0,7.0,7.0,2.0,41.6,58.4,,,3-5-2,4-3-3,1.7692,3.7,4.7,espn:DraftKings,1
 401882763,esp.1,2026,2026-12-20T20:00Z,post,STATUS_FULL_TIME,1,1,90,Deportivo,DEP,86,Real Madrid,RMA,0,3,Riazor,La Coruña,Spain,0,14.0,14.0,7.0,6.0,44.4,55.6,,,4-4-2,4-2-3-1,13.0,7.5,1.2,espn:DraftKings,1
 401882765,esp.1,2026,2026-12-21T20:00Z,post,STATUS_FULL_TIME,1,1,93,Athletic Club,ATH,244,Real Betis,BET,2,1,San Mamés,Bilbao,Spain,0,18.0,11.0,4.0,4.0,48.4,51.6,,,4-2-3-1,4-2-3-1,1.9524,3.75,3.7,espn:DraftKings,1
+401882750,esp.1,2026,2027-01-02T13:00Z,pre,STATUS_SCHEDULED,0,0,101,Rayo Vallecano,RAY,1068,Atlético Madrid,ATM,,,Estadio de Vallecas,Madrid,Spain,0,,,,,,,,,,,4.3,3.9,1.7407,espn:DraftKings,0
+401882753,esp.1,2026,2027-01-02T15:15Z,pre,STATUS_SCHEDULED,0,0,1538,Levante,LEV,94,Valencia,VAL,,,Estadi Ciutat de València,Manises,Spain,0,,,,,,,,,,,2.55,3.3,2.75,espn:DraftKings,0
+401882748,esp.1,2026,2027-01-02T17:30Z,pre,STATUS_SCHEDULED,0,0,89,Real Sociedad,RSO,97,Osasuna,OSA,,,Reale Arena,San Sebastian,Spain,0,,,,,,,,,,,1.6667,4.1,4.7,espn:DraftKings,0
+401882754,esp.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,88,Espanyol,ESP,83,Barcelona,BAR,,,RCDE Stadium,Barcelona,Spain,0,,,,,,,,,,,11.0,7.0,1.2105,espn:DraftKings,0
