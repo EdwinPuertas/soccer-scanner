@@ -630,5 +630,31 @@
    "motor_b": 0.2022,
    "ensamble": 0.2019
   }
+ },
+ {
+  "date": "2026-12-27",
+  "retrained_at": "2026-12-28T19:53:47+00:00",
+  "new_results": 3,
+  "results": [
+   "Coventry City 1-3 Chelsea",
+   "Manchester United 2-0 Nottingham Forest",
+   "Crystal Palace 1-1 Arsenal"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 2,
+  "n_train_a": 810,
+  "n_train_b": 751,
+  "weights": {
+   "motor_a": 0.2338,
+   "motor_b": 0.5467,
+   "elo": 0.2195
+  },
+  "rps_oos": {
+   "frecuencias": 0.2246,
+   "elo": 0.2027,
+   "motor_a": 0.2112,
+   "motor_b": 0.2026,
+   "ensamble": 0.2026
+  }
  }
 ]
