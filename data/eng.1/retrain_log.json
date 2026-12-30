@@ -678,5 +678,31 @@
    "motor_b": 0.2026,
    "ensamble": 0.2025
   }
+ },
+ {
+  "date": "2026-12-29",
+  "retrained_at": "2026-12-30T16:53:08+00:00",
+  "new_results": 3,
+  "results": [
+   "Tottenham Hotspur 1-1 Brighton & Hove Albion",
+   "Hull City 0-5 Leeds United",
+   "Everton 0-0 Manchester City"
+  ],
+  "predicted_yesterday": 3,
+  "hits_ensemble": 0,
+  "n_train_a": 813,
+  "n_train_b": 748,
+  "weights": {
+   "motor_a": 0.2389,
+   "motor_b": 0.5425,
+   "elo": 0.2186
+  },
+  "rps_oos": {
+   "frecuencias": 0.2246,
+   "elo": 0.2027,
+   "motor_a": 0.2108,
+   "motor_b": 0.2026,
+   "ensamble": 0.2026
+  }
  }
 ]
