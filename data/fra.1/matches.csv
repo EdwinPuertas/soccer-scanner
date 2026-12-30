@@ -630,11 +630,11 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876369,fra.1,2026,2026-12-13T16:15Z,post,STATUS_FULL_TIME,1,1,169,Stade Rennais,REN,174,AS Monaco,MON,4,2,Roazhon Park,Rennes,France,0,30.0,8.0,11.0,5.0,56.8,43.2,,,4-3-3,4-4-2,2.3,3.7,2.95,espn:DraftKings,1
 401876368,fra.1,2026,2026-12-13T19:45Z,post,STATUS_FULL_TIME,1,1,167,Lyon,LYON,176,Marseille,OLM,1,2,Groupama Stadium,Lyon,France,0,27.0,6.0,7.0,3.0,60.9,39.1,,,3-4-2-1,4-2-3-1,2.3,3.4,3.15,espn:DraftKings,1
 401876367,fra.1,2026,2027-01-02T16:00Z,pre,STATUS_SCHEDULED,0,0,6997,Brest,BRE,176,Marseille,OLM,,,Stade Francis-Le Blé,Brest,France,0,,,,,,,,,,,2.6,3.65,2.5,espn:DraftKings,0
-401876360,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,170,Troyes,TRY,169,Stade Rennais,REN,,,Stade de l'Aube,Paris,France,0,,,,,,,,,,,3.5,3.75,2.0,espn:DraftKings,0
+401876360,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,170,Troyes,TRY,169,Stade Rennais,REN,,,Stade de l'Aube,Paris,France,0,,,,,,,,,,,3.5,3.8,1.9524,espn:DraftKings,0
 401876361,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,179,Toulouse,TOU,7868,Angers,ANG,,,Stadium Municipal de Toulouse,Toulouse,France,0,,,,,,,,,,,1.5,4.5,5.75,espn:DraftKings,0
 401876363,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,174,AS Monaco,MON,2502,Nice,NICE,,,Stade Louis II,Monaco,France,0,,,,,,,,,,,1.9524,3.8,3.6,espn:DraftKings,0
 401876364,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,273,Lorient,LOR,172,AJ Auxerre,AUX,,,Stade du Moustoir - Yves Allainmat,Lorient,France,0,,,,,,,,,,,1.7143,3.7,4.9,espn:DraftKings,0
 401876366,fra.1,2026,2027-01-03T14:00Z,pre,STATUS_SCHEDULED,0,0,2697,Le Mans,MNS,167,Lyon,LYON,,,Stade Marie-Marvingt,Le Mans,France,0,,,,,,,,,,,3.85,3.55,1.9524,espn:DraftKings,0
 401876362,fra.1,2026,2027-01-03T16:15Z,pre,STATUS_SCHEDULED,0,0,6851,Paris FC,PAR,3236,Le Havre AC,HAC,,,Stade Jean Bouin,Paris,France,0,,,,,,,,,,,1.339,5.25,8.5,espn:DraftKings,0
-401876365,fra.1,2026,2027-01-03T16:15Z,pre,STATUS_SCHEDULED,0,0,166,Lille,LILL,180,Strasbourg,STR,,,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,0,,,,,,,,,,,1.9524,3.55,3.75,espn:DraftKings,0
+401876365,fra.1,2026,2027-01-03T16:15Z,pre,STATUS_SCHEDULED,0,0,166,Lille,LILL,180,Strasbourg,STR,,,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,0,,,,,,,,,,,1.9524,3.55,3.8,espn:DraftKings,0
 401876359,fra.1,2026,2027-01-03T19:45Z,pre,STATUS_SCHEDULED,0,0,175,Lens,RCL,160,Paris Saint-Germain,PSG,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,4.7,4.5,1.6061,espn:DraftKings,0
