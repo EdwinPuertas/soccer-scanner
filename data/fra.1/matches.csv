@@ -633,8 +633,8 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401876360,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,170,Troyes,TRY,169,Stade Rennais,REN,,,Stade de l'Aube,Paris,France,0,,,,,,,,,,,3.45,3.9,2.0,espn:DraftKings,0
 401876361,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,179,Toulouse,TOU,7868,Angers,ANG,,,Stadium Municipal de Toulouse,Toulouse,France,0,,,,,,,,,,,1.5,4.6,6.0,espn:DraftKings,0
 401876363,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,174,AS Monaco,MON,2502,Nice,NICE,,,Stade Louis II,Monaco,France,0,,,,,,,,,,,1.9524,3.8,3.65,espn:DraftKings,0
-401876364,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,273,Lorient,LOR,172,AJ Auxerre,AUX,,,Stade du Moustoir - Yves Allainmat,Lorient,France,0,,,,,,,,,,,1.7143,3.75,5.0,espn:DraftKings,0
+401876364,fra.1,2026,2027-01-02T20:00Z,pre,STATUS_SCHEDULED,0,0,273,Lorient,LOR,172,AJ Auxerre,AUX,,,Stade du Moustoir - Yves Allainmat,Lorient,France,0,,,,,,,,,,,1.625,3.9,5.75,espn:DraftKings,0
 401876366,fra.1,2026,2027-01-03T14:00Z,pre,STATUS_SCHEDULED,0,0,2697,Le Mans,MNS,167,Lyon,LYON,,,Stade Marie-Marvingt,Le Mans,France,0,,,,,,,,,,,3.8,3.55,2.0,espn:DraftKings,0
 401876362,fra.1,2026,2027-01-03T16:15Z,pre,STATUS_SCHEDULED,0,0,6851,Paris FC,PAR,3236,Le Havre AC,HAC,,,Stade Jean Bouin,Paris,France,0,,,,,,,,,,,1.3448,5.5,8.5,espn:DraftKings,0
-401876365,fra.1,2026,2027-01-03T16:15Z,pre,STATUS_SCHEDULED,0,0,166,Lille,LILL,180,Strasbourg,STR,,,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,0,,,,,,,,,,,1.9524,3.6,3.85,espn:DraftKings,0
+401876365,fra.1,2026,2027-01-03T16:15Z,pre,STATUS_SCHEDULED,0,0,166,Lille,LILL,180,Strasbourg,STR,,,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,0,,,,,,,,,,,1.9091,3.65,4.0,espn:DraftKings,0
 401876359,fra.1,2026,2027-01-03T19:45Z,pre,STATUS_SCHEDULED,0,0,175,Lens,RCL,160,Paris Saint-Germain,PSG,,,Stade Bollaert-Delelis,Lens,France,0,,,,,,,,,,,4.9,4.6,1.6061,espn:DraftKings,0
