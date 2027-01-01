@@ -794,7 +794,7 @@ event_id,league,season,date_utc,state,status_name,completed,valid_90,home_id,hom
 401875014,ita.1,2026,2027-01-02T14:00Z,pre,STATUS_SCHEDULED,0,0,109,Fiorentina,FIO,112,Lazio,LAZ,,,Stadio Artemio Franchi,Firenze,Italy,0,,,,,,,,,,,3.45,3.75,1.9091,espn:DraftKings,0
 401875042,ita.1,2026,2027-01-02T14:00Z,pre,STATUS_SCHEDULED,0,0,239,Torino,TOR,17530,Venezia,VEN,,,Stadio Olimpico Grande Torino,Torino,Italy,0,,,,,,,,,,,2.2,3.15,3.2,espn:DraftKings,0
 401875076,ita.1,2026,2027-01-02T17:00Z,pre,STATUS_SCHEDULED,0,0,104,AS Roma,ROMA,4057,Frosinone,FRO,,,Olimpico,Roma,Italy,0,,,,,,,,,,,1.4348,5.25,5.25,espn:DraftKings,0
-401874986,ita.1,2026,2027-01-02T19:45Z,pre,STATUS_SCHEDULED,0,0,4007,Monza,MON,103,AC Milan,MIL,,,U-Power Stadium,Monza,Italy,0,,,,,,,,,,,4.4,3.65,1.7407,espn:DraftKings,0
+401874986,ita.1,2026,2027-01-02T19:45Z,pre,STATUS_SCHEDULED,0,0,4007,Monza,MON,103,AC Milan,MIL,,,U-Power Stadium,Monza,Italy,0,,,,,,,,,,,4.2,3.7,1.7407,espn:DraftKings,0
 401874793,ita.1,2026,2027-01-03T11:30Z,pre,STATUS_SCHEDULED,0,0,110,Internazionale,INT,3997,Sassuolo,SAS,,,San Siro,Milano,Italy,0,,,,,,,,,,,1.2105,6.5,9.5,espn:DraftKings,0
 401874770,ita.1,2026,2027-01-03T14:00Z,pre,STATUS_SCHEDULED,0,0,118,Udinese,UDI,105,Atalanta,ATA,,,Stadio Friuli,Udine,Italy,0,,,,,,,,,,,3.25,3.55,2.05,espn:DraftKings,0
 401874830,ita.1,2026,2027-01-03T14:00Z,pre,STATUS_SCHEDULED,0,0,2572,Como,COMO,113,Lecce,LEC,,,Giuseppe Sinigaglia,Como,Italy,0,,,,,,,,,,,1.2353,6.0,9.5,espn:DraftKings,0
