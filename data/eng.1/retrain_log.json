@@ -756,5 +756,29 @@
    "motor_b": 0.2026,
    "ensamble": 0.2026
   }
+ },
+ {
+  "date": "2027-01-01",
+  "retrained_at": "2027-01-02T16:02:08+00:00",
+  "new_results": 1,
+  "results": [
+   "Leeds United 3-1 Everton"
+  ],
+  "predicted_yesterday": 1,
+  "hits_ensemble": 1,
+  "n_train_a": 822,
+  "n_train_b": 753,
+  "weights": {
+   "motor_a": 0.2389,
+   "motor_b": 0.5425,
+   "elo": 0.2186
+  },
+  "rps_oos": {
+   "frecuencias": 0.2246,
+   "elo": 0.2027,
+   "motor_a": 0.2108,
+   "motor_b": 0.2026,
+   "ensamble": 0.2026
+  }
  }
 ]
